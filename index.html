@@ -756,6 +756,48 @@ html{scroll-padding-top:190px}
   .method-diagram *,.method-diagram *:before,.method-diagram *:after{animation:none!important;transition:none!important}
 }
 
+  
+/* Revision 10: explicit PDF label and visible alert-red exposure surfaces. */
+.site-header .header-manual .guide-format{font-size:inherit;line-height:inherit;font-weight:800;color:#fff;white-space:nowrap;margin-left:2px}
+.access-gate.highlighted-gate,
+.finding-path .finding-start,
+.finding-path .finding-exploit{
+  background-color:#d71920;
+  background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.10) 0,rgba(255,255,255,.10) 12px,rgba(102,0,0,.10) 12px,rgba(102,0,0,.10) 24px);
+  background-size:67.882px 67.882px;
+  border-color:#ff686c;
+  border-top-color:#ff474e;
+  animation:alert-stripe-flow 4.4s linear infinite,alert-border-pulse 3.6s ease-in-out infinite;
+  animation-play-state:paused;
+}
+.highlighted-gate .gate-number,
+.highlighted-gate .gate-question h4,
+.highlighted-gate .gate-question p,
+.finding-start .finding-label,
+.finding-exploit .finding-label,
+.finding-start h4,
+.finding-exploit h4,
+.finding-start p,
+.finding-exploit p,
+.finding-exploit p strong{color:#fff}
+.highlighted-gate .gate-icon{stroke:#fff}
+.highlighted-gate .gate-example{color:#fff;background:#b20912;border:1px solid #ffb4b7;font-weight:800}
+.finding-bridge path{stroke:#ff3942;stroke-width:3.5}
+.finding-path .finding-start:after{background-image:repeating-linear-gradient(90deg,#ff3942 0 6px,transparent 6px 12px)}
+.finding-path .finding-start:before{border-color:#ff3942}
+.key-exposure{background:#ff3942}
+[data-motion="running"] .highlighted-gate,
+[data-motion="running"] .finding-start,
+[data-motion="running"] .finding-exploit{animation-play-state:running}
+@keyframes alert-stripe-flow{from{background-position:0 0}to{background-position:67.882px 0}}
+@keyframes alert-border-pulse{0%,100%{box-shadow:0 0 0 1px #ff39421a,0 0 10px #ff39421a}50%{box-shadow:0 0 0 4px #ff394233,0 0 24px #ff394255}}
+@media(max-width:800px){
+  .finding-path .finding-start:after{background-image:repeating-linear-gradient(0deg,#ff3942 0 6px,transparent 6px 12px)}
+}
+@media(prefers-reduced-motion:reduce){
+  .access-gate.highlighted-gate,.finding-path .finding-start,.finding-path .finding-exploit{animation:none!important}
+}
+
   </style>
 </head>
 
@@ -798,7 +840,7 @@ html{scroll-padding-top:190px}
       </nav>
 
       <a class="header-manual" href="manual/CounterWeave_Audit_User_Manual.pdf" target="_blank" rel="noopener">
-        CounterWeave Audit:<br> Engineering Methods &amp; Reports
+        CounterWeave Audit:<br> Engineering Methods &amp; Reports <span class="guide-format">(PDF)</span>
       </a>
 
     </div>
@@ -829,7 +871,7 @@ html{scroll-padding-top:190px}
             </p>
 
             <p class="intro-statement">
-              <strong>The audit’s <span class="intro-key">four gates</span> examine the critical access questions: which identity is acting, how it is trusted, what its permissions allow, what it can reach and what the records show happened.</strong>
+              <strong>The audit’s <span class="intro-key">four gates</span> examine identity, trust and admission, permissions, and resource access. Gate Four examines both what the identity can reach and what the records show happened.</strong>
             </p>
 
             <p class="intro-statement">
@@ -982,11 +1024,11 @@ html{scroll-padding-top:190px}
           <div class="method-principles"><p>The phases organize<br class="principle-break"> the assessment.</p><p>The gates examine<br class="principle-break"> the access conditions.</p></div>
         </div>
 
-        <figure class="method-diagram" data-motion="paused" aria-labelledby="diagram-title" aria-describedby="diagram-caption">
+        <figure id="assessment-diagram" class="method-diagram" data-motion="paused" aria-labelledby="diagram-title" aria-describedby="diagram-caption">
 
           <div class="diagram-label">
             <h3 id="diagram-title">Follow the assessment through seven phases</h3>
-            <div class="motion-controls"><span>Process illustration</span><button class="motion-toggle" type="button" aria-controls="assessment-flow" hidden>Pause animation</button></div>
+            <div class="motion-controls"><span>Process illustration</span><button class="motion-toggle" type="button" aria-controls="assessment-diagram" hidden>Pause animation</button></div>
           </div>
 
           <ul class="diagram-key" aria-label="Diagram color meaning">
@@ -1212,7 +1254,7 @@ html{scroll-padding-top:190px}
 
         <div class="footer-links">
           <a href="engineering.html">AI Systems Engineering</a>
-          <a href="manual/CounterWeave_Audit_User_Manual.pdf" target="_blank" rel="noopener">CounterWeave Audit: Engineering Methods &amp; Reports</a>
+          <a href="manual/CounterWeave_Audit_User_Manual.pdf" target="_blank" rel="noopener">CounterWeave Audit: Engineering Methods &amp; Reports (PDF)</a>
         </div>
 
       </div>
