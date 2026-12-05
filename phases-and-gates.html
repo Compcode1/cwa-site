@@ -412,6 +412,43 @@
       .gate-topic{font-size:28px}
     }
   </style>
+<style>
+/* Shared visual meaning: bright red identifies the exposure and potential exploit. */
+.reasoning-visual figcaption{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px}
+.alert-motion-toggle{font:700 14px/1.4 var(--font,"Segoe UI",Arial,sans-serif);color:#fff;background:#173a6b;border:1px solid #85aff2;border-radius:3px;padding:9px 11px;min-height:40px;cursor:pointer}
+.alert-motion-toggle:hover{background:#22549b}
+.alert-motion-toggle[hidden]{display:none}
+.alert-motion-toggle:disabled{cursor:default;background:#1b2a40;color:#c6d7ed;border-color:#567196}
+.reasoning-step.reasoning-risk,.example-trace .trace-finding,.exploit-panel .exploit-heading{
+  background-color:#d71920;
+  background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.10) 0,rgba(255,255,255,.10) 12px,rgba(102,0,0,.10) 12px,rgba(102,0,0,.10) 24px);
+  background-size:67.882px 67.882px;
+  border-color:#ff686c;
+  animation:alert-stripe-flow 4.4s linear infinite,alert-border-pulse 3.6s ease-in-out infinite;
+  animation-play-state:paused;
+}
+.reasoning-risk .reasoning-label,.reasoning-risk strong,
+.trace-finding .trace-gate,.trace-finding h3,.trace-finding p,.trace-finding .trace-outcome,
+.exploit-heading .risk-tag,.exploit-heading h3,.exploit-heading p{color:#fff}
+.reasoning-risk{border-top:2px solid #ff474e;border-bottom:1px solid #ff686c;border-right:1px solid #ff686c}
+.example-trace .trace-finding{border-left-color:#ff474e}
+.trace-finding .trace-outcome{border-color:#ffb0b4}
+.trace-finding code{background:#a80d15;color:#fff}
+.exploit-panel{background:#0c1930;border-color:#ff474e}
+.exploit-panel .exploit-heading{padding:24px;border:1px solid #ff686c;border-top:3px solid #ff474e}
+.exploit-heading .risk-tag{background:#b20912;border-color:#ffb4b7}
+.exploit-conditions{border-color:#49688f}
+.exploit-conditions li::marker{color:#fff}
+.exploit-limit{border-color:#49688f}
+[data-alert-motion="running"]{animation-play-state:running!important}
+@keyframes alert-stripe-flow{from{background-position:0 0}to{background-position:67.882px 0}}
+@keyframes alert-border-pulse{0%,100%{box-shadow:0 0 0 1px #ff39421a,0 0 10px #ff39421a}50%{box-shadow:0 0 0 4px #ff394233,0 0 24px #ff394255}}
+@media(max-width:700px){.exploit-panel .exploit-heading{padding:20px}.exploit-heading h3{font-size:27px}}
+@media(prefers-reduced-motion:reduce){
+  .reasoning-step.reasoning-risk,.example-trace .trace-finding,.exploit-panel .exploit-heading{animation:none!important}
+}
+
+</style>
 </head>
 
 <body>
@@ -499,7 +536,7 @@
         </div>
 
         <figure class="reasoning-visual" aria-labelledby="reasoning-title">
-          <figcaption id="reasoning-title">From configuration to consequence</figcaption>
+          <figcaption><span id="reasoning-title">From configuration to consequence</span><button class="alert-motion-toggle" type="button" aria-controls="access-exploit-alert permission-finding-alert worked-exploit-alert" hidden>Pause alert animation</button></figcaption>
 
           <div class="reasoning-step">
             <span class="reasoning-label">Configuration evidence</span>
@@ -508,7 +545,7 @@
 
           <div class="reasoning-connector" aria-hidden="true"></div>
 
-          <div class="reasoning-step reasoning-risk">
+          <div id="access-exploit-alert" class="reasoning-step reasoning-risk" data-alert-motion="paused">
             <span class="reasoning-label">Potential exploit</span>
             <strong>An attacker could use that authority to read other data.</strong>
           </div>
@@ -973,7 +1010,7 @@
             <span class="trace-outcome">Admission explained</span>
           </li>
 
-          <li class="trace-finding">
+          <li id="permission-finding-alert" class="trace-finding" data-alert-motion="paused">
             <span class="trace-gate">Gate 3</span>
             <div>
               <h3>Locate the excessive permission.</h3>
@@ -997,7 +1034,7 @@
         </ol>
 
         <div class="exploit-panel">
-          <div class="exploit-heading">
+          <div id="worked-exploit-alert" class="exploit-heading" data-alert-motion="paused">
             <span class="risk-tag">Potential exploit</span>
             <h3>
               Cloud identity abuse.<br>
@@ -1169,5 +1206,30 @@
       }
     });
   </script>
+<script>
+(() => {
+  'use strict';
+  const control=document.querySelector('.alert-motion-toggle');
+  const alerts=[...document.querySelectorAll('[data-alert-motion]')];
+  const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)');
+  const visible=new Set();
+  let pausedByReader=false;
+  function updateMotion(){
+    control.disabled=reducedMotion.matches;
+    control.textContent=reducedMotion.matches?'Motion off: device setting':pausedByReader?'Resume alert animation':'Pause alert animation';
+    alerts.forEach(element=>{element.dataset.alertMotion=!pausedByReader&&!reducedMotion.matches&&!document.hidden&&visible.has(element)?'running':'paused';});
+  }
+  control.hidden=false;
+  control.addEventListener('click',()=>{pausedByReader=!pausedByReader;updateMotion();});
+  reducedMotion.addEventListener('change',updateMotion);
+  document.addEventListener('visibilitychange',updateMotion);
+  if('IntersectionObserver' in window){
+    const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting)visible.add(entry.target);else visible.delete(entry.target);});updateMotion();});
+    alerts.forEach(element=>observer.observe(element));
+  }else alerts.forEach(element=>visible.add(element));
+  updateMotion();
+})();
+
+</script>
 </body>
 </html>
