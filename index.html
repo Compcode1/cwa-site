@@ -798,6 +798,20 @@ html{scroll-padding-top:190px}
   .access-gate.highlighted-gate,.finding-path .finding-start,.finding-path .finding-exploit{animation:none!important}
 }
 
+  
+/* Revision 11: two distinct lines, aligned with the opening headline. */
+.hero .product-descriptor{
+  color:#5b91ff;
+  font-size:clamp(17px,5vw,24px);
+  font-weight:800;
+  line-height:1.4;
+  letter-spacing:-.01em;
+  text-transform:none;
+  width:max-content;
+  max-width:100%;
+}
+.hero .product-descriptor span{display:block;white-space:nowrap}
+
   </style>
 </head>
 
@@ -851,7 +865,7 @@ html{scroll-padding-top:190px}
     <section class="hero" aria-labelledby="hero-title">
       <div class="wrap">
 
-        <p class="eyebrow">Machine identity risk analysis<br class="descriptor-break"> and SOC 1 / SOC 2 audit support</p>
+        <p class="eyebrow product-descriptor"><span>Machine identity risk analysis</span><span>SOC 1 / SOC 2 audit support</span></p>
 
         <div class="hero-layout">
 
