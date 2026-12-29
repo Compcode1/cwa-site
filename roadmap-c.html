@@ -578,6 +578,22 @@ header .bar nav [data-do=full]:hover,header .bar nav a:hover{background:#123d73;
  header .bar nav button,header .bar nav [data-do=full]{font-size:12px;min-width:2.9em}
 }
 @media screen and (max-width:355px){header .bar nav{gap:.3em;padding-inline:2px}header .bar nav button,header .bar nav [data-do=full]{padding-inline:.42em}}
+/* Shared byline and supporting statement */
+.design-c header .shell.bar{flex-wrap:wrap;row-gap:0;padding-top:4px}
+.design-c header .site-intro{order:3;flex:0 0 100%;padding:2px 0 clamp(14px,1.12vw,21px);text-wrap:balance}
+.design-c header .site-intro p{margin:0}
+.design-c header .byline{color:#0b2d56;font-weight:650;font-size:clamp(18px,1.38vw,23px);line-height:1.32;letter-spacing:-.023em}
+.design-c header .site-intro .statement{margin-top:5px;color:#35516e;line-height:1.45;font-size:clamp(14px,1.04vw,17px);font-weight:450;letter-spacing:-.006em}
+@media screen and (min-width:641px) and (max-width:960px){
+ .design-c header .site-intro{padding-top:7px}
+}
+@media screen and (max-width:640px){
+ .design-c header .shell.bar{flex-wrap:nowrap}
+ .design-c header .site-intro{order:0;flex:auto;width:93.5%;padding:5px 0 14px;text-align:center}
+ .design-c header .byline{font-size:clamp(16px,4.25vw,18px);line-height:1.32}
+ .design-c header .site-intro .statement{margin-top:7px;font-size:14px;line-height:1.42;letter-spacing:-.01em}
+}
+/* End shared byline */
 
 .design-c .board .corner{gap:.86em;justify-content:center;text-align:center;padding-inline:.58em}
 .design-c .board .corner>span{font-size:.8em;justify-content:center;gap:.48em;letter-spacing:.115em}
@@ -701,7 +717,10 @@ dialog.manual{width:min(67.5rem,95vw);background:linear-gradient(140deg,#13294a,
     <path transform="translate(1933 0)" d="M.5 385C.5 365.2 15.1 350.7 34.8 350.7C54.7 350.7 69.1 365.2 69.1 385C69.1 405 54.7 419.5 34.8 419.5C15.1 419.5 .5 405 .5 385ZM20.5 385C20.5 394.5 26.2 401.1 34.8 401.1C43.2 401.1 49.1 394.5 49.1 385C49.1 375.5 43.2 369 34.8 369C26.2 369 20.5 375.5 20.5 385Z"/>
     <path transform="translate(2007.8 0)" d="M.2 352.1H19.3V358.9C24.2 353.5 29.6 350.7 37.2 350.7C45.4 350.7 52.2 354.3 56.1 361.1C62.4 354.3 69.2 350.7 77.8 350.7C93.5 350.7 102 360.6 102 376.6V418H82.2V382C82.2 373.9 78.6 369.1 72.1 369.1C65.6 369.1 61.6 374.7 61.6 382.8V418H41.4V382C41.4 373.9 38 369.1 31.4 369.1C24.6 369.1 20 374.6 20 382.8V418H.2Z"/>
   </g>
-</svg></div>
+</svg></div><div class="site-intro">
+  <p class="byline">Bringing business, engineering and security teams together to manage access for applications and AI agents.</p>
+  <p class="statement">Our seven phases and four gates provide a common system for comparing what the business approved, what the configuration allows and what the activity records establish.</p>
+</div>
 <nav aria-label="Resources"><button data-do="guide" aria-label="How to use the roadmap">How to use the roadmap</button><button data-do="glossary" aria-label="Glossary">Glossary</button><button data-do="support">Implementation</button><button data-do="print" aria-label="Print and worksheets" title="Print and worksheets"></button><button data-do="full" aria-label="Full screen" title="Full screen (F)"></button></nav></div></header>
 <main class="shell">
 <div class="lead">
