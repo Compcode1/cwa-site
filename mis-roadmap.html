@@ -678,6 +678,8 @@ dialog.manual{width:min(67.5rem,95vw);background:linear-gradient(140deg,#13294a,
 .design-c #focus{background:linear-gradient(145deg,color-mix(in srgb,var(--gate) 12%,#111d32),#121e33 36%,#0f192d)}
 .design-c .dhead{background:linear-gradient(140deg,color-mix(in srgb,var(--gate) 14%,#0d1a30),#132238)}
 footer a{color:#e3eaf6}
+footer .mobile-help{display:none}
+@media(max-width:1080px){footer .mobile-help{display:inline-flex;min-height:40px}}
 @media(max-width:1190px){
  .mast .wrap,.design-c .resources .bar{width:92%}
  .mast .identity p{max-width:395px}
@@ -727,7 +729,7 @@ footer a{color:#e3eaf6}
   <nav id="menu" aria-label="Main">
    <a href="mis-home.html">Home</a>
    <a href="mis-roadmap.html" aria-current="page">Roadmap</a>
-   <a href="mis-home.html#services">Services</a>
+   <a href="mis-services.html">Services</a>
    <a href="roadmap-development.html">Engineering</a>
    <button type="button" data-do="contact" aria-haspopup="dialog">Contact <svg class="ic ic-go" width="22" height="22" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></button>
   </nav>
@@ -741,7 +743,7 @@ footer a{color:#e3eaf6}
 <section id="trace" aria-label="Attack review" hidden></section>
 <div class="work"><section id="matrix" aria-label="Interactive roadmap"></section>
 <div id="shade" hidden></div><aside id="focus" tabindex="-1" aria-label="Decision details"></aside></div>
-<footer><div><a href="mis-home.html">Machine-Identity-Security.com</a></div><div><button class="mobileprint" data-do="print">Print</button><button data-do="glossary">Glossary</button><button data-do="support">Implementation help</button><button data-do="contact">Contact</button><button data-do="privacy">How we handle inquiries</button></div></footer>
+<footer><div><a href="mis-home.html">Machine-Identity-Security.com</a></div><div><button class="mobileprint" data-do="print">Print</button><button data-do="glossary">Glossary</button><button class="mobile-help" data-do="support">Implementation</button><a href="mis-services.html#discovery">How we learn your company’s rules</a><button data-do="contact">Contact</button><button data-do="privacy">How we handle inquiries</button></div></footer>
 </main>
 <dialog id="dialog" aria-labelledby="dlgtitle"><div class="dlgbar"><span>Machine-Identity-Security.com</span><button data-do="close" aria-label="Close window">✕</button></div><div id="modal"></div></dialog>
 <div id="announce" class="sr" aria-live="polite" aria-atomic="true"></div><div id="paper"></div>
@@ -1070,7 +1072,7 @@ function support(){
  expl('How we start','We ask your staff how they handle requests today. Together we identify who approves each action, where to find the rules and when an exception needs a new decision.')+
  expl('How your team tries the method','One option is a three-hour workshop for business, engineering and security staff. We can also work with employees on several types of requests, observe where the instructions leave questions open and revise them together.')+
  expl('What your company keeps','Your staff receive a request form, decision guides, completed records and a report showing what employees could do independently.')+
- '<p><a href="mis-home.html#materials">See who uses each document</a></p>'+
+ '<p><a href="mis-services.html#discovery">How we learn your company’s rules</a></p><p><a href="mis-services.html#materials">See who uses each document</a></p>'+
  (i>=0?expl('Current decision · '+phases[phase()]+' / '+gates[gate()],question()+' '+handoff()):'')+
  '<p class="fine">This page provides guidance only. It does not collect customer records or run an automated audit. Keep private material in approved company systems.</p>')
 }
