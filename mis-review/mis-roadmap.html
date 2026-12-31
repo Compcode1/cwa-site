@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#101a2b">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; font-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; connect-src 'none'">
-<title>Interactive Roadmap | Seven Phases and Four Gates</title>
+<title>Interactive Roadmap | Machine-Identity-Security.com</title>
 <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMjYiIGhlaWdodD0iMzI2IiB2aWV3Qm94PSI1NiAyMTQgMzI2IDMyNiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJNYWNoaW5lLUlkZW50aXR5LVNlY3VyaXR5LmNvbSIgZmlsbC1ydWxlPSJldmVub2RkIj4KPHRpdGxlPk1hY2hpbmUtSWRlbnRpdHktU2VjdXJpdHkuY29tPC90aXRsZT4KPGcgZmlsbD0iIzAwMDAwMCI+DQogICAgPHBhdGggZD0iTTg3LjYgMjU1LjlMMjE5LjUgMzMyLjdMMTYyLjQgMzY4LjRMMTQ0LjIgMzU3LjhWNDY1LjRMODcuNiA0OTcuOVoiLz4NCiAgICA8cGF0aCBkPSJNMjgxLjYgMzY3TDM1MS41IDMyNS44VjUwMUwyODEuNiA0NjUuNFoiLz4NCiAgPC9nPgo8ZyBmaWxsPSIjMTA0NDgwIj4NCiAgICA8cGF0aCBkPSJNMTYxLjQgMzY3LjlMMzUxLjUgMjUzVjMyNy40TDIyMi43IDQwMy4zWiIvPg0KICAgIDxwYXRoIGQ9Ik0xNTMuMiAzNzQuMkwyMTQuMiA0MDguNlY0NjUuNkwxNTMuMiA1MDEuM1oiLz4NCiAgPC9nPgo8L3N2Zz4=">
 <!--
 Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)
@@ -1040,15 +1040,162 @@ body .surface .mapHint{line-height:1.38}
  }
 }
 
+
+@media screen{
+body:not(.design-c){--ink:#0b294e;--text:#263f5b;--navy:#104480;--wine:#104480;--red:#104480;--line:#d3e0ee;--danger:#9f2037}
+body:not(.design-c) :is(main,footer) .wrap{width:min(91.2%,1295px)}
+body header.siteHead{background:white;border-bottom:1px solid var(--line);position:relative;z-index:4;font-family:Inter,"Segoe UI",Arial,sans-serif}
+body#home header.siteHead{border:none}
+header.siteHead .wrap{display:flex;align-items:center;justify-content:space-between;gap:1.4%;width:min(100%,1420px);margin:auto;padding:min(1.65vw,24px) min(4.4%,62.48px)}
+body#home header.siteHead .wrap{padding-bottom:min(.8vw,11px)}
+header.siteHead .identity{display:block;width:53.5%;flex-shrink:0}
+header.siteHead .brand{display:block;margin:0;width:100%;line-height:0}
+header.siteHead .brand svg{display:block;width:106%;height:auto;margin-left:-4.22%}
+header.siteHead #menu{display:flex;align-items:center;gap:clamp(14px,1.6vw,25px);font:590 clamp(13px,1.32vw,16px)/1.32 Inter,"Segoe UI",Arial,sans-serif;letter-spacing:-.015em;color:#0b294e}
+header.siteHead #menu a{display:inline-flex;justify-content:center;align-items:center;position:relative;min-height:44px;color:inherit;text-decoration:none}
+header.siteHead #menu a[aria-current],header.siteHead #menu a:hover{color:#104480}
+header.siteHead #menu a[aria-current]:after{content:"";position:absolute;inset:auto 0 3px;height:2px;background:currentColor}
+header.siteHead #menu .contact-link{background:#104480;color:#fff;gap:9px;padding:8px 1.4vw;min-height:40px;border-radius:9px}
+header.siteHead #menu .contact-link:hover{background:#062d56;color:white}
+header.siteHead .menu{display:none;align-items:center;justify-content:center;min-width:44px;min-height:44px;background:transparent;border:0;color:#104480}
+header.siteHead nav svg{width:16px}
+header.siteHead .menu svg{width:22px}
+body:not(.design-c) :is(main,footer) .wrap>*,.split>*,.misMain>*{min-width:0}
+:where(section,details,[id]){scroll-margin-top:16px}
+@media(max-width:970px){header.siteHead .identity{width:49%}header.siteHead #menu{gap:12px}}
+@media(max-width:920px){
+ header.siteHead .identity{width:53.5%}
+ header.siteHead .menu{display:inline-flex;margin-right:-8px}
+ header.siteHead #menu{display:none;position:absolute;inset:100% 0 auto;background:white;padding:12px 5% 22px;border-block:1px solid #dbe5f1;box-shadow:0 18px 28px #071e371c;flex-direction:column;align-items:start;gap:6px;font-size:16px}
+ header.siteHead #menu.shown{display:flex}
+ header.siteHead #menu .contact-link{padding-inline:18px}
+}
+@media(max-width:865px){header.siteHead .wrap{padding-inline:3.15%}body:not(.design-c) :is(main,footer) .wrap{width:93.7%}}
+@media(max-width:706px){header.siteHead .identity{width:min(calc(100% - 48px),480px)}header.siteHead .wrap{padding:14px 5%;gap:4px}body#home header.siteHead .wrap{padding-bottom:7px}body:not(.design-c) :is(main,footer) .wrap{width:90%}}
+}
+@media print{header.siteHead{display:none}}
+
+.matrix{width:100%;border-collapse:separate;border-spacing:0;margin-top:34px;line-height:1.49;font-size:clamp(16px,1.15vw,17.5px);text-align:left;table-layout:fixed}
+.matrix th,.matrix td{border-bottom:1px solid #d4dfeb;vertical-align:top;padding:19px clamp(18px,1.7vw,28px)}
+.matrix thead th{background:#113761;color:white;font-weight:630;letter-spacing:-.012em;font-size:16px;padding-block:14px}
+.matrix thead th:first-child{border-radius:11px 0 0 0;width:21%}
+.matrix thead th:last-child{border-radius:0 11px 0 0}
+.matrix tbody th{color:#102d4c;font-weight:650;font-size:clamp(17px,1.23vw,18px);letter-spacing:-.02em}
+.matrix tbody td,.matrix tbody th{background:white}
+.matrix tbody tr:nth-child(even)>*{background:#f8fbff}
+.matrix tbody tr:hover>*{background:#eaf4ff}
+.goals thead th:first-child{width:27%}
+.process th+td,.gates th+td{border-inline:1px solid #dfebf6}
+.process tbody tr:nth-child(even)>*{background:#f4f8fc}
+.process th span{font-size:14px;color:#52769e;letter-spacing:0;display:inline-block;margin-right:13px;font-weight:550;font-variant-numeric:tabular-nums}
+.matrix th a{display:inline-flex;align-items:baseline;color:var(--navy);text-decoration:underline;text-decoration-thickness:1px;text-decoration-color:#a8c2dc;text-underline-offset:4px}
+.matrix th a:hover{text-decoration-color:currentColor}
+.gates th a{gap:10px;align-items:center}
+.gates .attackHead{color:#fff;background:#8b2034}
+.gates td:first-of-type{color:#891d32;font-weight:515}
+@media(max-width:940px){.matrix th,.matrix td{font-size:15px;padding:14px}.matrix thead th:first-child{width:25%}}
+@media(max-width:740px){
+ .matrix thead th,.matrix tbody th{font-size:16px}
+ .process th span{display:block;margin-bottom:3px}
+ .matrix,.matrix tbody,.matrix th,.matrix td,.matrix tr{display:block}
+ .matrix{margin-top:26px}
+ .matrix thead{clip-path:inset(50%);height:1px;width:80%;position:absolute;overflow:hidden;white-space:normal}
+ .matrix thead tr,.matrix thead th,.matrix thead th:first-child{display:block;width:100%}
+ .matrix tbody tr{border-top:1px solid #bfd1e3;padding-block:17px}
+ .matrix tbody tr:last-child{border-bottom:1px solid #bfd1e3}
+ .matrix tbody tr:nth-child(n)>*{background:transparent;border:none;padding:0}
+ .matrix tbody tr:nth-child(n)>td{padding-top:7px;font-size:16px}
+ .matrix tbody th{font-size:18px}
+ .matrix:not(.goals) td:before{display:block;font-weight:675;color:#163f72;font-size:15px;letter-spacing:-.005em;margin:6px 0 2px}
+ .process td:first-of-type:before{content:"Configuration"}
+ .process td:last-of-type:before{content:"Audit"}
+ .gates td:first-of-type:before{content:"What could an attacker do?";color:#941d31}
+ .gates td:last-of-type:before{content:"What must the team verify?"}
+ .process th span{display:inline}
+ .matrix th a{padding-block:5px}
+}
+
+@media screen{
+ body.design-c header.siteHead{border:0}
+ .design-c .systemLine{width:min(91.2%,1295px);margin:auto;color:#103867;font:660 clamp(16px,1.72vw,25px)/1.3 Inter,'Segoe UI',sans-serif;letter-spacing:-.033em;padding:0 0 16px}
+ .design-c .resources{border-bottom:1px solid #c6d7ec}
+ .design-c .resources .bar{width:min(91.2%,1295px);border-top:1px solid #dae5f0;padding-block:12px}
+ .design-c header.siteHead .wrap{padding-bottom:9px}
+ .design-c .referenceLinks{display:flex;align-items:center;gap:14px;color:#6b89a5;margin-top:3px}
+ .design-c .referenceLinks button{min-height:36px;font:635 15px/1.4 Inter,'Segoe UI',sans-serif;color:#104480;background:none;letter-spacing:-.015em;text-decoration:underline;text-decoration-color:#8ba7c5;text-underline-offset:4px;border:0;padding:0;cursor:pointer}
+ .design-c .referenceLinks button:hover{color:#06192f;text-decoration-color:currentColor}
+ #roadmap .lead{padding-block:18px!important}
+ #dialog:has(.reference){background:#fff;color-scheme:light;border:1px solid #6b89a5}
+ #dialog:has(.reference) .dlgbar{color:#fff;background:#0b294e}
+ #dialog:has(.reference) .dlgbar button{color:#fff;border-color:#7896ba;min-width:40px;min-height:40px}
+ #dialog:has(.reference) #modal h2{color:#0b294e}
+ #dialog .reference{--navy:#104480;color:#233a54;line-height:1.5}
+ #dialog #modal .reference p{color:#263f5b}
+ #dialog .reference a:focus-visible{outline-color:#104480}
+ #dialog .reference .matrix td{text-align:left}
+ #dialog .reference td:first-of-type:before{line-height:1.35}
+ #dialog .reference table{margin-top:17px}
+ #dialog .reference .guide{font-size:15px;line-height:1.5;margin:14px 0}
+ #dialog .reference a{color:#104480}
+ #dialog .reference .gates .attackHead{color:white}
+ #dialog .reference .gates td:first-of-type{color:#992037}
+ #dialog .reference .matrix td{min-width:0}
+ @media(max-width:865px){.design-c .systemLine,.design-c .resources .bar{width:93.7%}}
+ @media(max-width:706px){.design-c .systemLine,.design-c .resources .bar{width:90%}.design-c .systemLine{font-size:16px;padding-bottom:14px}.design-c .referenceLinks button{min-height:42px}}
+ @media(pointer:coarse){.design-c .referenceLinks button{min-height:44px}}
+}
+
 </style><script>document.documentElement.dataset.view=['a','b','c'].includes(new URLSearchParams(location.search).get('view'))?new URLSearchParams(location.search).get('view'):'a'</script></head>
 <body class="design-c">
-<a class="skip" href="#roadmap">Skip to the interactive roadmap</a><header class="mast">
+<a class="skip" href="#roadmap">Skip to the interactive roadmap</a><header class="siteHead mast">
  <div class="wrap">
   <div class="identity">
-   <a class="brand" href="mis-home.html" aria-label="Machine-Identity-Security.com home"><picture><source media="(max-width:550px)" srcset="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNDQwIiBoZWlnaHQ9IjM0OCIgdmlld0JveD0iMTMgMjA3IDE0NDAgMzQ4IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9Ik1hY2hpbmUtSWRlbnRpdHktU2VjdXJpdHkuY29tIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPgo8dGl0bGU+TWFjaGluZS1JZGVudGl0eS1TZWN1cml0eS5jb208L3RpdGxlPgo8ZyBmaWxsPSIjMDAwMDAwIj4NCiAgICA8cGF0aCBkPSJNODcuNiAyNTUuOUwyMTkuNSAzMzIuN0wxNjIuNCAzNjguNEwxNDQuMiAzNTcuOFY0NjUuNEw4Ny42IDQ5Ny45WiIvPg0KICAgIDxwYXRoIGQ9Ik0yODEuNiAzNjdMMzUxLjUgMzI1LjhWNTAxTDI4MS42IDQ2NS40WiIvPg0KICA8L2c+CjxnIGZpbGw9IiMxMDQ0ODAiPg0KICAgIDxwYXRoIGQ9Ik0xNjEuNCAzNjcuOUwzNTEuNSAyNTNWMzI3LjRMMjIyLjcgNDAzLjNaIi8+DQogICAgPHBhdGggZD0iTTE1My4yIDM3NC4yTDIxNC4yIDQwOC42VjQ2NS42TDE1My4yIDUwMS4zWiIvPg0KICA8L2c+CjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAgLTYxKSI+CjxnIGZpbGw9IiMwMDAwMDAiPgo8cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0MDMuMSAwKSIgZD0iTTAgNDE4VjMzMEgyMkw0Ni42IDM3NS4yTDcxLjQgMzMwSDkzVjQxOEg3Mi45VjM2NS44TDUxLjkgNDAzSDQxLjFMMjAuMyAzNjUuOFY0MThaIi8+CjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDUwMy45IDApIiBkPSJNMi42IDM2MC45QzEwLjcgMzU0LjUgMjAuMyAzNTAuNyAzMC4yIDM1MC43QzQ4LjcgMzUwLjcgNTcuOSAzNjAuNSA1Ny45IDM3Ny41VjQxOEgzOS43VjQxMi4yQzM1IDQxNy4xIDI5LjEgNDE5LjYgMjEuNSA0MTkuNkM4LjUgNDE5LjYgMCA0MTEuMSAwIDM5OC44QzAgMzg1LjMgMTAuMSAzNzcuMiAyNS44IDM3Ny4ySDM4LjRDMzggMzcwLjQgMzQuMSAzNjcuMSAyNy4xIDM2Ny4xQzIwLjkgMzY3LjEgMTUuMyAzNjkuNCAxMC43IDM3My41Wk0zOC41IDM5MEgyOC4xQzIyLjUgMzkwIDE5LjIgMzkyLjIgMTkuMiAzOTYuN0MxOS4yIDQwMC44IDIyLjUgNDAzLjQgMjcuMiA0MDMuNEMzMy42IDQwMy40IDM4LjUgMzk5LjIgMzguNSAzOTMuMloiLz4KPHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNTY4IDApIiBkPSJNNTkuMiAzNjIuOUw0Ni45IDM3NS42QzQzLjIgMzcwLjkgMzguOSAzNjguOSAzMy43IDM2OC45QzI1LjMgMzY4LjkgMjAgMzc1LjcgMjAgMzg1LjJDMjAgMzk0LjggMjUuMyA0MDEuMiAzMy43IDQwMS4yQzM5LjEgNDAxLjIgNDMuNCAzOTkuMSA0Ny4xIDM5NC42TDU5LjYgNDA2LjlDNTMuMyA0MTUuMyA0NC45IDQxOS41IDMzLjcgNDE5LjVDMTQuMyA0MTkuNSAuMiA0MDUuNCAuMiAzODUuMkMuMiAzNjUuMSAxNC4zIDM1MC43IDMzLjcgMzUwLjdDNDQuOSAzNTAuNyA1My43IDM1NS4xIDU5LjIgMzYyLjlaIi8+CjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDYzMiAwKSIgZD0iTTAgMzI2SDIwLjFWMzU4LjFDMjUgMzUzLjMgMzAuNSAzNTAuNyAzOC40IDM1MC43QzUyLjYgMzUwLjcgNjEuMyAzNjAuNiA2MS4zIDM3Ni44VjQxOEg0MS40VjM4MS43QzQxLjQgMzczLjQgMzcuOSAzNjkuMiAzMS4yIDM2OS4yQzI0LjQgMzY5LjIgMjAuMSAzNzQuNSAyMC4xIDM4Mi43VjQxOEgwWiIvPgo8cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg3MDEuMSAwKSIgZD0iTTEuNiAzNTIuMUgyMS42VjQxOEgxLjZaTTIzLjIgMzMzLjFBMTEuNiAxMS42IDAgMSAxIDAgMzMzLjFBMTEuNiAxMS42IDAgMSAxIDIzLjIgMzMzLjFaIi8+CjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDczMi44IDApIiBkPSJNMCAzNTIuMUgxOS4xVjM1OS4zQzIzLjggMzUzLjYgMjkuOSAzNTAuNyAzNy44IDM1MC43QzUyLjQgMzUwLjcgNjAuOCAzNjAuNyA2MC44IDM3Ni43VjQxOEg0MC45VjM4MS41QzQwLjkgMzczLjYgMzcuNSAzNjkuMiAzMC45IDM2OS4yQzI0LjEgMzY5LjIgMTkuOSAzNzQuNSAxOS45IDM4Mi42VjQxOEgwWiIvPgo8cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg4MDAuOCAwKSIgZD0iTTYyLjYgMzkwLjlIMjAuM0MyMS43IDM5OC42IDI3LjMgNDAyLjUgMzUgNDAyLjVDNDEuMSA0MDIuNSA0NS40IDQwMC41IDQ5IDM5Ni43TDYwLjYgNDA2LjlDNTQuNiA0MTQuOCA0Ni4zIDQxOS41IDMzLjggNDE5LjVDMTMuNyA0MTkuNSAuMiA0MDUuMyAuMiAzODVDLjIgMzY1LjUgMTMuMiAzNTAuNyAzMi4xIDM1MC43QzUyLjggMzUwLjcgNjMgMzY2LjEgNjMgMzg1LjZDNjMgMzg3LjQgNjIuOSAzODkuMiA2Mi42IDM5MC45Wk0yMC4zIDM3OEg0My45QzQyLjkgMzcxLjIgMzkuMiAzNjcuMyAzMiAzNjcuM0MyNS44IDM2Ny4zIDIxLjYgMzcxLjEgMjAuMyAzNzhaIi8+CjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDkxNiAwKSIgZD0iTTAgMzMwSDIwLjhWNDE4SDBaIi8+CjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDk0NC4xIDApIiBkPSJNNDYuNiAzMjZINjYuNlY0MThINDcuOFY0MTAuOUM0Mi44IDQxNi43IDM3LjEgNDE5LjUgMjkuMiA0MTkuNUMxMi40IDQxOS41IC4zIDQwNS45IC4zIDM4NS4xQy4zIDM2NC4zIDEyLjcgMzUwLjcgMjkgMzUwLjdDMzYuOCAzNTAuNyA0Mi4xIDM1My4zIDQ2LjYgMzU4LjFaTTQ3LjIgMzg1LjFDNDcuMiAzNzUuNiA0MS42IDM2OC45IDMzLjYgMzY4LjlDMjUuNiAzNjguOSAyMC4yIDM3NS42IDIwLjIgMzg1LjFDMjAuMiAzOTQuNSAyNS42IDQwMS4xIDMzLjYgNDAxLjFDNDEuNiA0MDEuMSA0Ny4yIDM5NC41IDQ3LjIgMzg1LjFaIi8+CjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEwMTcgMCkiIGQ9Ik02Mi42IDM5MC45SDIwLjNDMjEuNyAzOTguNiAyNy4zIDQwMi41IDM1IDQwMi41QzQxLjEgNDAyLjUgNDUuNCA0MDAuNSA0OSAzOTYuN0w2MC42IDQwNi45QzU0LjYgNDE0LjggNDYuMyA0MTkuNSAzMy44IDQxOS41QzEzLjcgNDE5LjUgLjIgNDA1LjMgLjIgMzg1Qy4yIDM2NS41IDEzLjIgMzUwLjcgMzIuMSAzNTAuN0M1Mi44IDM1MC43IDYzIDM2Ni4xIDYzIDM4NS42QzYzIDM4Ny40IDYyLjkgMzg5LjIgNjIuNiAzOTAuOVpNMjAuMyAzNzhINDMuOUM0Mi45IDM3MS4yIDM5LjIgMzY3LjMgMzIgMzY3LjNDMjUuOCAzNjcuMyAyMS42IDM3MS4xIDIwLjMgMzc4WiIvPgo8cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMDg1LjcgMCkiIGQ9Ik0wIDM1Mi4xSDE5LjFWMzU5LjNDMjMuOCAzNTMuNiAyOS45IDM1MC43IDM3LjggMzUwLjdDNTIuNCAzNTAuNyA2MC44IDM2MC43IDYwLjggMzc2LjdWNDE4SDQwLjlWMzgxLjVDNDAuOSAzNzMuNiAzNy41IDM2OS4yIDMwLjkgMzY5LjJDMjQuMSAzNjkuMiAxOS45IDM3NC41IDE5LjkgMzgyLjZWNDE4SDBaIi8+CjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDExNDkgMCkiIGQ9Ik05LjEgMzMzLjlIMjguOFYzNTIuMUg0My42VjM2OS4xSDI4LjhWMzkyLjZDMjguOCAzOTguOCAzMSA0MDEgMzYgNDAxQzM4LjEgNDAxIDQwIDQwMC41IDQyLjEgMzk5LjZMNDUuNCA0MTUuM0M0MS4zIDQxNy43IDM2LjggNDE5LjEgMzEuMiA0MTkuMUMxNi41IDQxOS4xIDkuMSA0MTIgOS4xIDM5Ni41VjM2OS4xSDBWMzUyLjFIOS4xWiIvPgo8cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMTk3LjMgMCkiIGQ9Ik0xLjYgMzUyLjFIMjEuNlY0MThIMS42Wk0yMy4yIDMzMy4xQTExLjYgMTEuNiAwIDEgMSAwIDMzMy4xQTExLjYgMTEuNiAwIDEgMSAyMy4yIDMzMy4xWiIvPgo8cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMjI1IDApIiBkPSJNOS4xIDMzMy45SDI4LjhWMzUyLjFINDMuNlYzNjkuMUgyOC44VjM5Mi42QzI4LjggMzk4LjggMzEgNDAxIDM2IDQwMUMzOC4xIDQwMSA0MCA0MDAuNSA0Mi4xIDM5OS42TDQ1LjQgNDE1LjNDNDEuMyA0MTcuNyAzNi44IDQxOS4xIDMxLjIgNDE5LjFDMTYuNSA0MTkuMSA5LjEgNDEyIDkuMSAzOTYuNVYzNjkuMUgwVjM1Mi4xSDkuMVoiLz4KPHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTI3Mi4yIDApIiBkPSJNMCAzNTIuMUgyMS41TDM1LjggMzkxLjJMNDkuMSAzNTIuMUg3MC42TDQ0LjEgNDIwLjVDMzcuNSA0MzcuNyAzMS4zIDQ0NC42IDE3LjggNDQ0LjZDMTIuMyA0NDQuNiA4LjMgNDQzLjQgMy44IDQ0MS4yTDguNSA0MjUuMUMxMS4zIDQyNi4yIDEzLjYgNDI2LjcgMTYuMyA0MjYuN0MyMCA0MjYuNyAyMi43IDQyNC43IDI1LjQgNDE3LjFaIi8+CjwvZz48ZyBmaWxsPSIjMTA0NDgwIj4KPHBhdGggZD0iTTg3MSAzNzUuNUg5MDcuNFYzOTNIODcxWk0xMzQyLjIgMzc1LjVIMTM3OS43VjM5M0gxMzQyLjJaIi8+CjwvZz4KPC9nPgo8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgtOTgyIDY1KSI+CjxnIGZpbGw9IiMwMDAwMDAiPgo8cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMzgzLjUgMCkiIGQ9Ik02NS45IDMzOC40TDU1LjcgMzU0LjRDNDguMyAzNDguOCA0MS42IDM0Ni40IDM0LjcgMzQ2LjRDMjcuNyAzNDYuNCAyMy43IDM0OS42IDIzLjcgMzU0LjFDMjMuNyAzNTkuMiAyNy44IDM2MS4zIDQxLjUgMzY0LjdDNTkuNCAzNjkuMSA2Ny4zIDM3Ni45IDY3LjMgMzkxLjNDNjcuMyA0MDguNiA1NC42IDQxOS41IDM0IDQxOS41QzIxLjEgNDE5LjUgOC45IDQxNS4yIDAgNDA2LjZMMTAuOSAzOTEuNEMxOC42IDM5Ny44IDI2LjEgNDAwLjkgMzQuNyA0MDAuOUM0Mi41IDQwMC45IDQ2LjIgMzk4IDQ2LjIgMzkzLjFDNDYuMiAzODguMiA0Mi4zIDM4NiAyOC4zIDM4Mi43QzExLjcgMzc4LjMgMy4xIDM3MS43IDMuMSAzNTUuNkMzLjEgMzM5LjcgMTUuOCAzMjcuNyAzNC45IDMyNy43QzQ2LjkgMzI3LjcgNTcuMSAzMzEuNSA2NS45IDMzOC40WiIvPgo8cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNDU2IDApIiBkPSJNNjIuNiAzOTAuOUgyMC4zQzIxLjcgMzk4LjYgMjcuMyA0MDIuNSAzNSA0MDIuNUM0MS4xIDQwMi41IDQ1LjQgNDAwLjUgNDkgMzk2LjdMNjAuNiA0MDYuOUM1NC42IDQxNC44IDQ2LjMgNDE5LjUgMzMuOCA0MTkuNUMxMy43IDQxOS41IC4yIDQwNS4zIC4yIDM4NUMuMiAzNjUuNSAxMy4yIDM1MC43IDMyLjEgMzUwLjdDNTIuOCAzNTAuNyA2MyAzNjYuMSA2MyAzODUuNkM2MyAzODcuNCA2Mi45IDM4OS4yIDYyLjYgMzkwLjlaTTIwLjMgMzc4SDQzLjlDNDIuOSAzNzEuMiAzOS4yIDM2Ny4zIDMyIDM2Ny4zQzI1LjggMzY3LjMgMjEuNiAzNzEuMSAyMC4zIDM3OFoiLz4KPHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTUyNCAwKSIgZD0iTTU5LjIgMzYyLjlMNDYuOSAzNzUuNkM0My4yIDM3MC45IDM4LjkgMzY4LjkgMzMuNyAzNjguOUMyNS4zIDM2OC45IDIwIDM3NS43IDIwIDM4NS4yQzIwIDM5NC44IDI1LjMgNDAxLjIgMzMuNyA0MDEuMkMzOS4xIDQwMS4yIDQzLjQgMzk5LjEgNDcuMSAzOTQuNkw1OS42IDQwNi45QzUzLjMgNDE1LjMgNDQuOSA0MTkuNSAzMy43IDQxOS41QzE0LjMgNDE5LjUgLjIgNDA1LjQgLjIgMzg1LjJDLjIgMzY1LjEgMTQuMyAzNTAuNyAzMy43IDM1MC43QzQ0LjkgMzUwLjcgNTMuNyAzNTUuMSA1OS4yIDM2Mi45WiIvPgo8cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNTg3IDApIiBkPSJNLjMgMzUyLjFIMjAuM1YzODguNUMyMC4zIDM5Ni4yIDIzLjggNDAxLjEgMzAuMyA0MDEuMUMzNy4yIDQwMS4xIDQxLjYgMzk1LjYgNDEuNiAzODcuNVYzNTIuMUg2MS43VjQxOEg0Mi41VjQxMC44QzM3LjkgNDE2LjMgMzEuOCA0MTkuNSAyMy42IDQxOS41QzguOCA0MTkuNSAuMyA0MDkuNiAuMyAzOTMuNVoiLz4KPHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTY1OCAwKSIgZD0iTS40IDM1Mi4xSDE5LjlWMzYwLjVDMjQuNCAzNTMuOCAzMC42IDM1MC43IDM5LjcgMzUwLjdINDMuMkw0MC44IDM3MC4yQzM5IDM3MCAzNy40IDM2OS45IDM2LjIgMzY5LjlDMjUuOSAzNjkuOSAyMC42IDM3NS45IDIwLjYgMzg3LjdWNDE4SC40WiIvPgo8cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNzA0LjggMCkiIGQ9Ik0xLjYgMzUyLjFIMjEuNlY0MThIMS42Wk0yMy4yIDMzMy4xQTExLjYgMTEuNiAwIDEgMSAwIDMzMy4xQTExLjYgMTEuNiAwIDEgMSAyMy4yIDMzMy4xWiIvPgo8cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNzMzLjMgMCkiIGQ9Ik05LjEgMzMzLjlIMjguOFYzNTIuMUg0My42VjM2OS4xSDI4LjhWMzkyLjZDMjguOCAzOTguOCAzMSA0MDEgMzYgNDAxQzM4LjEgNDAxIDQwIDQwMC41IDQyLjEgMzk5LjZMNDUuNCA0MTUuM0M0MS4zIDQxNy43IDM2LjggNDE5LjEgMzEuMiA0MTkuMUMxNi41IDQxOS4xIDkuMSA0MTIgOS4xIDM5Ni41VjM2OS4xSDBWMzUyLjFIOS4xWiIvPgo8cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNzgwLjUgMCkiIGQ9Ik0wIDM1Mi4xSDIxLjVMMzUuOCAzOTEuMkw0OS4xIDM1Mi4xSDcwLjZMNDQuMSA0MjAuNUMzNy41IDQzNy43IDMxLjMgNDQ0LjYgMTcuOCA0NDQuNkMxMi4zIDQ0NC42IDguMyA0NDMuNCAzLjggNDQxLjJMOC41IDQyNS4xQzExLjMgNDI2LjIgMTMuNiA0MjYuNyAxNi4zIDQyNi43QzIwIDQyNi43IDIyLjcgNDI0LjcgMjUuNCA0MTcuMVoiLz4KPC9nPjxnIGZpbGw9IiMxMDQ0ODAiPgo8Y2lyY2xlIGN4PSIxODU2IiBjeT0iNDA3LjEiIHI9IjEyLjMiLz4KPHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTg3Mi41IDApIiBkPSJNNTkuMiAzNjIuOUw0Ni45IDM3NS42QzQzLjIgMzcwLjkgMzguOSAzNjguOSAzMy43IDM2OC45QzI1LjMgMzY4LjkgMjAgMzc1LjcgMjAgMzg1LjJDMjAgMzk0LjggMjUuMyA0MDEuMiAzMy43IDQwMS4yQzM5LjEgNDAxLjIgNDMuNCAzOTkuMSA0Ny4xIDM5NC42TDU5LjYgNDA2LjlDNTMuMyA0MTUuMyA0NC45IDQxOS41IDMzLjcgNDE5LjVDMTQuMyA0MTkuNSAuMiA0MDUuNCAuMiAzODUuMkMuMiAzNjUuMSAxNC4zIDM1MC43IDMzLjcgMzUwLjdDNDQuOSAzNTAuNyA1My43IDM1NS4xIDU5LjIgMzYyLjlaIi8+CjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE5MzMgMCkiIGQ9Ik0uNSAzODVDLjUgMzY1LjIgMTUuMSAzNTAuNyAzNC44IDM1MC43QzU0LjcgMzUwLjcgNjkuMSAzNjUuMiA2OS4xIDM4NUM2OS4xIDQwNSA1NC43IDQxOS41IDM0LjggNDE5LjVDMTUuMSA0MTkuNSAuNSA0MDUgLjUgMzg1Wk0yMC41IDM4NUMyMC41IDM5NC41IDI2LjIgNDAxLjEgMzQuOCA0MDEuMUM0My4yIDQwMS4xIDQ5LjEgMzk0LjUgNDkuMSAzODVDNDkuMSAzNzUuNSA0My4yIDM2OSAzNC44IDM2OUMyNi4yIDM2OSAyMC41IDM3NS41IDIwLjUgMzg1WiIvPgo8cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyMDA3LjggMCkiIGQ9Ik0uMiAzNTIuMUgxOS4zVjM1OC45QzI0LjIgMzUzLjUgMjkuNiAzNTAuNyAzNy4yIDM1MC43QzQ1LjQgMzUwLjcgNTIuMiAzNTQuMyA1Ni4xIDM2MS4xQzYyLjQgMzU0LjMgNjkuMiAzNTAuNyA3Ny44IDM1MC43QzkzLjUgMzUwLjcgMTAyIDM2MC42IDEwMiAzNzYuNlY0MThIODIuMlYzODJDODIuMiAzNzMuOSA3OC42IDM2OS4xIDcyLjEgMzY5LjFDNjUuNiAzNjkuMSA2MS42IDM3NC43IDYxLjYgMzgyLjhWNDE4SDQxLjRWMzgyQzQxLjQgMzczLjkgMzggMzY5LjEgMzEuNCAzNjkuMUMyNC42IDM2OS4xIDIwIDM3NC42IDIwIDM4Mi44VjQxOEguMloiLz4KPC9nPgo8L2c+Cjwvc3ZnPg=="><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMTcyIiBoZWlnaHQ9IjMyNiIgdmlld0JveD0iMCAyMTQgMjE3MiAzMjYiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iTWFjaGluZS1JZGVudGl0eS1TZWN1cml0eS5jb20iIGZpbGwtcnVsZT0iZXZlbm9kZCI+CiAgPHRpdGxlPk1hY2hpbmUtSWRlbnRpdHktU2VjdXJpdHkuY29tPC90aXRsZT4KICA8ZyBmaWxsPSIjMDAwMDAwIj4KICAgIDxwYXRoIGQ9Ik04Ny42IDI1NS45TDIxOS41IDMzMi43TDE2Mi40IDM2OC40TDE0NC4yIDM1Ny44VjQ2NS40TDg3LjYgNDk3LjlaIi8+CiAgICA8cGF0aCBkPSJNMjgxLjYgMzY3TDM1MS41IDMyNS44VjUwMUwyODEuNiA0NjUuNFoiLz4KICA8L2c+CiAgPGcgZmlsbD0iIzEwNDQ4MCI+CiAgICA8cGF0aCBkPSJNMTYxLjQgMzY3LjlMMzUxLjUgMjUzVjMyNy40TDIyMi43IDQwMy4zWiIvPgogICAgPHBhdGggZD0iTTE1My4yIDM3NC4yTDIxNC4yIDQwOC42VjQ2NS42TDE1My4yIDUwMS4zWiIvPgogIDwvZz4KICA8ZyBmaWxsPSIjMDAwMDAwIj4KICAgIDxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQwMy4xIDApIiBkPSJNMCA0MThWMzMwSDIyTDQ2LjYgMzc1LjJMNzEuNCAzMzBIOTNWNDE4SDcyLjlWMzY1LjhMNTEuOSA0MDNINDEuMUwyMC4zIDM2NS44VjQxOFoiLz4KICAgIDxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDUwMy45IDApIiBkPSJNMi42IDM2MC45QzEwLjcgMzU0LjUgMjAuMyAzNTAuNyAzMC4yIDM1MC43QzQ4LjcgMzUwLjcgNTcuOSAzNjAuNSA1Ny45IDM3Ny41VjQxOEgzOS43VjQxMi4yQzM1IDQxNy4xIDI5LjEgNDE5LjYgMjEuNSA0MTkuNkM4LjUgNDE5LjYgMCA0MTEuMSAwIDM5OC44QzAgMzg1LjMgMTAuMSAzNzcuMiAyNS44IDM3Ny4ySDM4LjRDMzggMzcwLjQgMzQuMSAzNjcuMSAyNy4xIDM2Ny4xQzIwLjkgMzY3LjEgMTUuMyAzNjkuNCAxMC43IDM3My41Wk0zOC41IDM5MEgyOC4xQzIyLjUgMzkwIDE5LjIgMzkyLjIgMTkuMiAzOTYuN0MxOS4yIDQwMC44IDIyLjUgNDAzLjQgMjcuMiA0MDMuNEMzMy42IDQwMy40IDM4LjUgMzk5LjIgMzguNSAzOTMuMloiLz4KICAgIDxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDU2OCAwKSIgZD0iTTU5LjIgMzYyLjlMNDYuOSAzNzUuNkM0My4yIDM3MC45IDM4LjkgMzY4LjkgMzMuNyAzNjguOUMyNS4zIDM2OC45IDIwIDM3NS43IDIwIDM4NS4yQzIwIDM5NC44IDI1LjMgNDAxLjIgMzMuNyA0MDEuMkMzOS4xIDQwMS4yIDQzLjQgMzk5LjEgNDcuMSAzOTQuNkw1OS42IDQwNi45QzUzLjMgNDE1LjMgNDQuOSA0MTkuNSAzMy43IDQxOS41QzE0LjMgNDE5LjUgLjIgNDA1LjQgLjIgMzg1LjJDLjIgMzY1LjEgMTQuMyAzNTAuNyAzMy43IDM1MC43QzQ0LjkgMzUwLjcgNTMuNyAzNTUuMSA1OS4yIDM2Mi45WiIvPgogICAgPHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNjMyIDApIiBkPSJNMCAzMjZIMjAuMVYzNTguMUMyNSAzNTMuMyAzMC41IDM1MC43IDM4LjQgMzUwLjdDNTIuNiAzNTAuNyA2MS4zIDM2MC42IDYxLjMgMzc2LjhWNDE4SDQxLjRWMzgxLjdDNDEuNCAzNzMuNCAzNy45IDM2OS4yIDMxLjIgMzY5LjJDMjQuNCAzNjkuMiAyMC4xIDM3NC41IDIwLjEgMzgyLjdWNDE4SDBaIi8+CiAgICA8cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg3MDEuMSAwKSIgZD0iTTEuNiAzNTIuMUgyMS42VjQxOEgxLjZaTTIzLjIgMzMzLjFBMTEuNiAxMS42IDAgMSAxIDAgMzMzLjFBMTEuNiAxMS42IDAgMSAxIDIzLjIgMzMzLjFaIi8+CiAgICA8cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg3MzIuOCAwKSIgZD0iTTAgMzUyLjFIMTkuMVYzNTkuM0MyMy44IDM1My42IDI5LjkgMzUwLjcgMzcuOCAzNTAuN0M1Mi40IDM1MC43IDYwLjggMzYwLjcgNjAuOCAzNzYuN1Y0MThINDAuOVYzODEuNUM0MC45IDM3My42IDM3LjUgMzY5LjIgMzAuOSAzNjkuMkMyNC4xIDM2OS4yIDE5LjkgMzc0LjUgMTkuOSAzODIuNlY0MThIMFoiLz4KICAgIDxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDgwMC44IDApIiBkPSJNNjIuNiAzOTAuOUgyMC4zQzIxLjcgMzk4LjYgMjcuMyA0MDIuNSAzNSA0MDIuNUM0MS4xIDQwMi41IDQ1LjQgNDAwLjUgNDkgMzk2LjdMNjAuNiA0MDYuOUM1NC42IDQxNC44IDQ2LjMgNDE5LjUgMzMuOCA0MTkuNUMxMy43IDQxOS41IC4yIDQwNS4zIC4yIDM4NUMuMiAzNjUuNSAxMy4yIDM1MC43IDMyLjEgMzUwLjdDNTIuOCAzNTAuNyA2MyAzNjYuMSA2MyAzODUuNkM2MyAzODcuNCA2Mi45IDM4OS4yIDYyLjYgMzkwLjlaTTIwLjMgMzc4SDQzLjlDNDIuOSAzNzEuMiAzOS4yIDM2Ny4zIDMyIDM2Ny4zQzI1LjggMzY3LjMgMjEuNiAzNzEuMSAyMC4zIDM3OFoiLz4KICAgIDxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDkxNiAwKSIgZD0iTTAgMzMwSDIwLjhWNDE4SDBaIi8+CiAgICA8cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg5NDQuMSAwKSIgZD0iTTQ2LjYgMzI2SDY2LjZWNDE4SDQ3LjhWNDEwLjlDNDIuOCA0MTYuNyAzNy4xIDQxOS41IDI5LjIgNDE5LjVDMTIuNCA0MTkuNSAuMyA0MDUuOSAuMyAzODUuMUMuMyAzNjQuMyAxMi43IDM1MC43IDI5IDM1MC43QzM2LjggMzUwLjcgNDIuMSAzNTMuMyA0Ni42IDM1OC4xWk00Ny4yIDM4NS4xQzQ3LjIgMzc1LjYgNDEuNiAzNjguOSAzMy42IDM2OC45QzI1LjYgMzY4LjkgMjAuMiAzNzUuNiAyMC4yIDM4NS4xQzIwLjIgMzk0LjUgMjUuNiA0MDEuMSAzMy42IDQwMS4xQzQxLjYgNDAxLjEgNDcuMiAzOTQuNSA0Ny4yIDM4NS4xWiIvPgogICAgPHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAxNyAwKSIgZD0iTTYyLjYgMzkwLjlIMjAuM0MyMS43IDM5OC42IDI3LjMgNDAyLjUgMzUgNDAyLjVDNDEuMSA0MDIuNSA0NS40IDQwMC41IDQ5IDM5Ni43TDYwLjYgNDA2LjlDNTQuNiA0MTQuOCA0Ni4zIDQxOS41IDMzLjggNDE5LjVDMTMuNyA0MTkuNSAuMiA0MDUuMyAuMiAzODVDLjIgMzY1LjUgMTMuMiAzNTAuNyAzMi4xIDM1MC43QzUyLjggMzUwLjcgNjMgMzY2LjEgNjMgMzg1LjZDNjMgMzg3LjQgNjIuOSAzODkuMiA2Mi42IDM5MC45Wk0yMC4zIDM3OEg0My45QzQyLjkgMzcxLjIgMzkuMiAzNjcuMyAzMiAzNjcuM0MyNS44IDM2Ny4zIDIxLjYgMzcxLjEgMjAuMyAzNzhaIi8+CiAgICA8cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMDg1LjcgMCkiIGQ9Ik0wIDM1Mi4xSDE5LjFWMzU5LjNDMjMuOCAzNTMuNiAyOS45IDM1MC43IDM3LjggMzUwLjdDNTIuNCAzNTAuNyA2MC44IDM2MC43IDYwLjggMzc2LjdWNDE4SDQwLjlWMzgxLjVDNDAuOSAzNzMuNiAzNy41IDM2OS4yIDMwLjkgMzY5LjJDMjQuMSAzNjkuMiAxOS45IDM3NC41IDE5LjkgMzgyLjZWNDE4SDBaIi8+CiAgICA8cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMTQ5IDApIiBkPSJNOS4xIDMzMy45SDI4LjhWMzUyLjFINDMuNlYzNjkuMUgyOC44VjM5Mi42QzI4LjggMzk4LjggMzEgNDAxIDM2IDQwMUMzOC4xIDQwMSA0MCA0MDAuNSA0Mi4xIDM5OS42TDQ1LjQgNDE1LjNDNDEuMyA0MTcuNyAzNi44IDQxOS4xIDMxLjIgNDE5LjFDMTYuNSA0MTkuMSA5LjEgNDEyIDkuMSAzOTYuNVYzNjkuMUgwVjM1Mi4xSDkuMVoiLz4KICAgIDxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDExOTcuMyAwKSIgZD0iTTEuNiAzNTIuMUgyMS42VjQxOEgxLjZaTTIzLjIgMzMzLjFBMTEuNiAxMS42IDAgMSAxIDAgMzMzLjFBMTEuNiAxMS42IDAgMSAxIDIzLjIgMzMzLjFaIi8+CiAgICA8cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMjI1IDApIiBkPSJNOS4xIDMzMy45SDI4LjhWMzUyLjFINDMuNlYzNjkuMUgyOC44VjM5Mi42QzI4LjggMzk4LjggMzEgNDAxIDM2IDQwMUMzOC4xIDQwMSA0MCA0MDAuNSA0Mi4xIDM5OS42TDQ1LjQgNDE1LjNDNDEuMyA0MTcuNyAzNi44IDQxOS4xIDMxLjIgNDE5LjFDMTYuNSA0MTkuMSA5LjEgNDEyIDkuMSAzOTYuNVYzNjkuMUgwVjM1Mi4xSDkuMVoiLz4KICAgIDxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEyNzIuMiAwKSIgZD0iTTAgMzUyLjFIMjEuNUwzNS44IDM5MS4yTDQ5LjEgMzUyLjFINzAuNkw0NC4xIDQyMC41QzM3LjUgNDM3LjcgMzEuMyA0NDQuNiAxNy44IDQ0NC42QzEyLjMgNDQ0LjYgOC4zIDQ0My40IDMuOCA0NDEuMkw4LjUgNDI1LjFDMTEuMyA0MjYuMiAxMy42IDQyNi43IDE2LjMgNDI2LjdDMjAgNDI2LjcgMjIuNyA0MjQuNyAyNS40IDQxNy4xWiIvPgogICAgPHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTM4My41IDApIiBkPSJNNjUuOSAzMzguNEw1NS43IDM1NC40QzQ4LjMgMzQ4LjggNDEuNiAzNDYuNCAzNC43IDM0Ni40QzI3LjcgMzQ2LjQgMjMuNyAzNDkuNiAyMy43IDM1NC4xQzIzLjcgMzU5LjIgMjcuOCAzNjEuMyA0MS41IDM2NC43QzU5LjQgMzY5LjEgNjcuMyAzNzYuOSA2Ny4zIDM5MS4zQzY3LjMgNDA4LjYgNTQuNiA0MTkuNSAzNCA0MTkuNUMyMS4xIDQxOS41IDguOSA0MTUuMiAwIDQwNi42TDEwLjkgMzkxLjRDMTguNiAzOTcuOCAyNi4xIDQwMC45IDM0LjcgNDAwLjlDNDIuNSA0MDAuOSA0Ni4yIDM5OCA0Ni4yIDM5My4xQzQ2LjIgMzg4LjIgNDIuMyAzODYgMjguMyAzODIuN0MxMS43IDM3OC4zIDMuMSAzNzEuNyAzLjEgMzU1LjZDMy4xIDMzOS43IDE1LjggMzI3LjcgMzQuOSAzMjcuN0M0Ni45IDMyNy43IDU3LjEgMzMxLjUgNjUuOSAzMzguNFoiLz4KICAgIDxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE0NTYgMCkiIGQ9Ik02Mi42IDM5MC45SDIwLjNDMjEuNyAzOTguNiAyNy4zIDQwMi41IDM1IDQwMi41QzQxLjEgNDAyLjUgNDUuNCA0MDAuNSA0OSAzOTYuN0w2MC42IDQwNi45QzU0LjYgNDE0LjggNDYuMyA0MTkuNSAzMy44IDQxOS41QzEzLjcgNDE5LjUgLjIgNDA1LjMgLjIgMzg1Qy4yIDM2NS41IDEzLjIgMzUwLjcgMzIuMSAzNTAuN0M1Mi44IDM1MC43IDYzIDM2Ni4xIDYzIDM4NS42QzYzIDM4Ny40IDYyLjkgMzg5LjIgNjIuNiAzOTAuOVpNMjAuMyAzNzhINDMuOUM0Mi45IDM3MS4yIDM5LjIgMzY3LjMgMzIgMzY3LjNDMjUuOCAzNjcuMyAyMS42IDM3MS4xIDIwLjMgMzc4WiIvPgogICAgPHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTUyNCAwKSIgZD0iTTU5LjIgMzYyLjlMNDYuOSAzNzUuNkM0My4yIDM3MC45IDM4LjkgMzY4LjkgMzMuNyAzNjguOUMyNS4zIDM2OC45IDIwIDM3NS43IDIwIDM4NS4yQzIwIDM5NC44IDI1LjMgNDAxLjIgMzMuNyA0MDEuMkMzOS4xIDQwMS4yIDQzLjQgMzk5LjEgNDcuMSAzOTQuNkw1OS42IDQwNi45QzUzLjMgNDE1LjMgNDQuOSA0MTkuNSAzMy43IDQxOS41QzE0LjMgNDE5LjUgLjIgNDA1LjQgLjIgMzg1LjJDLjIgMzY1LjEgMTQuMyAzNTAuNyAzMy43IDM1MC43QzQ0LjkgMzUwLjcgNTMuNyAzNTUuMSA1OS4yIDM2Mi45WiIvPgogICAgPHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTU4NyAwKSIgZD0iTS4zIDM1Mi4xSDIwLjNWMzg4LjVDMjAuMyAzOTYuMiAyMy44IDQwMS4xIDMwLjMgNDAxLjFDMzcuMiA0MDEuMSA0MS42IDM5NS42IDQxLjYgMzg3LjVWMzUyLjFINjEuN1Y0MThINDIuNVY0MTAuOEMzNy45IDQxNi4zIDMxLjggNDE5LjUgMjMuNiA0MTkuNUM4LjggNDE5LjUgLjMgNDA5LjYgLjMgMzkzLjVaIi8+CiAgICA8cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNjU4IDApIiBkPSJNLjQgMzUyLjFIMTkuOVYzNjAuNUMyNC40IDM1My44IDMwLjYgMzUwLjcgMzkuNyAzNTAuN0g0My4yTDQwLjggMzcwLjJDMzkgMzcwIDM3LjQgMzY5LjkgMzYuMiAzNjkuOUMyNS45IDM2OS45IDIwLjYgMzc1LjkgMjAuNiAzODcuN1Y0MThILjRaIi8+CiAgICA8cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNzA0LjggMCkiIGQ9Ik0xLjYgMzUyLjFIMjEuNlY0MThIMS42Wk0yMy4yIDMzMy4xQTExLjYgMTEuNiAwIDEgMSAwIDMzMy4xQTExLjYgMTEuNiAwIDEgMSAyMy4yIDMzMy4xWiIvPgogICAgPHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTczMy4zIDApIiBkPSJNOS4xIDMzMy45SDI4LjhWMzUyLjFINDMuNlYzNjkuMUgyOC44VjM5Mi42QzI4LjggMzk4LjggMzEgNDAxIDM2IDQwMUMzOC4xIDQwMSA0MCA0MDAuNSA0Mi4xIDM5OS42TDQ1LjQgNDE1LjNDNDEuMyA0MTcuNyAzNi44IDQxOS4xIDMxLjIgNDE5LjFDMTYuNSA0MTkuMSA5LjEgNDEyIDkuMSAzOTYuNVYzNjkuMUgwVjM1Mi4xSDkuMVoiLz4KICAgIDxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE3ODAuNSAwKSIgZD0iTTAgMzUyLjFIMjEuNUwzNS44IDM5MS4yTDQ5LjEgMzUyLjFINzAuNkw0NC4xIDQyMC41QzM3LjUgNDM3LjcgMzEuMyA0NDQuNiAxNy44IDQ0NC42QzEyLjMgNDQ0LjYgOC4zIDQ0My40IDMuOCA0NDEuMkw4LjUgNDI1LjFDMTEuMyA0MjYuMiAxMy42IDQyNi43IDE2LjMgNDI2LjdDMjAgNDI2LjcgMjIuNyA0MjQuNyAyNS40IDQxNy4xWiIvPgogIDwvZz4KICA8ZyBmaWxsPSIjMTA0NDgwIj4KICAgIDxwYXRoIGQ9Ik04NzEgMzc1LjVIOTA3LjRWMzkzSDg3MVpNMTM0Mi4yIDM3NS41SDEzNzkuN1YzOTNIMTM0Mi4yWiIvPgogICAgPGNpcmNsZSBjeD0iMTg1NiIgY3k9IjQwNy4xIiByPSIxMi4zIi8+CiAgICA8cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxODcyLjUgMCkiIGQ9Ik01OS4yIDM2Mi45TDQ2LjkgMzc1LjZDNDMuMiAzNzAuOSAzOC45IDM2OC45IDMzLjcgMzY4LjlDMjUuMyAzNjguOSAyMCAzNzUuNyAyMCAzODUuMkMyMCAzOTQuOCAyNS4zIDQwMS4yIDMzLjcgNDAxLjJDMzkuMSA0MDEuMiA0My40IDM5OS4xIDQ3LjEgMzk0LjZMNTkuNiA0MDYuOUM1My4zIDQxNS4zIDQ0LjkgNDE5LjUgMzMuNyA0MTkuNUMxNC4zIDQxOS41IC4yIDQwNS40IC4yIDM4NS4yQy4yIDM2NS4xIDE0LjMgMzUwLjcgMzMuNyAzNTAuN0M0NC45IDM1MC43IDUzLjcgMzU1LjEgNTkuMiAzNjIuOVoiLz4KICAgIDxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE5MzMgMCkiIGQ9Ik0uNSAzODVDLjUgMzY1LjIgMTUuMSAzNTAuNyAzNC44IDM1MC43QzU0LjcgMzUwLjcgNjkuMSAzNjUuMiA2OS4xIDM4NUM2OS4xIDQwNSA1NC43IDQxOS41IDM0LjggNDE5LjVDMTUuMSA0MTkuNSAuNSA0MDUgLjUgMzg1Wk0yMC41IDM4NUMyMC41IDM5NC41IDI2LjIgNDAxLjEgMzQuOCA0MDEuMUM0My4yIDQwMS4xIDQ5LjEgMzk0LjUgNDkuMSAzODVDNDkuMSAzNzUuNSA0My4yIDM2OSAzNC44IDM2OUMyNi4yIDM2OSAyMC41IDM3NS41IDIwLjUgMzg1WiIvPgogICAgPHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjAwNy44IDApIiBkPSJNLjIgMzUyLjFIMTkuM1YzNTguOUMyNC4yIDM1My41IDI5LjYgMzUwLjcgMzcuMiAzNTAuN0M0NS40IDM1MC43IDUyLjIgMzU0LjMgNTYuMSAzNjEuMUM2Mi40IDM1NC4zIDY5LjIgMzUwLjcgNzcuOCAzNTAuN0M5My41IDM1MC43IDEwMiAzNjAuNiAxMDIgMzc2LjZWNDE4SDgyLjJWMzgyQzgyLjIgMzczLjkgNzguNiAzNjkuMSA3Mi4xIDM2OS4xQzY1LjYgMzY5LjEgNjEuNiAzNzQuNyA2MS42IDM4Mi44VjQxOEg0MS40VjM4MkM0MS40IDM3My45IDM4IDM2OS4xIDMxLjQgMzY5LjFDMjQuNiAzNjkuMSAyMCAzNzQuNiAyMCAzODIuOFY0MThILjJaIi8+CiAgPC9nPgo8L3N2Zz4K" alt="Machine-Identity-Security.com"></picture></a>
-   <p>Bringing business, engineering and security teams together to manage access for applications and AI agents.</p>
+   <a class="brand" href="mis-home.html" aria-label="Machine-Identity-Security.com home"><svg xmlns="http://www.w3.org/2000/svg" width="2172" height="326" viewBox="0 214 2172 326" role="img" aria-label="Machine-Identity-Security.com" fill-rule="evenodd">
+  <title>Machine-Identity-Security.com</title>
+  <g fill="#000000">
+    <path d="M87.6 255.9L219.5 332.7L162.4 368.4L144.2 357.8V465.4L87.6 497.9Z"/>
+    <path d="M281.6 367L351.5 325.8V501L281.6 465.4Z"/>
+  </g>
+  <g fill="#104480">
+    <path d="M161.4 367.9L351.5 253V327.4L222.7 403.3Z"/>
+    <path d="M153.2 374.2L214.2 408.6V465.6L153.2 501.3Z"/>
+  </g>
+  <g fill="#000000">
+    <path transform="translate(403.1 0)" d="M0 418V330H22L46.6 375.2L71.4 330H93V418H72.9V365.8L51.9 403H41.1L20.3 365.8V418Z"/>
+    <path transform="translate(503.9 0)" d="M2.6 360.9C10.7 354.5 20.3 350.7 30.2 350.7C48.7 350.7 57.9 360.5 57.9 377.5V418H39.7V412.2C35 417.1 29.1 419.6 21.5 419.6C8.5 419.6 0 411.1 0 398.8C0 385.3 10.1 377.2 25.8 377.2H38.4C38 370.4 34.1 367.1 27.1 367.1C20.9 367.1 15.3 369.4 10.7 373.5ZM38.5 390H28.1C22.5 390 19.2 392.2 19.2 396.7C19.2 400.8 22.5 403.4 27.2 403.4C33.6 403.4 38.5 399.2 38.5 393.2Z"/>
+    <path transform="translate(568 0)" d="M59.2 362.9L46.9 375.6C43.2 370.9 38.9 368.9 33.7 368.9C25.3 368.9 20 375.7 20 385.2C20 394.8 25.3 401.2 33.7 401.2C39.1 401.2 43.4 399.1 47.1 394.6L59.6 406.9C53.3 415.3 44.9 419.5 33.7 419.5C14.3 419.5 .2 405.4 .2 385.2C.2 365.1 14.3 350.7 33.7 350.7C44.9 350.7 53.7 355.1 59.2 362.9Z"/>
+    <path transform="translate(632 0)" d="M0 326H20.1V358.1C25 353.3 30.5 350.7 38.4 350.7C52.6 350.7 61.3 360.6 61.3 376.8V418H41.4V381.7C41.4 373.4 37.9 369.2 31.2 369.2C24.4 369.2 20.1 374.5 20.1 382.7V418H0Z"/>
+    <path transform="translate(701.1 0)" d="M1.6 352.1H21.6V418H1.6ZM23.2 333.1A11.6 11.6 0 1 1 0 333.1A11.6 11.6 0 1 1 23.2 333.1Z"/>
+    <path transform="translate(732.8 0)" d="M0 352.1H19.1V359.3C23.8 353.6 29.9 350.7 37.8 350.7C52.4 350.7 60.8 360.7 60.8 376.7V418H40.9V381.5C40.9 373.6 37.5 369.2 30.9 369.2C24.1 369.2 19.9 374.5 19.9 382.6V418H0Z"/>
+    <path transform="translate(800.8 0)" d="M62.6 390.9H20.3C21.7 398.6 27.3 402.5 35 402.5C41.1 402.5 45.4 400.5 49 396.7L60.6 406.9C54.6 414.8 46.3 419.5 33.8 419.5C13.7 419.5 .2 405.3 .2 385C.2 365.5 13.2 350.7 32.1 350.7C52.8 350.7 63 366.1 63 385.6C63 387.4 62.9 389.2 62.6 390.9ZM20.3 378H43.9C42.9 371.2 39.2 367.3 32 367.3C25.8 367.3 21.6 371.1 20.3 378Z"/>
+    <path transform="translate(916 0)" d="M0 330H20.8V418H0Z"/>
+    <path transform="translate(944.1 0)" d="M46.6 326H66.6V418H47.8V410.9C42.8 416.7 37.1 419.5 29.2 419.5C12.4 419.5 .3 405.9 .3 385.1C.3 364.3 12.7 350.7 29 350.7C36.8 350.7 42.1 353.3 46.6 358.1ZM47.2 385.1C47.2 375.6 41.6 368.9 33.6 368.9C25.6 368.9 20.2 375.6 20.2 385.1C20.2 394.5 25.6 401.1 33.6 401.1C41.6 401.1 47.2 394.5 47.2 385.1Z"/>
+    <path transform="translate(1017 0)" d="M62.6 390.9H20.3C21.7 398.6 27.3 402.5 35 402.5C41.1 402.5 45.4 400.5 49 396.7L60.6 406.9C54.6 414.8 46.3 419.5 33.8 419.5C13.7 419.5 .2 405.3 .2 385C.2 365.5 13.2 350.7 32.1 350.7C52.8 350.7 63 366.1 63 385.6C63 387.4 62.9 389.2 62.6 390.9ZM20.3 378H43.9C42.9 371.2 39.2 367.3 32 367.3C25.8 367.3 21.6 371.1 20.3 378Z"/>
+    <path transform="translate(1085.7 0)" d="M0 352.1H19.1V359.3C23.8 353.6 29.9 350.7 37.8 350.7C52.4 350.7 60.8 360.7 60.8 376.7V418H40.9V381.5C40.9 373.6 37.5 369.2 30.9 369.2C24.1 369.2 19.9 374.5 19.9 382.6V418H0Z"/>
+    <path transform="translate(1149 0)" d="M9.1 333.9H28.8V352.1H43.6V369.1H28.8V392.6C28.8 398.8 31 401 36 401C38.1 401 40 400.5 42.1 399.6L45.4 415.3C41.3 417.7 36.8 419.1 31.2 419.1C16.5 419.1 9.1 412 9.1 396.5V369.1H0V352.1H9.1Z"/>
+    <path transform="translate(1197.3 0)" d="M1.6 352.1H21.6V418H1.6ZM23.2 333.1A11.6 11.6 0 1 1 0 333.1A11.6 11.6 0 1 1 23.2 333.1Z"/>
+    <path transform="translate(1225 0)" d="M9.1 333.9H28.8V352.1H43.6V369.1H28.8V392.6C28.8 398.8 31 401 36 401C38.1 401 40 400.5 42.1 399.6L45.4 415.3C41.3 417.7 36.8 419.1 31.2 419.1C16.5 419.1 9.1 412 9.1 396.5V369.1H0V352.1H9.1Z"/>
+    <path transform="translate(1272.2 0)" d="M0 352.1H21.5L35.8 391.2L49.1 352.1H70.6L44.1 420.5C37.5 437.7 31.3 444.6 17.8 444.6C12.3 444.6 8.3 443.4 3.8 441.2L8.5 425.1C11.3 426.2 13.6 426.7 16.3 426.7C20 426.7 22.7 424.7 25.4 417.1Z"/>
+    <path transform="translate(1383.5 0)" d="M65.9 338.4L55.7 354.4C48.3 348.8 41.6 346.4 34.7 346.4C27.7 346.4 23.7 349.6 23.7 354.1C23.7 359.2 27.8 361.3 41.5 364.7C59.4 369.1 67.3 376.9 67.3 391.3C67.3 408.6 54.6 419.5 34 419.5C21.1 419.5 8.9 415.2 0 406.6L10.9 391.4C18.6 397.8 26.1 400.9 34.7 400.9C42.5 400.9 46.2 398 46.2 393.1C46.2 388.2 42.3 386 28.3 382.7C11.7 378.3 3.1 371.7 3.1 355.6C3.1 339.7 15.8 327.7 34.9 327.7C46.9 327.7 57.1 331.5 65.9 338.4Z"/>
+    <path transform="translate(1456 0)" d="M62.6 390.9H20.3C21.7 398.6 27.3 402.5 35 402.5C41.1 402.5 45.4 400.5 49 396.7L60.6 406.9C54.6 414.8 46.3 419.5 33.8 419.5C13.7 419.5 .2 405.3 .2 385C.2 365.5 13.2 350.7 32.1 350.7C52.8 350.7 63 366.1 63 385.6C63 387.4 62.9 389.2 62.6 390.9ZM20.3 378H43.9C42.9 371.2 39.2 367.3 32 367.3C25.8 367.3 21.6 371.1 20.3 378Z"/>
+    <path transform="translate(1524 0)" d="M59.2 362.9L46.9 375.6C43.2 370.9 38.9 368.9 33.7 368.9C25.3 368.9 20 375.7 20 385.2C20 394.8 25.3 401.2 33.7 401.2C39.1 401.2 43.4 399.1 47.1 394.6L59.6 406.9C53.3 415.3 44.9 419.5 33.7 419.5C14.3 419.5 .2 405.4 .2 385.2C.2 365.1 14.3 350.7 33.7 350.7C44.9 350.7 53.7 355.1 59.2 362.9Z"/>
+    <path transform="translate(1587 0)" d="M.3 352.1H20.3V388.5C20.3 396.2 23.8 401.1 30.3 401.1C37.2 401.1 41.6 395.6 41.6 387.5V352.1H61.7V418H42.5V410.8C37.9 416.3 31.8 419.5 23.6 419.5C8.8 419.5 .3 409.6 .3 393.5Z"/>
+    <path transform="translate(1658 0)" d="M.4 352.1H19.9V360.5C24.4 353.8 30.6 350.7 39.7 350.7H43.2L40.8 370.2C39 370 37.4 369.9 36.2 369.9C25.9 369.9 20.6 375.9 20.6 387.7V418H.4Z"/>
+    <path transform="translate(1704.8 0)" d="M1.6 352.1H21.6V418H1.6ZM23.2 333.1A11.6 11.6 0 1 1 0 333.1A11.6 11.6 0 1 1 23.2 333.1Z"/>
+    <path transform="translate(1733.3 0)" d="M9.1 333.9H28.8V352.1H43.6V369.1H28.8V392.6C28.8 398.8 31 401 36 401C38.1 401 40 400.5 42.1 399.6L45.4 415.3C41.3 417.7 36.8 419.1 31.2 419.1C16.5 419.1 9.1 412 9.1 396.5V369.1H0V352.1H9.1Z"/>
+    <path transform="translate(1780.5 0)" d="M0 352.1H21.5L35.8 391.2L49.1 352.1H70.6L44.1 420.5C37.5 437.7 31.3 444.6 17.8 444.6C12.3 444.6 8.3 443.4 3.8 441.2L8.5 425.1C11.3 426.2 13.6 426.7 16.3 426.7C20 426.7 22.7 424.7 25.4 417.1Z"/>
+  </g>
+  <g fill="#104480">
+    <path d="M871 375.5H907.4V393H871ZM1342.2 375.5H1379.7V393H1342.2Z"/>
+    <circle cx="1856" cy="407.1" r="12.3"/>
+    <path transform="translate(1872.5 0)" d="M59.2 362.9L46.9 375.6C43.2 370.9 38.9 368.9 33.7 368.9C25.3 368.9 20 375.7 20 385.2C20 394.8 25.3 401.2 33.7 401.2C39.1 401.2 43.4 399.1 47.1 394.6L59.6 406.9C53.3 415.3 44.9 419.5 33.7 419.5C14.3 419.5 .2 405.4 .2 385.2C.2 365.1 14.3 350.7 33.7 350.7C44.9 350.7 53.7 355.1 59.2 362.9Z"/>
+    <path transform="translate(1933 0)" d="M.5 385C.5 365.2 15.1 350.7 34.8 350.7C54.7 350.7 69.1 365.2 69.1 385C69.1 405 54.7 419.5 34.8 419.5C15.1 419.5 .5 405 .5 385ZM20.5 385C20.5 394.5 26.2 401.1 34.8 401.1C43.2 401.1 49.1 394.5 49.1 385C49.1 375.5 43.2 369 34.8 369C26.2 369 20.5 375.5 20.5 385Z"/>
+    <path transform="translate(2007.8 0)" d="M.2 352.1H19.3V358.9C24.2 353.5 29.6 350.7 37.2 350.7C45.4 350.7 52.2 354.3 56.1 361.1C62.4 354.3 69.2 350.7 77.8 350.7C93.5 350.7 102 360.6 102 376.6V418H82.2V382C82.2 373.9 78.6 369.1 72.1 369.1C65.6 369.1 61.6 374.7 61.6 382.8V418H41.4V382C41.4 373.9 38 369.1 31.4 369.1C24.6 369.1 20 374.6 20 382.8V418H.2Z"/>
+  </g>
+</svg></a>
+
   </div>
-  <button class="menu" aria-controls="menu" aria-expanded="false" type="button">Menu <svg class="ic ic-menu" width="22" height="22" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+  <button class="menu" aria-controls="menu" aria-expanded="false" type="button" aria-label="Menu"><svg class="ic ic-menu" width="22" height="22" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
   <nav id="menu" aria-label="Main">
    <a href="mis-home.html">Home</a>
    <a href="mis-roadmap.html" aria-current="page">Roadmap</a>
@@ -1058,17 +1205,48 @@ body .surface .mapHint{line-height:1.38}
   </nav>
  </div>
 </header>
-<div class="resources"><div class="shell bar"><div class="styleBar"></div><nav aria-label="Resources"><button data-do="guide" aria-label="How to use the roadmap">How to use the roadmap</button><button data-do="glossary" aria-label="Glossary">Glossary</button><button data-do="support">Implementation</button><button data-do="print" aria-label="Print and worksheets" title="Print and worksheets"></button><button data-do="full" aria-label="Full screen" title="Full screen (F)"></button></nav></div></div>
+<div class="resources"><div class="systemLine">The Seven Phases and Four Gates System</div><div class="shell bar"><div class="styleBar"></div><nav aria-label="Resources"><button data-do="guide" aria-label="How to use the roadmap">How to use the roadmap</button><button data-do="glossary" aria-label="Glossary">Glossary</button><button data-do="support">Implementation</button><button data-do="print" aria-label="Print and worksheets" title="Print and worksheets"></button><button data-do="full" aria-label="Full screen" title="Full screen (F)"></button></nav></div></div>
 <main id="roadmap" class="shell" tabindex="-1">
 <div class="lead">
-<div class="topic"><div><div class="eyemark"><span></span>Interactive roadmap</div><h1>Seven Phases and Four Gates</h1><p id="mission"></p></div></div>
+<div class="topic"><div><h1>Interactive Roadmap</h1><p id="mission"></p><div class="referenceLinks"><button type="button" data-reference="phases" aria-haspopup="dialog">Seven phases</button><span aria-hidden="true">·</span><button type="button" data-reference="gates" aria-haspopup="dialog">Four gates</button></div></div></div>
 <div class="controls"><div id="mode"></div><div id="attacktools"></div></div></div>
 <section id="trace" aria-label="Attack review" hidden></section>
 <div class="work"><section id="matrix" aria-label="Interactive roadmap"></section>
 <aside id="overview" aria-label="Selected question"></aside><div id="shade" hidden></div><aside id="focus" tabindex="-1" aria-label="Decision details"></aside></div>
-<details id="directory"><summary>Compare all 28 decisions</summary><div id="inventory"></div></details><footer><div><a href="mis-home.html">Machine-Identity-Security.com</a></div><div><button class="mobileprint" data-do="print">Print</button><button data-do="glossary">Glossary</button><button class="mobile-help" data-do="support">Implementation</button><a href="mis-services.html#discovery">How we learn your company’s rules</a><a href="mis-contact.html">Contact</a><a href="mis-contact.html#privacy">How we handle inquiries</a></div></footer>
+<details id="directory"><summary>Compare all 28 decisions</summary><div id="inventory"></div></details><footer><div><a href="mis-home.html">Machine-Identity-Security.com</a></div><div><button class="mobileprint" data-do="print">Print</button><button data-do="glossary">Glossary</button><button class="mobile-help" data-do="support">Implementation</button><a href="mis-services.html#discovery">Company discovery</a><a href="mis-contact.html">Contact</a><a href="mis-contact.html#privacy">How we handle inquiries</a></div></footer>
 </main>
-<dialog id="dialog" aria-labelledby="dlgtitle"><div class="dlgbar"><span>Machine-Identity-Security.com</span><button data-do="close" aria-label="Close window">✕</button></div><div id="modal"></div></dialog>
+<template id="reference-phases"><div class="reference">
+
+
+  <p class="intro"><strong>Configuration</strong> establishes and tests the access required for the work. <strong>Audit</strong> determines whether the available evidence supports a conclusion about that access during a specified period. The same seven phases organize both kinds of work.</p>
+  <p class="guide">Select a phase to open its decision for the current gate. Switch between Configuration and Audit to compare the two.</p>
+  <table class="matrix process">
+   <thead><tr><th scope="col">Phase</th><th scope="col">Configuration</th><th scope="col">Audit</th></tr></thead>
+   <tbody>
+    <tr><th scope="row"><a href="#matrix" data-phase="0"><span>01</span>Set the scope</a></th><td>Agree on the business task, the software involved, the limits on access and the required result.</td><td>Identify the approved requirement, the systems it covers and the period under review.</td></tr>
+    <tr><th scope="row"><a href="#matrix" data-phase="1"><span>02</span>Discover</a></th><td>Establish how the software obtains access today and which other programs share its identities or permissions.</td><td>Locate the approvals, settings and activity records. Identify gaps in their coverage.</td></tr>
+    <tr><th scope="row"><a href="#matrix" data-phase="2"><span>03</span>Prepare</a></th><td>Configure the identity, trust rules and permissions. Compare the settings the service saved with the approved design.</td><td>Decide what evidence would confirm or contradict each requirement before assessing it.</td></tr>
+    <tr><th scope="row"><a href="#matrix" data-phase="3"><span>04</span>Examine</a></th><td>Test that approved work succeeds and that the service blocks prohibited actions for the intended reason.</td><td>Compare the approval with the rules in effect at the time, the activity recorded and the actual business result.</td></tr>
+    <tr><th scope="row"><a href="#matrix" data-phase="4"><span>05</span>Reconcile</a></th><td>Explain unexpected results, correct the cause and repeat the tests. Verify that other approved work still succeeds.</td><td>State separately what the evidence confirms, what conflicts with the requirement and what remains unknown.</td></tr>
+    <tr><th scope="row"><a href="#matrix" data-phase="5"><span>06</span>Hand over</a></th><td>Give those maintaining the software the approved settings and test results. Assign each open issue to a person.</td><td>Give the person responsible for each correction the finding, the evidence and a way to verify the correction.</td></tr>
+    <tr><th scope="row"><a href="#matrix" data-phase="6"><span>07</span>Follow up</a></th><td>Repeat checks after changes and verify that monitoring would detect a return of the weakness.</td><td>Check new evidence and corrections against the original requirement. Preserve the earlier finding and date the update.</td></tr>
+   </tbody>
+  </table>
+ </div></template><template id="reference-gates"><div class="reference">
+
+
+  <p class="intro">Each gate addresses a different security concern. The team identifies how an attacker could exploit a weakness, what harm could follow and what evidence would show that the protection works.</p>
+  <table class="matrix gates" id="gateButtons">
+   <thead><tr><th scope="col">Gate</th><th scope="col" class="attackHead">What could an attacker do?</th><th scope="col">What must the team verify?</th></tr></thead>
+   <tbody>
+    <tr><th scope="row"><a data-gate="0" href="#matrix">Identity</a></th><td>Could an attacker impersonate a legitimate application or AI agent, or conceal which program acted?</td><td>Connect the running program to the request, the identity the service recognized and the source of the credential.</td></tr>
+    <tr><th scope="row"><a data-gate="1" href="#matrix">Trust</a></th><td>Could an attacker exploit a trust rule to obtain credentials for an identity the attacker should be unable to use?</td><td>Check who qualifies for credentials, under what conditions and whether the issuing service refuses unauthorized software.</td></tr>
+    <tr><th scope="row"><a data-gate="2" href="#matrix">Authority</a></th><td>Could an attacker exercise permissions beyond the approved task or change who has access?</td><td>Examine all applicable permissions and restrictions, including the ability to grant access. Check actual use separately.</td></tr>
+    <tr><th scope="row"><a data-gate="3" href="#matrix">Outcome</a></th><td>Could an attacker cause an unauthorized business result, and would the records reveal it?</td><td>Compare the completed action with the approval. Check the actual recipient, information delivered, timing and any missing evidence.</td></tr>
+   </tbody>
+  </table>
+  <p class="guide">Select a gate to review its potential attack in Phase 4, <strong>Examine</strong>.</p>
+ </div></template><dialog id="dialog" aria-labelledby="dlgtitle"><div class="dlgbar"><span>Machine-Identity-Security.com</span><button data-do="close" aria-label="Close window">✕</button></div><div id="modal"></div></dialog>
 <div id="announce" class="sr" aria-live="polite" aria-atomic="true"></div><div id="paper"></div>
 <noscript>This interactive chart needs JavaScript enabled in the browser.</noscript>
 <script>
@@ -1089,11 +1267,11 @@ const badges=[
 ]
 const stamp=a=>`<svg class="stamp" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="${badges[a]}"/></svg>`
 const two=n=>String(n+1).padStart(2,'0')
-const trialSwitcher=()=>`<div class="stylePick" role="group" aria-label="Compare roadmap designs"><span>Design</span>${choiceNames.map((title,n)=>`<button type="button" aria-pressed="${variant()==='abc'[n]}" data-variant="${'abc'[n]}"><b>${'ABC'[n]}</b> ${title}</button>`).join('')}</div>`
+const trialSwitcher=()=>`<div class="stylePick" role="group" aria-label="Choose a roadmap layout"><span>Layout</span>${choiceNames.map((title,n)=>`<button type="button" aria-pressed="${variant()==='abc'[n]}" data-variant="${'abc'[n]}"><b>${'ABC'[n]}</b> ${title}</button>`).join('')}</div>`
 function designLinks(){
  document.querySelectorAll('a[href^="mis-"]').forEach(a=>{
   let url=new URL(a.getAttribute('href'),location.href)
-  url.searchParams.set('view',variant())
+  url.searchParams.set('view',variant());url.searchParams.set('v','6')
   a.setAttribute('href',url.pathname.split('/').pop()+url.search+url.hash)
  })
 }
@@ -1504,8 +1682,8 @@ function glossary(){
  box.focus({preventScroll:true})
 }
 function support(){
- openDialog('Putting the roadmap to work',
- '<p>Your company decides who may approve access. Our paid professional service helps your staff record those decisions and use them consistently across departments.</p>'+
+ openDialog('Implementing the Seven Phases and Four Gates System',
+ '<p>Your company decides who may approve access. We help departments and partner organizations agree on access limits, put them into existing approval procedures and verify the results.</p>'+
  expl('How we start','We ask your staff how they handle requests today. Together we identify who approves each action, where to find the rules and when an exception needs a new decision.')+
  expl('How your team tries the method','One option is a three-hour workshop for business, engineering and security staff. We can also work with employees on several types of requests, observe where the instructions leave questions open and revise them together.')+
  expl('What your company keeps','Your staff receive a request form, decision guides, completed records and a report showing what employees could do independently.')+
@@ -1624,4 +1802,38 @@ screenLabel();loadState();if(i>=0)jump('#focus')
 }
 
 </script>
-</body></html>
+<script>
+(()=>{
+ const openReference=kind=>{
+  if(kind!=='phases'&&kind!=='gates')return
+  const isPhase=kind==='phases'
+  const trigger=document.querySelector('[data-reference="'+kind+'"]')
+  trigger.focus({preventScroll:true})
+  const template=document.getElementById('reference-'+kind)
+  openDialog(isPhase?'The seven phases of configuration and audit':'The four gates and potential attacks',template.innerHTML,true)
+  const current=here()%4
+  for(const anchor of document.querySelectorAll('#dialog .reference a')){
+   const index=isPhase?Number(anchor.dataset.phase)*4+current:12+Number(anchor.dataset.gate)
+   const category=isPhase?0:4
+   const g=index%4,p=Math.floor(index/4)
+   anchor.hash=(w?'audit':'configuration')+'-p'+(p+1)+'g'+(g+1)+'-'+(isPhase?'decision':'risk')+'-0-0-0-0-'+g
+   anchor.addEventListener('click',event=>{
+    if(event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return
+    event.preventDefault()
+    dlg.close()
+    risks=false
+    setCell(index,category)
+   })
+  }
+ }
+ for(const b of document.querySelectorAll('[data-reference]')) b.addEventListener('click',()=>openReference(b.dataset.reference))
+ const url=new URL(location.href)
+ const choice=url.searchParams.get('guide')
+ if(choice==='phases'||choice==='gates'){
+  url.searchParams.delete('guide')
+  try{history.replaceState(null,'',url)}catch{}
+  openReference(choice)
+ }
+})()
+
+</script></body></html>

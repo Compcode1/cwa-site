@@ -170,358 +170,91 @@ footer :focus-visible,.lens :focus-visible{outline-color:white}
 }
 @media(forced-colors:active){.btn,button{border:1px solid ButtonText}button[aria-pressed=true]{outline:3px solid Highlight}}
 
-
-:root{--red:#104480;--wine:#104480;--accent:#104480}
-header .brand,header.mast .brand{width:clamp(340px,30.6vw,450px)}
-header .identity p,header.mast .identity p{font-size:15px;max-width:482px}
-header nav .contact-link,header.mast nav a.contact-link{background:#104480;color:#fff}
-header nav a.contact-link:hover,header.mast nav a.contact-link:hover,.red:hover{background:#062f61}
-header nav a.contact-link[aria-current]{background:#062f61}
-.red{box-shadow:0 4px 12px #123d741f}
-@media(max-width:1190px){header .identity p,header.mast .identity p{max-width:417px;font-size:14px}}
-@media(min-width:921px) and (max-width:1080px){header .identity p,header.mast .identity p{max-width:360px;font-size:14px}header nav,header.mast nav{font-size:13.5px;gap:14px}}
-@media(max-width:550px){header .brand,header.mast .brand{width:min(59vw,230px)}header .identity p,header.mast .identity p{font-size:13.5px;max-width:none}}
-.stylePick{display:flex;align-items:center;gap:3px;font-size:13px;font-weight:560;letter-spacing:-.01em;color:#325070}
-.stylePick>span{margin-right:9px;color:inherit;font-weight:620}
-.stylePick button{font:inherit;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid transparent;border-radius:8px;background:transparent;color:inherit;min-height:36px;padding:1px 12px;transition:background .2s}
-.stylePick b{font-weight:730}
-.stylePick button:is(:hover,[aria-pressed=true]){color:#0e417d;background:#dceafa}
-.stylePick button[aria-pressed=true]{border-color:#9ab9df}
-.stylePick :focus-visible{outline:3px solid #1775d8;outline-offset:2px}
-.styleBar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
-.styleBar>span{color:#104480;font-weight:690;letter-spacing:-.02em;font-size:16px}
-.surface{--f:#f6faff;--sub:#b0c6e4;--mut:#a2bcdf;--hair:#bcd6ff29;--plate:#abd2ff14;--s0:#79c9ff;--s1:#51e6c8;--s2:#c7a5ff;--s3:#ffc580;--bad:#ff8ea0;
- container-type:inline-size;position:relative;isolation:isolate;overflow:hidden;min-width:0;background:radial-gradient(ellipse 89% 85% at 84% 2%,#173e67 0%,transparent 78%),linear-gradient(130deg,#0b2242,#061632 78%);border:1px solid #315478;color:var(--f);border-radius:22px;box-shadow:0 28px 60px -28px #08294a75,0 5px 14px #061b3421;font-size:16px;text-align:left;line-height:1.4;letter-spacing:-.01em}
-.surface:before{content:'';position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle,#b1d7ff24 .8px,transparent .95px) center/16px 16px;mask-image:linear-gradient(135deg,#0005,#0000 48%,#0006);z-index:-1}
-.surface :is(p,b,h2,h3,h4,span,strong,small){margin:0;color:inherit}
-.surface *{box-sizing:border-box}
-.surface button{border:0;box-shadow:none;padding:0;border-radius:0;margin:0;background:transparent;cursor:pointer;color:inherit;font:inherit;display:flex;gap:0;letter-spacing:inherit;transition:background .18s,color .18s}
-.surface :is(button,a):focus-visible{outline:2px solid var(--f);outline-offset:-1px;z-index:5}
-.surface .stamp,.stamp{display:inline-block;vertical-align:middle;flex:none}
-.tone-0{--t:var(--s0)}.tone-1{--t:var(--s1)}.tone-2{--t:var(--s2)}.tone-3{--t:var(--s3)}
-.surface .dangeron [class*=tone-]{--t:var(--bad)}
-.mapPad{padding:clamp(16px,4.2cqw,32px)}
-.previewHead,.liveAnswer{display:flex;gap:16px;justify-content:space-between;align-items:center}
-.previewHead h2,.previewHead h3{font-size:clamp(16px,3.3cqw,24px);font-weight:650;letter-spacing:-.032em;text-wrap:balance;line-height:1.16}
-.modePick{display:flex;gap:2px;flex-shrink:0;padding:3px;background:#0003;border:1px solid var(--hair);border-radius:10px}
-.modePick button{align-items:center;border-radius:7px;font-weight:610;font-size:clamp(12px,2.22cqw,15px);padding:8px 13px;color:var(--sub)}
-.modePick [aria-pressed=true]{background:#e6f1ff;color:#0b325f}
-.surface .mapHint{font-size:clamp(13px,2.4cqw,16px);line-height:1.42;color:var(--sub);margin:10px 0 19px}
-.surface .liveAnswer{background:var(--plate);border-top:1px solid var(--hair);padding:clamp(17px,3.6cqw,28px) clamp(16px,4.2cqw,32px)}
-.liveAnswer div{flex:auto;min-width:0}
-.surface .position{color:var(--t,var(--sub));font-size:clamp(12px,2.18cqw,15px);letter-spacing:.008em;font-weight:630;line-height:1.5}
-.position .break{margin-inline:8px;opacity:.6}
-.surface .answer{font-size:clamp(16px,3cqw,22px);font-weight:560;letter-spacing:-.018em;line-height:1.38;margin-top:6px}
-.surface .openDecision{color:var(--f);min-height:42px;font-size:14px;display:inline-flex;align-items:center;gap:8px;white-space:nowrap;flex:none;text-decoration:none;font-weight:620}
-.openDecision:hover{text-decoration:underline}
-.openDecision .stamp{width:18px}
-.net{display:grid;grid-template-columns:29% repeat(4,1fr);position:relative;align-items:stretch}
-.net .netkey,.steps h4{letter-spacing:.105em;color:var(--mut);font-weight:680;text-transform:uppercase;font-size:clamp(10px,1.98cqw,14px);line-height:1.45;align-self:center}
-.surface .gbtn{align-items:center;position:relative;color:var(--t)}
-.net .gbtn{flex-direction:column;justify-content:end;gap:5px;padding-bottom:13px}
-.gicon{display:grid;place-items:center;flex-shrink:0}
-.net .gicon{width:clamp(30px,6.9cqw,50px);height:clamp(30px,6.9cqw,50px);border-radius:32%;border:1px solid color-mix(in srgb,var(--t) 51%,transparent);background:linear-gradient(150deg,color-mix(in srgb,var(--t) 24%,transparent),transparent);box-shadow:0 4px 17px #001b3a69,inset 0 1px 0 #fff3}
-.net .stamp{width:58%;height:58%}
-.net .gbtn:is(:hover,[aria-pressed=true]) .gicon{color:#061a31;background:var(--t);box-shadow:0 0 22px color-mix(in srgb,var(--t) 40%,transparent)}
-.gname,.ph{line-height:1.28}
-.gname b{font-size:clamp(12px,2.55cqw,18px);letter-spacing:-.022em;font-weight:650}
-.gname small{display:block;font-size:clamp(10px,1.94cqw,13px);font-weight:530;letter-spacing:.05em}
-.surface .ph{position:relative;align-items:center;text-align:left;font-size:clamp(13px,2.61cqw,19px);letter-spacing:-.023em;gap:clamp(6px,1.6cqw,13px);justify-content:start;line-height:1.22}
-.ph span{font-variant-numeric:tabular-nums;font-size:.82em;color:var(--mut);font-weight:540}
-.ph b{font-weight:560}
-.net .ph:is(:hover,[aria-pressed=true]){color:#92d8ff}
-.net .ph:is(:hover,[aria-pressed=true]) span{color:inherit}
-.net .ph[aria-pressed=true] b{font-weight:740}
-.net .joint{height:clamp(36px,7.45cqw,58px);position:relative;align-items:center;justify-content:center}
-.net .joint:after,.net .joint:before{position:absolute;content:'';pointer-events:none}
-.net .joint:before{inset:0 auto 0 50%;width:1px;background:color-mix(in srgb,var(--t) 32%,transparent)}
-.net .joint:after{inset:50% 0 auto;height:1px;background:var(--hair)}
-.net .joint:nth-child(5n){margin-right:0}
-.net .joint:nth-child(5n):after{right:50%}
-.net .joint:nth-last-child(-n+4):before{bottom:50%}
-.net .colon:before{background:var(--t);box-shadow:0 0 11px var(--t)}
-.net .rowon:after{background:#aed8ff99}
-.net .rowon{background:linear-gradient(180deg,transparent,#7ecaff13,transparent)}
-.net .dot{display:grid;place-items:center;position:relative;z-index:1;width:clamp(10px,2.1cqw,17px);aspect-ratio:1;border-radius:100%;border:2px solid var(--t);background:#0c2443;box-shadow:0 0 0 4px #0d2440;transition:background .15s,scale .18s}
-.joint:is(.rowon,.colon,.nearby,.trailon) .dot{background:var(--t);color:#07152a}
-.joint:is(:hover,:focus-visible,[aria-pressed=true]) .dot{scale:1.38;box-shadow:0 0 0 3px #0c2443,0 0 0 4px var(--t),0 0 18px var(--t);background:var(--t)}
-.joint.trailon .dot{width:20px;font-size:12px;font-weight:750}
-@media(prefers-reduced-motion:no-preference){
- .joint[aria-pressed=true] .dot:before{content:"";position:absolute;border:1px solid var(--t);inset:-5px;border-radius:100%;animation:activate .62s ease-out forwards}
- @keyframes activate{0%{scale:.65;opacity:1}100%{scale:1.75;opacity:0}}
- .answer,.diagram .hub{animation:bring .25s ease-out}
- @keyframes bring{from{opacity:.55;translate:0 3px}}
- .net .rowon:after{transform-origin:left;animation:travel .45s ease-out}
- @keyframes travel{from{transform:scaleX(.05)}}
+html{scroll-padding-top:8px}
+body{line-height:1.56;color:#263f5b}
+main>section{padding-block:clamp(42px,4.5vw,70px)}
+h1{font-size:clamp(29px,3.12vw,44px);letter-spacing:-.045em;line-height:1.12;font-weight:735}
+h2{font-size:clamp(26px,2.41vw,36px);letter-spacing:-.036em;line-height:1.16}
+h3{font-size:clamp(19px,1.55vw,23px)}
+h1+p,h3+p,h2+p{margin-top:15px}
+.eyebrow{color:#104480;letter-spacing:.078em;font-weight:690;font-size:clamp(12px,1.03vw,14px);line-height:1.5;text-transform:uppercase;margin-bottom:13px}
+.btn,.plainlink,.links a{font-weight:635}
+a.btn.red{background:#104480;color:white}
+.plainlink,.links a{display:inline-flex;min-height:40px;align-items:center;gap:8px;color:#104480;font-size:16px;line-height:1.42}
+.plainlink:hover,.links a:hover,.sources a:hover,summary:hover{text-decoration:underline;text-underline-offset:4px}
+.links{display:flex;flex-wrap:wrap;gap:3px 20px;margin-top:14px}
+.next .btn,.next .plainlink,.services-page p+.plainlink{margin-top:18px}
+.next .split{gap:0}
+.next .split>div:first-child{padding-right:4.1vw;border-right:1px solid #d4dfeb}
+.next .split>div+div{padding-left:4.1vw}
+.case-for,.pale{background:#f3f7fc;border-block:1px solid #d6e3f1}
+blockquote{border-left:3px solid #104480;padding-left:20px;margin-top:28px;font-size:clamp(18px,1.43vw,21px);letter-spacing:-.018em;line-height:1.49;color:#1f3b5e}
+cite{display:block;font-size:14px;font-style:normal;margin-top:12px;font-weight:570}
+cite a{color:#104480;text-decoration:underline;text-underline-offset:3px}
+.exposure,.serviceIndex{background:radial-gradient(ellipse at top right,#124776,transparent 70%),linear-gradient(120deg,#0c2b4e,#06192e);color:#e5effc}
+.exposure :is(h2,h3){color:white}
+.exposure .eyebrow{color:#9edcff}
+#agents.exposure .eyebrow{color:#ffa7b4}
+.exposure .links a,.serviceIndex a:hover b{color:#9adeff}
+.exposure a:focus-visible,.serviceIndex a:focus-visible{outline-color:#fff}
+.introBand{background:linear-gradient(120deg,#fff,#ebf4ff);border-bottom:1px solid #d5e3f3}
+.introBand .split{align-items:center}
+.lead{font-size:clamp(19px,1.5vw,22px);color:var(--ink);font-weight:515;letter-spacing:-.023em;line-height:1.48}
+.serviceIndex{display:block;border-radius:16px;padding:clamp(23px,2.7vw,38px);box-shadow:0 16px 38px -20px #001b3d6e}
+.serviceIndex h2{font-size:clamp(23px,2vw,29px);color:white;margin-bottom:21px}
+.serviceIndex a{border-top:1px solid #c8e5ff49;display:grid;gap:14px;grid-template-columns:2ch 1fr 20px;align-items:start;font-size:clamp(14px,1.15vw,16.5px);line-height:1.41;font-weight:410;letter-spacing:-.01em;padding:14px 0;color:#d7e8fa}
+.serviceIndex a:last-child{padding-bottom:0}
+.serviceIndex a span{color:#8ddcff;font-size:16px;font-variant-numeric:tabular-nums}
+.serviceIndex b{display:block;margin-bottom:2px;font-size:18px;color:#fff;letter-spacing:-.025em;font-weight:640}
+.roles{margin-top:20px}
+.roles div{display:grid;grid-template-columns:114px 1fr;gap:8px;border-top:1px solid #c8d8ed;padding:12px 0}
+.roles dt{font-weight:650;color:#104480}
+.roles div:last-child dt{color:#a11e38}
+.steps{list-style:none;padding:0;margin:0;counter-reset:st}
+.steps li{padding-left:50px;position:relative;counter-increment:st}
+.steps li:before{content:counter(st,decimal-leading-zero);position:absolute;left:0;font-size:20px;font-weight:650;color:#104480}
+.steps li+li{padding-top:18px;margin-top:18px;border-top:1px solid var(--line)}
+.steps p{margin-top:5px}
+.steps h3{font-size:19px}
+.compactDetails, .terms{margin-top:30px}
+.terms h3:not(:first-child){margin-top:27px}
+.compactDetails details,#documents details{border-top:1px solid #bdcde0}
+.compactDetails details:last-child,#documents details:last-child{border-bottom:1px solid #bdcde0}
+summary{display:flex;gap:20px;justify-content:space-between;align-items:center;cursor:pointer;list-style:none;font-weight:635;color:#104480;padding:17px 0;font-size:clamp(17px,1.5vw,20px);line-height:1.43;letter-spacing:-.023em}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-size:23px;font-weight:440;line-height:1}
+details[open]>summary:after{content:"−"}
+.detailBody,#documents details p,.areas{padding-bottom:22px}
+.areas div{display:grid;grid-template-columns:minmax(220px,27%) 1fr;gap:12px;padding-block:8px}
+.areas dt{font-weight:620;color:#12375d}
+.sources{display:flex;align-items:baseline;gap:10px 20px;flex-wrap:wrap;padding-top:20px;font-size:15px}
+.sources a{color:var(--navy);text-decoration:underline;text-underline-offset:4px}
+#objective-section{padding-top:0}
+#objective-section .compactDetails{margin-top:0}
+.threat{border-left:3px solid #a21e37;background:#fff5f6;padding:23px}
+.threat h3,.threat .plainlink{color:#9a1b36}
+.engineering-page .night .eyebrow{color:#c0dafa}
+.eng-intro h1#title{max-width:25ch}
+footer nav a{min-height:42px}
+footer .brand{max-width:100%}
+@media(max-width:920px){
+ .next .split>div:first-child{padding:0;border:0}
+ .next .split>div+div{padding:28px 0 0;border-top:1px solid #d4dfeb}
+ .wrap.split,.services-page .wrap,.case-for .wrap,.next .wrap,.exposure .wrap{max-width:750px}
+ .serviceIndex{display:block}
 }
-[data-view=b] .surface{--f:#112c4a;--sub:#405b75;--mut:#55708b;--s0:#0e5baa;--s1:#006f68;--s2:#6440a3;--s3:#945304;--plate:#edf5ff;--hair:#d6e2f0;--bad:#a6192b;background:white;border-color:#c9daed;box-shadow:0 28px 56px -27px #37598166,0 8px 20px #1731550a}
-[data-view=b] .surface:before{display:none}
-[data-view=b] .modePick{background:#eef3f9}
-[data-view=b] .modePick [aria-pressed=true]{background:#104480;color:white}
-.steps{display:grid;grid-template-columns:32% minmax(0,1fr);gap:5%;position:relative}
-.steps h4{margin:0 0 12px}
-.steps h4 span{color:#164e8b}
-.stepper{display:flex;flex-direction:column;isolation:isolate}
-.stepper .ph{flex:1;min-height:46px;padding-block:5px}
-.stepper .ph span{position:relative;display:grid;place-items:center;width:clamp(23px,5.2cqw,39px);flex:none;aspect-ratio:1;border-radius:50%;border:1px solid #c7d8ec;background:#fff;color:#47668a;font-weight:650}
-.stepper .ph:not(:last-child):before{content:'';position:absolute;left:clamp(11px,2.59cqw,19px);top:50%;height:100%;border-left:1.5px solid #ccdaeb;z-index:-1}
-.stepper .ph:is(:hover,[aria-pressed=true]){color:#104480}
-.stepper .ph:is(:hover,[aria-pressed=true]) span{color:#fff;background:#104480;border-color:#104480;box-shadow:0 0 0 4px #e3efff}
-.stepper .ph[aria-pressed=true] b{font-weight:740}
-.steps .gbtn{width:100%;text-align:left;justify-content:start;gap:12px;border-radius:12px;min-height:clamp(77px,14.5cqw,116px);padding:11px 10px}
-.steps .gbtn:is(:hover,[aria-pressed=true]){background:color-mix(in srgb,var(--t) 7%,#fff);box-shadow:inset 3px 0 var(--t)}
-.steps .gicon{align-self:flex-start;padding-top:1px}
-.steps .gname small{display:inline;font-size:12px;letter-spacing:0;margin-right:7px;font-weight:550}
-.steps .gname b{font-size:clamp(14px,2.61cqw,19px)}
-.steps .task{display:block;font-size:clamp(13px,2.33cqw,17px);color:var(--f);margin-top:4px;line-height:1.4}
-.steps .gbtn>.stamp{width:16px;margin-left:auto}
-[data-view=c] .surface{background:radial-gradient(ellipse at 50% 41%,#1b3158,#0a1935 54%,#070e23 84%);border-color:#253c5b}
-[data-view=c] .surface:before{mask-image:linear-gradient(0deg,#0000,#000 45%,#0000)}
-.orbit{height:min(59cqw,430px);margin:2px auto clamp(11px,2cqw,18px);display:grid;place-items:center}
-.wheel{width:min(59cqw,430px);aspect-ratio:1;position:relative}
-.rings{width:100%;height:100%;overflow:visible;display:block}
-.arc{stroke:var(--t);stroke-width:19;opacity:.29;cursor:pointer;transition:opacity .18s,stroke-width .18s;stroke-linecap:butt}
-.arc:is(.sweep,.ringon){opacity:.74}.arc.hot,.arc:hover,.arc.trailon{opacity:1;stroke-width:22;filter:drop-shadow(0 0 5px var(--t))}
-.spoke{stroke:#a3caf3;stroke-width:1.4}
-.surface .marker{position:absolute;align-items:center;justify-content:center;transform:translate(-50%,-50%);width:35px;height:35px}
-.marker span{display:grid;place-items:center;width:clamp(20px,4.6cqw,34px);background:#102549;color:#d6eaff;aspect-ratio:1;border-radius:100%;border:1px solid #758eb5;font-size:clamp(12px,2.36cqw,16px);font-weight:650}
-.marker b{position:absolute;left:100%;font-weight:550;white-space:nowrap;font-size:clamp(13px,2.55cqw,18px);letter-spacing:-.02em}
-.marker:is(.m4,.m5,.m6) b{left:auto;right:100%}
-.marker.m0 b{left:100%}
-.marker:is(:hover,[aria-pressed=true]) span{background:#e5f3ff;color:#072b57;box-shadow:0 0 21px #8ac4ff85}
-.marker[aria-pressed=true] b{color:#8cd4ff;font-weight:730}
-.hub{position:absolute;inset:35%;display:grid;align-content:center;justify-items:center;color:var(--t);font-size:clamp(11px,2.7cqw,19px);letter-spacing:-.023em;pointer-events:none}
-.hub small{font-size:.78em;color:#ccdcf2}
-.hub .stamp{width:5.6cqw;height:5.6cqw;margin-bottom:3px}
-.ringlegend{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
-.ringlegend .gbtn{gap:9px;text-align:left;padding:8px 3px;border-radius:10px;justify-content:center;border:1px solid transparent}
-.ringlegend .gbtn:is(:hover,[aria-pressed=true]){background:color-mix(in srgb,var(--t) 12%,transparent);border-color:color-mix(in srgb,var(--t) 39%,transparent)}
-@container(max-width:520px){
- .previewHead{flex-wrap:wrap;gap:9px}
- .modePick button{font-size:13px;padding:7px 11px}
- .surface .mapHint{margin:12px 0}
- .ringlegend .gbtn{flex-direction:column;gap:3px;text-align:center}
- .steps .gbtn>.stamp,.steps .gicon{display:none}
- .steps .gbtn{padding:9px}
- .steps .ph{gap:6px;font-size:13px}
- .steps{grid-template-columns:31% minmax(0,1fr);gap:3%}
- .steps h4{font-size:10px;letter-spacing:.06em}
- .steps .gname small{font-size:11px}
- .steps .task{font-size:13px}
- .net .gname b,.ringlegend .gname b{font-size:clamp(10px,2.88cqw,13px)}
- .net .ph{font-size:clamp(11px,3.43cqw,14px)}
- .net .stamp{width:18px;height:18px}
- .net .ph span{font-size:10px}
- .net .joint{height:40px}
- .surface .liveAnswer{display:block}
- .surface .openDecision{margin-top:6px;min-height:35px}
- .orbit,.wheel{width:66cqw;height:66cqw}
- .marker b{font-size:11px;max-width:16cqw;white-space:normal;text-align:left;line-height:1.14;left:89%}
- .marker:is(.m4,.m5,.m6) b{right:89%;text-align:right}
- .surface .marker{width:28px;height:28px}
+@media(max-width:600px){
+ .roles div,.areas div{grid-template-columns:1fr;gap:4px}
+ .serviceIndex a{width:100%;gap:10px;grid-template-columns:2ch 1fr 15px}
+ .steps li{padding-left:36px}
+ .threat{padding:17px}
+ footer .wrap{gap:16px}
+ footer nav{flex-direction:column;align-items:start;gap:1px}
+ header .wrap{max-width:none}
+ main>section{padding-block:34px}
+ .lead{font-size:18px}
 }
-@container(max-width:345px){
- .mapPad{padding:14px 9px}
- .net{grid-template-columns:26% repeat(4,1fr)}
- .net .ph{gap:4px}
- .net .ph span{font-size:9px}
- .net .gname b,.ringlegend .gname b{font-size:10px}
- .marker b{font-size:10px}
- .steps .ph{display:flex;align-items:start;flex-direction:column;gap:3px;justify-content:center}
- .steps .ph:before{display:none}
- .steps .ph b{font-size:12px}
- .steps .gname small{display:none}
- .steps .task{font-size:12px}
- .steps h4 span{display:none}
- .ringlegend{gap:2px}
- .ringlegend .gbtn{padding-inline:0}
- .orbit,.wheel{width:63cqw;height:63cqw}
- .marker:is(.m2,.m5) b{max-width:17cqw;font-size:9px}
- .hub small{display:none}
-}
-@media(max-width:590px){.styleBar>span,.stylePick>span{display:none}.stylePick button{padding:0 8px;font-size:13px}.styleBar{justify-content:center}}
-@media (prefers-reduced-motion:reduce){.surface *{transition:none!important;animation:none!important}}
-.surface p.initialTask{margin-top:7px;font-size:14px;color:var(--sub)}
-body header nav a.contact-link{background:#104480}
-.lab:before{background:#8cc9ff}
-.insight{border-left-color:#8cc9ff}
-.contact-page .incident{border-left-color:#b22437}
-body .surface .mapHint{line-height:1.38}
-@container(max-width:520px){
- .marker.m0 b{white-space:nowrap;max-width:none;font-size:11px;left:100%}
- .marker.m1 b,.marker.m6 b{max-width:23cqw;white-space:nowrap}
- .marker.m1 b{left:96%}
- .marker.m6 b{right:96%}
-}
-@container(max-width:345px){
- .marker.m0 b{font-size:10px}
- .marker.m1 b{left:89%}
- .marker.m6 b{right:89%}
-}
-@media(min-width:1081px) and (max-height:970px){
- .mapPad,#matrix .mapPad{padding:20px 24px}
- .net .joint{height:clamp(36px,6.4cqw,47px)}
- .surface .mapHint{margin:9px 0 12px}
- .orbit,.wheel{height:min(53cqw,378px);width:min(53cqw,378px)}
- .surface .liveAnswer{padding:15px 24px}
- .steps .gbtn{min-height:clamp(70px,12cqw,102px);padding-block:8px}
-}
-
-html{scroll-padding-top:10px}
-body{line-height:1.57}
-p,dd,td{text-wrap:pretty}
-.kicker,.attackTag{display:flex;align-items:center;gap:10px;color:var(--navy);font-weight:715;text-transform:uppercase;letter-spacing:.114em;font-size:13px;line-height:1.44;margin:0 0 16px}
-.kicker:before{content:'';width:25px;height:2px;background:currentColor;flex:none}
-.actions{gap:clamp(17px,2vw,33px)}
-#method:before{content:'';position:absolute;inset:0;z-index:-1;mask-image:linear-gradient(225deg,#0009,transparent 69%);background:radial-gradient(circle,#aad6ff5c .76px,transparent 1px) center/16px 16px}
-main h2{max-width:30ch}
-.statement{font-size:clamp(21px,1.75vw,27px);color:var(--ink);font-weight:605;line-height:1.34;letter-spacing:-.027em}
-blockquote{padding:0 0 0 clamp(20px,2vw,29px);margin-top:34px;border-left:3px solid #2670bf}
-blockquote p{font-size:clamp(20px,1.62vw,25px);font-weight:515;letter-spacing:-.022em;line-height:1.45;color:#173655}
-cite{display:block;font-size:15px;color:var(--navy);font-style:normal;margin-top:14px}
-cite a,.sources a{text-decoration:underline;text-underline-offset:4px;text-decoration-color:#8aacd1}
-cite a:hover,.sources a:hover{text-decoration-color:currentColor}
-.tint{background:#f2f7fd;border-block:1px solid #dae6f4}
-#objectives .split{align-items:center}
-.matrix{width:100%;border-collapse:separate;border-spacing:0;margin-top:34px;line-height:1.49;font-size:clamp(16px,1.15vw,17.5px);text-align:left;table-layout:fixed}
-.matrix th,.matrix td{border-bottom:1px solid #d4dfeb;vertical-align:top;padding:19px clamp(18px,1.7vw,28px)}
-.matrix thead th{background:#113761;color:white;font-weight:630;letter-spacing:-.012em;font-size:16px;padding-block:14px}
-.matrix thead th:first-child{border-radius:11px 0 0 0;width:21%}
-.matrix thead th:last-child{border-radius:0 11px 0 0}
-.matrix tbody th{color:#102d4c;font-weight:650;font-size:clamp(17px,1.23vw,18px);letter-spacing:-.02em}
-.matrix tbody td,.matrix tbody th{background:white}
-.matrix tbody tr:nth-child(even)>*{background:#f8fbff}
-.matrix tbody tr:hover>*{background:#eaf4ff}
-.goals thead th:first-child{width:27%}
-.sources,.methodNav{display:flex;gap:6px 29px;align-items:baseline;flex-wrap:wrap;margin-top:24px;font-size:15px}
-.sources a{color:var(--navy);font-weight:550;display:inline-block;padding-block:4px}
-.agentActions h3{font-size:clamp(21px,1.65vw,26px)}
-.agentActions ul{list-style:none;padding:0;margin:20px 0 0;counter-reset:agents}
-.agentActions li{counter-increment:agents;position:relative;padding:15px 0 15px 42px;border-top:1px solid #d2dfed}
-.agentActions li:before{content:counter(agents,decimal-leading-zero);position:absolute;left:0;color:var(--navy);font-weight:675;font-size:15px;line-height:1.76}
-#method{background:radial-gradient(ellipse 55% 150% at 90% 10%,#214f82,transparent),#0a2444;color:#ebf4ff;position:relative;isolation:isolate}
-#method h2{max-width:none;color:#fff;line-height:1.18;letter-spacing:-.04em}
-#method .kicker,#method a{color:#9edbff}
-#method a:focus-visible{outline-color:white}
-.methodLead{max-width:83ch;font-size:clamp(17px,1.35vw,20px)}
-.methodNav{font-size:16px;font-weight:625}
-.methodNav a{padding:5px 0;border-bottom:1px solid #a5d4ff70}
-.methodNav a:hover{color:white;border-color:white}
-.methodNav span{margin-left:9px}
-.intro{max-width:88ch}
-#phases h2,#learn h2,#research h2,#services h2{max-width:none}
-.guide{font-size:15px;margin-top:18px;color:#435b76}
-.process th+td,.gates th+td{border-inline:1px solid #dfebf6}
-.process tbody tr:nth-child(even)>*{background:#f4f8fc}
-.process th span{font-size:14px;color:#52769e;letter-spacing:0;display:inline-block;margin-right:13px;font-weight:550;font-variant-numeric:tabular-nums}
-.matrix th a{display:inline-flex;align-items:baseline;color:var(--navy);text-decoration:underline;text-decoration-thickness:1px;text-decoration-color:#a8c2dc;text-underline-offset:4px}
-.matrix th a:hover{text-decoration-color:currentColor}
-.gates th a{gap:10px;align-items:center}
-.gates .attackHead{color:#fff;background:#8b2034}
-.gates td:first-of-type{color:#891d32;font-weight:515}
-#learn h2{max-width:46ch}
-.attackTag{margin-bottom:1px}
-.attackTag svg{width:20px;height:20px}
-#checks:focus,#answerPanel:focus{outline:none}
-#research{background:#f2f7fd;border-block:1px solid #dbe5f0}
-.researchText,.apply{margin-top:34px}
-.researchText h3,.apply h3{margin-bottom:14px;color:var(--navy)}
-.proof{margin:32px 0 18px}
-.proof div{display:grid;grid-template-columns:minmax(225px,25%) 1fr;gap:5%;border-block-start:1px solid #c2d5e6;padding:19px 0}
-.proof dt,.implementation dt{font-weight:670;font-size:18px;color:var(--ink);letter-spacing:-.019em}
-.implementation div{border-top:1px solid #c8daec;padding-top:17px}
-.implementation div+div{margin-top:19px}
-.implementation dd{margin-top:6px}
-.handover{border-top:2px solid var(--navy);padding-top:26px;margin-top:32px;display:flex;align-items:center;gap:5%}
-.handover a{flex:none}
-#services p strong{color:var(--navy)}
-@media(max-width:1180px){
- .actions{gap:16px}
- .matrix thead th:first-child{width:23%}
- .goals thead th:first-child{width:28%}
-}
-@media(max-width:1080px){
- .wrap{width:92%}
- .study p{font-size:16px}
- .matrix th,.matrix td{padding-inline:15px}
-}
-@media(max-width:970px){
- .study,.split{grid-template-columns:1fr;gap:28px}
- .wrap{width:min(90%,760px)}
- header .wrap{width:90%}
- .matrix thead th:first-child{width:24%}
- .goals thead th:first-child{width:30%}
- .matrix th,.matrix td{padding-inline:12px;font-size:15px}
- .matrix thead th,.matrix tbody th{font-size:16px}
- .process th span{display:block;margin-bottom:3px}
- .process th a{display:block}
- .proof div{grid-template-columns:190px 1fr}
- .handover{align-items:start;flex-direction:column;gap:20px}
- .sources{gap:6px 21px}
- .sources strong{width:100%}
- #method h2 br{display:none}
- #method h2 br:after{content:' '}
- .split{grid-template-columns:1fr}
-}
-@media(max-width:730px){
- .actions{margin-top:22px}
- .matrix,.matrix tbody,.matrix th,.matrix td,.matrix tr,.proof div{display:block}
- .matrix{margin-top:26px}
- .matrix thead{clip-path:inset(50%);height:1px;width:87vw;position:absolute;overflow:hidden;white-space:normal}
- .matrix thead tr,.matrix thead th,.matrix thead th:first-child{display:block;width:100%}
- .matrix tbody tr{border-top:1px solid #bfd1e3;padding-block:17px}
- .matrix tbody tr:last-child{border-bottom:1px solid #bfd1e3}
- .matrix tbody tr:nth-child(n)>*{background:transparent;border:none;padding:0}
- .matrix tbody tr:nth-child(n)>td{padding-top:7px;font-size:16px}
- .matrix tbody th{font-size:18px}
- .matrix:not(.goals) td:before{display:block;font-weight:675;color:#163f72;font-size:15px;letter-spacing:-.005em;margin:6px 0 2px}
- .process td:first-of-type:before{content:"Configuration"}
- .process td:last-of-type:before{content:"Audit"}
- .gates td:first-of-type:before{content:"What could an attacker do?";color:#941d31}
- .gates td:last-of-type:before{content:"What must the team verify?"}
- .process th span{display:inline}
- .proof div{padding:16px 0}
- .proof dd{margin-top:7px}
- .guide{font-size:15px}
- .methodNav{gap:10px 22px}
- .matrix th a{padding-block:5px}
-}
-@media(max-width:550px){
- h2{font-size:clamp(27px,6.95vw,34px)}
- .actions{gap:8px 15px}
- .kicker{font-size:11px;letter-spacing:.085em}
- .kicker:before{width:17px}
- .where{font-size:13.5px}
- #openCheck,#services .btn{width:100%;padding-inline:10px}
- #answerPanel{scroll-margin-top:12px}
- .study{margin-top:23px}
- .sources{display:grid;gap:6px;line-height:1.45}
- .textLink{font-size:15px}
- .methodNav{font-size:15px;gap:13px 21px}
- blockquote{margin-top:25px}
- .apply,.researchText{margin-top:24px}
- cite{font-size:14px}
-}
-.study{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,4vw,62px);margin-top:34px;align-items:center;scroll-margin-top:24px}
-#preview{min-width:0}
-#answerPanel{padding-top:46px}
-.where{font-size:15px;line-height:1.45;font-weight:690;color:var(--navy)}
-.where span{padding-inline:6px;color:#6286a8}
-.evidence h3{font-size:clamp(24px,2.1vw,32px);letter-spacing:-.035em;line-height:1.18;margin:13px 0}
-.harm{border-top:1px solid #c7d8e9;margin-top:23px;padding-top:22px}
-.harm .attackTag{color:#a31b2d;display:inline-flex}
-.harm .attackTag:hover{text-decoration:underline;text-underline-offset:4px}
-.harm h4{font-size:21px;color:#a31b2d;letter-spacing:-.025em;margin:3px 0}
-#openCheck{margin-top:23px;display:inline-flex}
-@media(max-width:1080px){ .study{gap:28px} } @media(max-width:970px){.study{grid-template-columns:1fr} #answerPanel{padding-top:0}}
-.pageLinks{background:white;border-bottom:1px solid #d9e3f0}
-.pageLinks .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:5px 13px;padding:11px 0}
-.pageLinks a{display:inline-block;padding:9px 0;font-size:14px;line-height:1.35;font-weight:570;color:#104480}
-.pageLinks a:hover{text-decoration:underline;text-underline-offset:5px}
-.pageLinks strong{font-size:14px;padding-right:2.2%;border-right:1px solid var(--line)}
-@media(max-width:1140px){.pageLinks strong{display:none}}
-@media(max-width:970px){.pageLinks .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0 14px}}
-@media(max-width:730px){.pageLinks .wrap{grid-template-columns:1fr 1fr;gap:0 16px;padding:18px 0}.pageLinks strong{display:block;grid-column:1/-1;border:0;margin-bottom:5px}.pageLinks a{padding:10px 0}}
+@media print{.night,.exposure,.serviceIndex,.exposure *,.serviceIndex *{background:#fff!important;color:#111!important}a,button{box-shadow:none}.menu,footer,header nav,.actions{display:none}details>div{break-inside:avoid}}
 
 #mis-opening-design{--brand:#104480;--type:#0b294e;--bodytext:#263f5b;--navy:#081d39;--soft:#d4e1ef;--light:#fff;--lit:#7fdefd;--attacker:#ae243a;--spacing:1;color-scheme:light;container-type:inline-size;font:400 15px/1.5 Inter,"Segoe UI",Arial,sans-serif;background:var(--light);color:var(--bodytext);text-align:left;letter-spacing:-.015em;isolation:isolate}
 #mis-opening-design *{box-sizing:border-box}
@@ -606,49 +339,49 @@ cite a:hover,.sources a:hover{text-decoration-color:currentColor}
  #mis-opening-design .misnote{padding-inline:2.5cqw}
 }
 @media(pointer:coarse){#mis-opening-design .misplot :is(.misrow,.mispoint,.mistop){min-height:44px}}
-header{border-bottom:0}
-header .wrap,#mis-opening-design{width:min(100%,1420px);margin-inline:auto}
-header .wrap{display:flex;padding:min(1.65vw,24px) 4.4% min(.8vw,11px);gap:1.4%;container-type:inline-size}
-header .identity{width:53.5%;display:block}
-header .brand{margin:0;width:100%}
-header .brand svg{display:block;width:106%;height:auto;margin-left:-4.22%}
-header nav{gap:clamp(14px,1.6vw,25px);font-size:clamp(13px,1.32vw,16px)}
-header nav a.contact-link{gap:9px;padding:8px 1.4vw;min-height:40px}
-header .menu{min-width:44px;min-height:44px;color:var(--navy)}
 #mis-opening-design{padding:0}
-#mis-opening-design .misactions{display:flex;align-items:center;gap:14px 30px;flex-wrap:wrap;padding:0 4.4cqw 2.5cqw}
-.perspectives{margin-top:42px}
-.perspectives h3{margin-bottom:14px}
-.perspectives dl>div{display:grid;grid-template-columns: minmax(155px,21%) 1fr;gap:18px;border-top:1px solid var(--line);padding:14px 0}
-.perspectives dt{color:var(--navy);font-weight:660}
-.perspectives dl>div:last-child dt{color:#ae243a}
-@media(min-width:1421px){header .wrap{padding-inline:62.48px}}
-@media(max-width:970px){
- header .identity{width:49%}
- header nav{gap:12px}
-}
-@media(max-width:920px){
- header .wrap{container-type:normal}
- header .identity{width:53.5%}
- header nav{font-size:16px;gap:6px}
- header nav a.contact-link{padding-inline:18px}
-}
-@media(max-width:865px){
- header .wrap,#mis-opening-design .misactions{padding-inline:3.15%}
-}
-@media(max-width:706px){
- header .identity{width:min(calc(100% - 48px),480px)}
- header .wrap{padding:14px 5% 7px;gap:4px}
- header .menu{margin-right:-10px}
- #mis-opening-design .misactions{padding:0 5% 22px;gap:6px 20px}
- .perspectives dl>div{grid-template-columns:1fr;gap:4px}
-}
+#mis-opening-design .misactions{display:flex;align-items:center;gap:12px 18px;flex-wrap:wrap;padding:0 4.4cqw 3cqw}
+#mis-opening-design .misactions .danger{color:#9f2037;font-size:clamp(14px,1.2vw,16px)}
+@container (max-width:865px){#mis-opening-design .misactions{padding-inline:3.15%;gap:8px 12px}}
+@container (max-width:706px){#mis-opening-design .misactions{padding:0 5% 22px}}
+@container (max-width:540px){#mis-opening-design .misactions>a{width:100%;justify-content:center}}
 
+@media screen{
+body:not(.design-c){--ink:#0b294e;--text:#263f5b;--navy:#104480;--wine:#104480;--red:#104480;--line:#d3e0ee;--danger:#9f2037}
+body:not(.design-c) :is(main,footer) .wrap{width:min(91.2%,1295px)}
+body header.siteHead{background:white;border-bottom:1px solid var(--line);position:relative;z-index:4;font-family:Inter,"Segoe UI",Arial,sans-serif}
+body#home header.siteHead{border:none}
+header.siteHead .wrap{display:flex;align-items:center;justify-content:space-between;gap:1.4%;width:min(100%,1420px);margin:auto;padding:min(1.65vw,24px) min(4.4%,62.48px)}
+body#home header.siteHead .wrap{padding-bottom:min(.8vw,11px)}
+header.siteHead .identity{display:block;width:53.5%;flex-shrink:0}
+header.siteHead .brand{display:block;margin:0;width:100%;line-height:0}
+header.siteHead .brand svg{display:block;width:106%;height:auto;margin-left:-4.22%}
+header.siteHead #menu{display:flex;align-items:center;gap:clamp(14px,1.6vw,25px);font:590 clamp(13px,1.32vw,16px)/1.32 Inter,"Segoe UI",Arial,sans-serif;letter-spacing:-.015em;color:#0b294e}
+header.siteHead #menu a{display:inline-flex;justify-content:center;align-items:center;position:relative;min-height:44px;color:inherit;text-decoration:none}
+header.siteHead #menu a[aria-current],header.siteHead #menu a:hover{color:#104480}
+header.siteHead #menu a[aria-current]:after{content:"";position:absolute;inset:auto 0 3px;height:2px;background:currentColor}
+header.siteHead #menu .contact-link{background:#104480;color:#fff;gap:9px;padding:8px 1.4vw;min-height:40px;border-radius:9px}
+header.siteHead #menu .contact-link:hover{background:#062d56;color:white}
+header.siteHead .menu{display:none;align-items:center;justify-content:center;min-width:44px;min-height:44px;background:transparent;border:0;color:#104480}
+header.siteHead nav svg{width:16px}
+header.siteHead .menu svg{width:22px}
+body:not(.design-c) :is(main,footer) .wrap>*,.split>*,.misMain>*{min-width:0}
+:where(section,details,[id]){scroll-margin-top:16px}
+@media(max-width:970px){header.siteHead .identity{width:49%}header.siteHead #menu{gap:12px}}
+@media(max-width:920px){
+ header.siteHead .identity{width:53.5%}
+ header.siteHead .menu{display:inline-flex;margin-right:-8px}
+ header.siteHead #menu{display:none;position:absolute;inset:100% 0 auto;background:white;padding:12px 5% 22px;border-block:1px solid #dbe5f1;box-shadow:0 18px 28px #071e371c;flex-direction:column;align-items:start;gap:6px;font-size:16px}
+ header.siteHead #menu.shown{display:flex}
+ header.siteHead #menu .contact-link{padding-inline:18px}
+}
+@media(max-width:865px){header.siteHead .wrap{padding-inline:3.15%}body:not(.design-c) :is(main,footer) .wrap{width:93.7%}}
+@media(max-width:706px){header.siteHead .identity{width:min(calc(100% - 48px),480px)}header.siteHead .wrap{padding:14px 5%;gap:4px}body#home header.siteHead .wrap{padding-bottom:7px}body:not(.design-c) :is(main,footer) .wrap{width:90%}}
+}
+@media print{header.siteHead{display:none}}
 </style>
 <script>document.documentElement.dataset.view=['a','b','c'].includes(new URLSearchParams(location.search).get('view'))?new URLSearchParams(location.search).get('view'):'a'</script></head>
-<body id="home">
-<a class="skip" href="#main">Skip to main content</a>
-<header>
+<body id="home"><a class="skip" href="#main">Skip to main content</a><header class="siteHead">
  <div class="wrap">
   <div class="identity">
    <a class="brand" href="#home" aria-label="Machine-Identity-Security.com home"><svg xmlns="http://www.w3.org/2000/svg" width="2172" height="326" viewBox="0 214 2172 326" role="img" aria-label="Machine-Identity-Security.com" fill-rule="evenodd">
@@ -694,7 +427,7 @@ header .menu{min-width:44px;min-height:44px;color:var(--navy)}
     <path transform="translate(2007.8 0)" d="M.2 352.1H19.3V358.9C24.2 353.5 29.6 350.7 37.2 350.7C45.4 350.7 52.2 354.3 56.1 361.1C62.4 354.3 69.2 350.7 77.8 350.7C93.5 350.7 102 360.6 102 376.6V418H82.2V382C82.2 373.9 78.6 369.1 72.1 369.1C65.6 369.1 61.6 374.7 61.6 382.8V418H41.4V382C41.4 373.9 38 369.1 31.4 369.1C24.6 369.1 20 374.6 20 382.8V418H.2Z"/>
   </g>
 </svg></a>
-   
+
   </div>
   <button class="menu" aria-controls="menu" aria-expanded="false" type="button" aria-label="Menu"><svg class="ic ic-menu" width="22" height="22" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
   <nav id="menu" aria-label="Main">
@@ -705,18 +438,16 @@ header .menu{min-width:44px;min-height:44px;color:var(--navy)}
    <a href="mis-contact.html" class="contact-link">Contact <svg class="ic ic-go" width="22" height="22" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
   </nav>
  </div>
-</header>
-<main id="main">
-<section id="mis-opening-design" aria-labelledby="opening">
-<div class="misstatement">
+</header><main id="main">
+<section id="mis-opening-design" aria-labelledby="opening"><div class="misstatement">
  <h1 id="opening">The Seven Phases and Four Gates System</h1>
- <p><strong>A comprehensive system for coordinating machine identity security across departments and organizations.</strong> It establishes a common language and a structured engineering methodology for configuring and auditing access for applications and AI agents, identifying potential attacks, and verifying that security measures satisfy approved business requirements.</p>
+ <p><strong>A comprehensive system for coordinating machine identity security across departments and organizations.</strong> The Seven Phases and Four Gates System establishes a common language and a structured engineering methodology for configuring and auditing access for applications and AI agents, identifying potential attacks, and verifying that security measures satisfy approved business requirements.</p>
 </div>
 <div class="misMain">
  <div class="miscopy">
   <h2 class="mistitle">How the system works</h2>
-  <p class="misintro">The seven phases guide business, engineering and security teams from the initial access request through testing and follow-up.</p>
-  <p class="misintro">At each phase, the four gates help teams identify what an attacker could exploit and check whether safeguards work.</p>
+  <p class="misintro">The seven phases guide business, engineering and security teams from the original business requirement through configuration, testing and follow-up.</p>
+  <p class="misintro">At each phase, the four gates help teams identify what an attacker could exploit and verify that safeguards work.</p>
   <div class="misq" aria-live="polite" aria-atomic="true"><div class="mispos"><span data-picked-phase></span><span class="misbar"></span><span data-picked-gate></span></div><h2 class="misquestion"></h2></div>
  </div>
  <div class="mismap"><div class="misplot" role="group" aria-label="Seven phases and four gates"></div><div class="misnote">Select a point to see what each department contributes.</div></div>
@@ -726,200 +457,71 @@ header .menu{min-width:44px;min-height:44px;color:var(--navy)}
  <div><h2>Engineering</h2><p></p></div>
  <div><h2>Security</h2><p></p></div>
 </div>
-<div class="misactions"><a class="btn primary" href="#checks">Explore this decision <span aria-hidden="true">↓</span></a><a class="textLink" href="mis-services.html">Implementation services <span aria-hidden="true">→</span></a></div>
+<div class="misactions" id="checks">
+ <a class="btn primary" id="configure" href="mis-roadmap.html#configuration-p4g3-decision-0-0-0-0-2">Review the configuration <span aria-hidden="true">→</span></a>
+ <a class="btn secondary" id="auditCheck" href="mis-roadmap.html#audit-p4g3-decision-0-0-0-0-2">Audit this decision <span aria-hidden="true">→</span></a>
+ <a class="textLink danger" id="riskCheck" href="mis-roadmap.html#configuration-p4g3-risk-0-0-0-0-2">Examine the potential attack <span aria-hidden="true">→</span></a>
+</div>
 </section>
-<div class="pageLinks" role="navigation" aria-label="On this page"><div class="wrap">
-  <strong>On this page</strong><a href="#communication">Communication</a><a href="#objectives">Security objectives</a><a href="#agents">AI agents</a><a href="#phases">Seven Phases</a><a href="#gates">Four Gates</a><a href="#learn">Roadmap</a><a href="#research">Engineering</a><a href="#services">Services</a>
- </div></div>
-<section id="communication" aria-labelledby="commTitle">
+<section class="case-for" id="communication" aria-labelledby="business-title">
  <div class="wrap split">
   <div>
-   <p class="kicker">The business problem</p>
-   <h2 id="commTitle">Why communication between departments matters</h2>
-   <blockquote><p>“Most security teams know they have a non-human identity problem. Fewer have a shared language for describing it.”</p>
-    <cite><a href="https://cloudsecurityalliance.org/blog/2026/08/14/non-human-identity-security-starts-with-this-simple-question" target="_blank" rel="noopener noreferrer">Cloud Security Alliance, August 14, 2026 <span aria-hidden="true">↗</span></a></cite></blockquote>
+   <p class="eyebrow">Communication across departments</p>
+   <h2 id="business-title">When departments work separately, excess access can go undetected.</h2>
+   <blockquote>
+    <p>“Most security teams know they have a non-human identity problem. Fewer have a shared language for describing it.”</p>
+    <cite><a href="https://cloudsecurityalliance.org/blog/2026/08/14/non-human-identity-security-starts-with-this-simple-question" target="_blank" rel="noopener noreferrer">Cloud Security Alliance, August 14, 2026 ↗</a></cite>
+   </blockquote>
   </div>
-  <div>
-   <p class="statement">Every department can give an accurate answer and still leave a security weakness unresolved.</p>
-   <p>The business team knows what it approved. Engineers can establish what the settings permit. Security staff can examine what the activity records show. The department responsible for the work must also verify that the business received the intended result.</p>
-   <p><strong>An unused permission can still be available to an attacker.</strong> A review of past activity alone cannot establish whether the software has more access than the business approved.</p>
-   <p>If an approval reaches engineering without its limits, the software may receive more access than the business intended. Our system gives teams a common way to document those limits, compare them with the evidence and assign responsibility for resolving differences.</p>
-  </div>
- </div>
- <div class="wrap perspectives" id="perspectives">
-  <h3>Three perspectives on every access decision</h3>
-  <dl>
-   <div><dt>Business</dt><dd>What has the organization authorized the application or AI agent to accomplish?</dd></div>
-   <div><dt>Engineering</dt><dd>How must engineers configure the identity, trust rules and permissions to meet that business requirement?</dd></div>
-   <div><dt>Adversarial</dt><dd>What could an attacker exploit, what damage could follow and how would the organization detect it?</dd></div>
-  </dl>
- </div>
-</section>
-<section id="objectives" class="tint" aria-labelledby="objTitle">
- <div class="wrap">
-  <div class="split">
-   <div><p class="kicker">Security objectives</p><h2 id="objTitle">What our system is designed to accomplish</h2></div>
-   <p>Organizations need to limit what software can do, establish which software acted and detect misuse. We group these goals into seven objectives drawn from international guidance and the security practices described by Microsoft and Amazon Web Services.</p>
-  </div>
-  <table class="matrix goals">
-   <thead><tr><th scope="col">Security objective</th><th scope="col">What the organization needs to establish</th></tr></thead>
-   <tbody>
-    <tr><th scope="row">Least privilege</th><td>Give each application or AI agent only the permissions it needs for the approved task, limited to the data and services that task requires.</td></tr>
-    <tr><th scope="row">Just-in-time access</th><td>Grant temporary access when the work requires it. Verify that access ends when the need expires.</td></tr>
-    <tr><th scope="row">Zero standing privilege</th><td>Keep elevated permissions unavailable between tasks that require them. A program that runs continuously may still need ongoing access for its ordinary work.</td></tr>
-    <tr><th scope="row">Identity verification</th><td>Verify the identity presented to the receiving service. Establish which application or agent actually used that identity to make the request.</td></tr>
-    <tr><th scope="row">Credential protection</th><td>Control which software can obtain and use credentials, the digital proof of identity. If credentials are exposed, check that replacements work and the old credentials no longer do.</td></tr>
-    <tr><th scope="row">Continuous verification</th><td>Monitor changes in permissions and activity. Repeat the relevant tests after changes and check whether earlier weaknesses have returned.</td></tr>
-    <tr><th scope="row">Accountability</th><td>Record who approved access, who configured it, what actually happened and who is responsible for investigating and correcting unresolved problems.</td></tr>
-   </tbody>
-  </table>
-  <div class="sources"><strong>Technical guidance</strong>
-   <a href="https://learn.microsoft.com/en-us/entra/fundamentals/zero-trust-protect-engineering-systems" target="_blank" rel="noopener noreferrer">Microsoft <span aria-hidden="true">↗</span></a>
-   <a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html" target="_blank" rel="noopener noreferrer">Amazon Web Services <span aria-hidden="true">↗</span></a>
-   <a href="https://owasp.org/projects/non-human-identities-top-10" target="_blank" rel="noopener noreferrer">OWASP non-human identity risks <span aria-hidden="true">↗</span></a>
+  <div class="brief">
+   <h3 id="perspectives">What everyone needs to know</h3>
+   <p>The business approves a task. Engineers configure access. Security staff review activity. Each team can do its part correctly and still miss a difference between what the business approved and what the software can do.</p>
+   <p>The Seven Phases and Four Gates System gives those teams and their outside partners a shared record of the approved limits, the permissions in effect and the evidence of what happened. When the answers differ, the record identifies who will investigate and who will verify the correction.</p>
+   <div class="links"><a href="mis-roadmap.html?guide=phases">Review the seven phases →</a><a href="mis-roadmap.html?guide=gates">Examine the four gates →</a></div>
   </div>
  </div>
 </section>
-<section id="agents" aria-labelledby="agentTitle">
+<section id="agents" class="exposure" aria-labelledby="risk-title">
  <div class="wrap split">
-  <div><p class="kicker">AI agent security</p>
-   <h2 id="agentTitle">Why AI agents raise the stakes</h2>
-   <p>AI agents can make decisions and use connected services without a person approving each action. As organizations delegate more work to agents, the permissions granted to each agent help determine how much harm a mistake, a malicious instruction or a compromise can cause.</p>
-   <p>An attacker who takes control of software can misuse even legitimate permissions. Access controls can limit the damage from a software defect or a compromised supplier. Teams must also check the integrity of the software and verify the final business result.</p>
+  <div>
+   <p class="eyebrow">Potential attack</p>
+   <h2 id="risk-title">An attacker can use a permission your software has never used.</h2>
+   <p>Activity records can show what an application did. To find out what an attacker could do after taking control of it, your team must also examine every permission available to the application.</p>
   </div>
-  <div class="agentActions">
-   <h3>What your departments must decide together</h3>
-   <ul>
-    <li>Which actions may the agent take independently, and which require a person’s approval each time?</li>
-    <li>Which data and services may the agent use, on whose behalf and for how long?</li>
-    <li>How will each connected service enforce those limits if the agent receives a harmful instruction?</li>
-    <li>Who can stop the agent’s access and determine what it did?</li>
-   </ul>
-  </div>
- </div>
- <div class="wrap sources"><strong>AI agent guidance</strong>
-  <a href="https://www.cyber.gov.au/publication/careful-adoption-of-agentic-ai-services" target="_blank" rel="noopener noreferrer">Joint guidance from five countries <span aria-hidden="true">↗</span></a>
-  <a href="https://www.nist.gov/blogs/cybersecurity-insights/design-tenets-agent-identity-management-systems" target="_blank" rel="noopener noreferrer">NIST’s proposed principles for agent identity <span aria-hidden="true">↗</span></a>
- </div>
-</section>
-<section id="method" aria-labelledby="methodTitle">
- <div class="wrap">
-   <p class="kicker">How the system works</p>
-   <h2 id="methodTitle">The Seven Phases organize the work. <br>The Four Gates identify what to examine.</h2>
-   <p class="methodLead">We bring the attacker’s perspective into the same process that departments use to communicate requirements, configure access and audit the results. At each phase, the team examines identity, trust, authority and outcome.</p>
-   <div class="methodNav"><a href="#phases">Seven Phases <span aria-hidden="true">↓</span></a><a href="#gates">Four Gates <span aria-hidden="true">↓</span></a><a href="#learn">Interactive roadmap <span aria-hidden="true">↓</span></a></div>
- </div>
-</section>
-<section id="phases" aria-labelledby="phaseTitle">
- <div class="wrap">
-  <p class="kicker">The Seven Phases</p>
-  <h2 id="phaseTitle">From the business requirement to verified results</h2>
-  <p class="intro"><strong>Configuration</strong> establishes and tests the access required for the work. <strong>Audit</strong> determines whether the available evidence supports a conclusion about that access during a specified period. The same seven phases organize both kinds of work.</p>
-  <p class="guide">Select a phase name to explore its four gates in the interactive roadmap.</p>
-  <table class="matrix process">
-   <thead><tr><th scope="col">Phase</th><th scope="col">Configuration</th><th scope="col">Audit</th></tr></thead>
-   <tbody>
-    <tr><th scope="row"><a href="#checks" data-phase="0"><span>01</span>Set the scope</a></th><td>Agree on the business task, the software involved, the limits on access and the required result.</td><td>Identify the approved requirement, the systems it covers and the period under review.</td></tr>
-    <tr><th scope="row"><a href="#checks" data-phase="1"><span>02</span>Discover</a></th><td>Establish how the software obtains access today and which other programs share its identities or permissions.</td><td>Locate the approvals, settings and activity records. Identify gaps in their coverage.</td></tr>
-    <tr><th scope="row"><a href="#checks" data-phase="2"><span>03</span>Prepare</a></th><td>Configure the identity, trust rules and permissions. Compare the settings the service saved with the approved design.</td><td>Decide what evidence would confirm or contradict each requirement before assessing it.</td></tr>
-    <tr><th scope="row"><a href="#checks" data-phase="3"><span>04</span>Examine</a></th><td>Test that approved work succeeds and that the service blocks prohibited actions for the intended reason.</td><td>Compare the approval with the rules in effect at the time, the activity recorded and the actual business result.</td></tr>
-    <tr><th scope="row"><a href="#checks" data-phase="4"><span>05</span>Reconcile</a></th><td>Explain unexpected results, correct the cause and repeat the tests. Verify that other approved work still succeeds.</td><td>State separately what the evidence confirms, what conflicts with the requirement and what remains unknown.</td></tr>
-    <tr><th scope="row"><a href="#checks" data-phase="5"><span>06</span>Hand over</a></th><td>Give those maintaining the software the approved settings and test results. Assign each open issue to a person.</td><td>Give the person responsible for each correction the finding, the evidence and a way to verify the correction.</td></tr>
-    <tr><th scope="row"><a href="#checks" data-phase="6"><span>07</span>Follow up</a></th><td>Repeat checks after changes and verify that monitoring would detect a return of the weakness.</td><td>Check new evidence and corrections against the original requirement. Preserve the earlier finding and date the update.</td></tr>
-   </tbody>
-  </table>
- </div>
-</section>
-<section id="gates" class="tint" aria-labelledby="gateTitle">
- <div class="wrap">
-  <p class="kicker">The Four Gates</p>
-  <h2 id="gateTitle">Examining machine identity security from an attacker’s perspective</h2>
-  <p class="intro">Each gate addresses a different security concern. The team identifies how an attacker could exploit a weakness, what harm could follow and what evidence would show that the protection works.</p>
-  <table class="matrix gates" id="gateButtons">
-   <thead><tr><th scope="col">Gate</th><th scope="col" class="attackHead">What could an attacker do?</th><th scope="col">What must the team verify?</th></tr></thead>
-   <tbody>
-    <tr><th scope="row"><a data-gate="0" href="#checks"><svg width="25" height="25" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18v14H3zM8 9a1.8 1.8 0 1 0 .01 0M5.5 16q2.5-4 5 0M14 10h4m-4 4h3"/></svg>Identity</a></th><td>Could an attacker impersonate a legitimate application or AI agent, or conceal which program acted?</td><td>Connect the running program to the request, the identity the service recognized and the source of the credential.</td></tr>
-    <tr><th scope="row"><a data-gate="1" href="#checks"><svg width="25" height="25" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 3.5 5v5.4Q4 18 12 22q8-4 8.5-11.6V5ZM8.5 12l2.2 2.2 4.9-5.1"/></svg>Trust</a></th><td>Could an attacker exploit a trust rule to obtain credentials for an identity the attacker should be unable to use?</td><td>Check who qualifies for credentials, under what conditions and whether the issuing service refuses unauthorized software.</td></tr>
-    <tr><th scope="row"><a data-gate="2" href="#checks"><svg width="25" height="25" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M13 13a5.7 5.7 0 1 0-2-2L2.5 19.5V22H7v-3h3v-3h2zM17.3 6.5h.2"/></svg>Authority</a></th><td>Could an attacker exercise permissions beyond the approved task or change who has access?</td><td>Examine all applicable permissions and restrictions, including the ability to grant access. Check actual use separately.</td></tr>
-    <tr><th scope="row"><a data-gate="3" href="#checks"><svg width="25" height="25" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.5V13a9 9 0 1 1-8-10M7 12l4 4L22 4"/></svg>Outcome</a></th><td>Could an attacker cause an unauthorized business result, and would the records reveal it?</td><td>Compare the completed action with the approval. Check the actual recipient, information delivered, timing and any missing evidence.</td></tr>
-   </tbody>
-  </table>
-  <p class="guide">Select a gate name to open its checks in Phase 4, <strong>Examine</strong>, in the roadmap below.</p>
- </div>
-</section>
-<section id="learn" aria-labelledby="learnTitle">
- <div class="wrap">
-  <p class="kicker">Interactive roadmap</p>
-  <h2 id="learnTitle">How the Seven Phases and Four Gates work together</h2>
-  <p class="intro">Each phase includes all four gates. That gives your teams 28 decisions to examine when configuring access and 28 corresponding questions when auditing it. Select a phase and a gate, then switch between <strong>Configuration</strong> and <strong>Audit</strong> to compare the two.</p>
-  <div class="study" id="checks" tabindex="-1">
-   <div id="preview">
-    <div class="styleBar"></div>
-    <div id="lessonMap" class="surface" role="group" aria-label="Explore the phases and gates"></div>
-   </div>
-   <div id="answerPanel" tabindex="-1">
-    <div id="decision" aria-live="polite" aria-atomic="true"></div>
-    <a id="openCheck" class="btn primary" href="mis-roadmap.html">Open this decision in the full roadmap <span aria-hidden="true">→</span></a>
-   </div>
+  <div class="brief">
+   <h3>Why AI agents raise the stakes</h3>
+   <p>An AI agent may act across several services without a person approving every action. Your teams need to agree on what the agent can do independently, what requires approval and how to stop its access.</p>
+   <p id="objectives">Limit permissions to the approved task and the time required. Test that the work succeeds, that prohibited actions fail for the right reason and that the intended business result follows.</p>
+   <div class="links"><a href="mis-engineering.html#objectives">See the seven security objectives →</a><a href="mis-services.html#agents">Set limits for AI agents →</a></div>
   </div>
  </div>
 </section>
-<section id="research" aria-labelledby="engTitle">
- <div class="wrap">
-  <p class="kicker">Engineering behind the system</p>
-  <h2 id="engTitle">How we developed the Seven Phases and Four Gates System</h2>
-  <div class="researchText split">
-   <div>
-    <h3>Reverse engineering and architectural analysis</h3>
-    <p>We worked backward from how Microsoft and Amazon Web Services (AWS) handle access. We compared their published rules with saved settings, service responses and test results. Despite differences in how the platforms work, the same questions about identity, trust, authority and outcome kept recurring.</p>
-   </div>
-   <div>
-    <h3>Audit validation and continuous improvement</h3>
-    <p>We developed software to configure access and separate software to audit it. We repeated checks, varied the available evidence and examined disagreements. When a result was ambiguous, we refined the question and repeated the check. This helped us distinguish a configuration defect from a gap in the records.</p>
-   </div>
+<section class="next" aria-label="Engineering and implementation">
+ <div class="wrap split">
+  <div id="research">
+   <p class="eyebrow">Engineering</p>
+   <h2>How we developed the system</h2>
+   <p>We compared how Microsoft and Amazon Web Services handle access. We tested configurations and repeated simulated audits with different evidence to see which conclusions held up.</p>
+   <a class="plainlink" href="mis-engineering.html">Review our methods, results and limitations →</a>
   </div>
-  <dl class="proof">
-   <div><dt>Microsoft configuration design</dt><dd>We mapped <strong>72 possible designs</strong> across four choices about where the software runs, its starting point, the resources it needs and the installation method. This count describes design alternatives. We did not deploy all 72.</dd></div>
-   <div><dt>Controlled AWS testing</dt><dd>We ran <strong>20 checks in each of two lab sessions</strong>. In both sessions, nine operations succeeded and eleven were denied as expected. We checked both the ability to complete approved work and the limits on access.</dd></div>
-   <div><dt>Simulated audit</dt><dd>We assessed <strong>eight business requirements</strong> using simulated records. Additional evidence resolved one question. A confirmed permission violation and a separate gap in the history of permission changes remained.</dd></div>
-  </dl>
-  <a class="textLink" href="mis-engineering.html">Review the engineering methods, results and limits <span aria-hidden="true">→</span></a>
+  <div id="services">
+   <p class="eyebrow">Professional services</p>
+   <h2>Put the system to work</h2>
+   <p>We help your staff turn company policies into request forms, decision guides and instructions. Employees then try the procedure independently so your company can see where it works and what still needs attention.</p>
+   <a class="btn primary" href="mis-services.html">Explore implementation services <span aria-hidden="true">→</span></a>
+  </div>
  </div>
 </section>
-<section id="services" aria-labelledby="serviceTitle">
- <div class="wrap">
-  <p class="kicker">Professional services</p>
-  <h2 id="serviceTitle">What your teams can put into practice</h2>
-  <div class="split apply">
-   <div>
-    <h3>The next-day objective</h3>
-    <p>We present the system to the people who approve, configure and review access. The next day, your team should be able to take a machine identity configuration requirement, organize the work using the Seven Phases, examine the relevant security decisions using the Four Gates, communicate the findings and assign responsibility for unresolved issues.</p>
-    <p>The roadmap is available for your staff to use independently. Our paid service helps your organization use the method in its existing approval, engineering and review procedures.</p>
-    <p>One engagement can cover multiple departments. Together we agree which decisions to include, from introducing or changing machine identities to delegating work to AI agents, sharing access with outside organizations, reviewing permissions and withdrawing access.</p>
-   </div>
-   <dl class="implementation">
-    <div><dt>Company discovery</dt><dd>We work with your staff to identify who approves access, which rules apply and where your organization keeps supporting evidence. We record unresolved differences for the people authorized to decide.</dd></div>
-    <div><dt>Implementation</dt><dd>We turn your confirmed rules into a request form and written instructions for each agreed area. Your company approves the procedure and decides where staff will use it.</dd></div>
-    <div><dt>Validation</dt><dd>Employees try the procedure on selected requests. We observe where they need help, revise the instructions with them and document what they can do independently.</dd></div>
-   </dl>
-  </div>
-  <div class="handover"><p><strong>Your company keeps</strong> the request form, decision guides, completed decision records and a report of the employee trials, including what remains untested. Your company retains authority over approvals and changes to its systems. Formal audits and changes to live access require a separate agreement.</p>
-  <a class="btn primary" href="mis-services.html#materials">See what your company receives <span aria-hidden="true">→</span></a></div>
- </div>
-</section>
-
-
 </main>
 <footer><div class="wrap">
- <a class="brand" href="#home" aria-label="Machine-Identity-Security.com home"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMTcyIiBoZWlnaHQ9IjMyNiIgdmlld0JveD0iMCAyMTQgMjE3MiAzMjYiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iTWFjaGluZS1JZGVudGl0eS1TZWN1cml0eS5jb20iIGZpbGwtcnVsZT0iZXZlbm9kZCI+DQogIDx0aXRsZT5NYWNoaW5lLUlkZW50aXR5LVNlY3VyaXR5LmNvbTwvdGl0bGU+DQogIDxnIGZpbGw9IiNGRkZGRkYiPg0KICAgIDxwYXRoIGQ9Ik04Ny42IDI1NS45TDIxOS41IDMzMi43TDE2Mi40IDM2OC40TDE0NC4yIDM1Ny44VjQ2NS40TDg3LjYgNDk3LjlaIi8+DQogICAgPHBhdGggZD0iTTI4MS42IDM2N0wzNTEuNSAzMjUuOFY1MDFMMjgxLjYgNDY1LjRaIi8+DQogIDwvZz4NCiAgPGcgZmlsbD0iIzkzQzhGRiI+DQogICAgPHBhdGggZD0iTTE2MS40IDM2Ny45TDM1MS41IDI1M1YzMjcuNEwyMjIuNyA0MDMuM1oiLz4NCiAgICA8cGF0aCBkPSJNMTUzLjIgMzc0LjJMMjE0LjIgNDA4LjZWNDY1LjZMMTUzLjIgNTAxLjNaIi8+DQogIDwvZz4NCiAgPGcgZmlsbD0iI0ZGRkZGRiI+DQogICAgPHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDAzLjEgMCkiIGQ9Ik0wIDQxOFYzMzBIMjJMNDYuNiAzNzUuMkw3MS40IDMzMEg5M1Y0MThINzIuOVYzNjUuOEw1MS45IDQwM0g0MS4xTDIwLjMgMzY1LjhWNDE4WiIvPg0KICAgIDxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDUwMy45IDApIiBkPSJNMi42IDM2MC45QzEwLjcgMzU0LjUgMjAuMyAzNTAuNyAzMC4yIDM1MC43QzQ4LjcgMzUwLjcgNTcuOSAzNjAuNSA1Ny45IDM3Ny41VjQxOEgzOS43VjQxMi4yQzM1IDQxNy4xIDI5LjEgNDE5LjYgMjEuNSA0MTkuNkM4LjUgNDE5LjYgMCA0MTEuMSAwIDM5OC44QzAgMzg1LjMgMTAuMSAzNzcuMiAyNS44IDM3Ny4ySDM4LjRDMzggMzcwLjQgMzQuMSAzNjcuMSAyNy4xIDM2Ny4xQzIwLjkgMzY3LjEgMTUuMyAzNjkuNCAxMC43IDM3My41Wk0zOC41IDM5MEgyOC4xQzIyLjUgMzkwIDE5LjIgMzkyLjIgMTkuMiAzOTYuN0MxOS4yIDQwMC44IDIyLjUgNDAzLjQgMjcuMiA0MDMuNEMzMy42IDQwMy40IDM4LjUgMzk5LjIgMzguNSAzOTMuMloiLz4NCiAgICA8cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1NjggMCkiIGQ9Ik01OS4yIDM2Mi45TDQ2LjkgMzc1LjZDNDMuMiAzNzAuOSAzOC45IDM2OC45IDMzLjcgMzY4LjlDMjUuMyAzNjguOSAyMCAzNzUuNyAyMCAzODUuMkMyMCAzOTQuOCAyNS4zIDQwMS4yIDMzLjcgNDAxLjJDMzkuMSA0MDEuMiA0My40IDM5OS4xIDQ3LjEgMzk0LjZMNTkuNiA0MDYuOUM1My4zIDQxNS4zIDQ0LjkgNDE5LjUgMzMuNyA0MTkuNUMxNC4zIDQxOS41IC4yIDQwNS40IC4yIDM4NS4yQy4yIDM2NS4xIDE0LjMgMzUwLjcgMzMuNyAzNTAuN0M0NC45IDM1MC43IDUzLjcgMzU1LjEgNTkuMiAzNjIuOVoiLz4NCiAgICA8cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg2MzIgMCkiIGQ9Ik0wIDMyNkgyMC4xVjM1OC4xQzI1IDM1My4zIDMwLjUgMzUwLjcgMzguNCAzNTAuN0M1Mi42IDM1MC43IDYxLjMgMzYwLjYgNjEuMyAzNzYuOFY0MThINDEuNFYzODEuN0M0MS40IDM3My40IDM3LjkgMzY5LjIgMzEuMiAzNjkuMkMyNC40IDM2OS4yIDIwLjEgMzc0LjUgMjAuMSAzODIuN1Y0MThIMFoiLz4NCiAgICA8cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg3MDEuMSAwKSIgZD0iTTEuNiAzNTIuMUgyMS42VjQxOEgxLjZaTTIzLjIgMzMzLjFBMTEuNiAxMS42IDAgMSAxIDAgMzMzLjFBMTEuNiAxMS42IDAgMSAxIDIzLjIgMzMzLjFaIi8+DQogICAgPHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNzMyLjggMCkiIGQ9Ik0wIDM1Mi4xSDE5LjFWMzU5LjNDMjMuOCAzNTMuNiAyOS45IDM1MC43IDM3LjggMzUwLjdDNTIuNCAzNTAuNyA2MC44IDM2MC43IDYwLjggMzc2LjdWNDE4SDQwLjlWMzgxLjVDNDAuOSAzNzMuNiAzNy41IDM2OS4yIDMwLjkgMzY5LjJDMjQuMSAzNjkuMiAxOS45IDM3NC41IDE5LjkgMzgyLjZWNDE4SDBaIi8+DQogICAgPHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoODAwLjggMCkiIGQ9Ik02Mi42IDM5MC45SDIwLjNDMjEuNyAzOTguNiAyNy4zIDQwMi41IDM1IDQwMi41QzQxLjEgNDAyLjUgNDUuNCA0MDAuNSA0OSAzOTYuN0w2MC42IDQwNi45QzU0LjYgNDE0LjggNDYuMyA0MTkuNSAzMy44IDQxOS41QzEzLjcgNDE5LjUgLjIgNDA1LjMgLjIgMzg1Qy4yIDM2NS41IDEzLjIgMzUwLjcgMzIuMSAzNTAuN0M1Mi44IDM1MC43IDYzIDM2Ni4xIDYzIDM4NS42QzYzIDM4Ny40IDYyLjkgMzg5LjIgNjIuNiAzOTAuOVpNMjAuMyAzNzhINDMuOUM0Mi45IDM3MS4yIDM5LjIgMzY3LjMgMzIgMzY3LjNDMjUuOCAzNjcuMyAyMS42IDM3MS4xIDIwLjMgMzc4WiIvPg0KICAgIDxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDkxNiAwKSIgZD0iTTAgMzMwSDIwLjhWNDE4SDBaIi8+DQogICAgPHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoOTQ0LjEgMCkiIGQ9Ik00Ni42IDMyNkg2Ni42VjQxOEg0Ny44VjQxMC45QzQyLjggNDE2LjcgMzcuMSA0MTkuNSAyOS4yIDQxOS41QzEyLjQgNDE5LjUgLjMgNDA1LjkgLjMgMzg1LjFDLjMgMzY0LjMgMTIuNyAzNTAuNyAyOSAzNTAuN0MzNi44IDM1MC43IDQyLjEgMzUzLjMgNDYuNiAzNTguMVpNNDcuMiAzODUuMUM0Ny4yIDM3NS42IDQxLjYgMzY4LjkgMzMuNiAzNjguOUMyNS42IDM2OC45IDIwLjIgMzc1LjYgMjAuMiAzODUuMUMyMC4yIDM5NC41IDI1LjYgNDAxLjEgMzMuNiA0MDEuMUM0MS42IDQwMS4xIDQ3LjIgMzk0LjUgNDcuMiAzODUuMVoiLz4NCiAgICA8cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMDE3IDApIiBkPSJNNjIuNiAzOTAuOUgyMC4zQzIxLjcgMzk4LjYgMjcuMyA0MDIuNSAzNSA0MDIuNUM0MS4xIDQwMi41IDQ1LjQgNDAwLjUgNDkgMzk2LjdMNjAuNiA0MDYuOUM1NC42IDQxNC44IDQ2LjMgNDE5LjUgMzMuOCA0MTkuNUMxMy43IDQxOS41IC4yIDQwNS4zIC4yIDM4NUMuMiAzNjUuNSAxMy4yIDM1MC43IDMyLjEgMzUwLjdDNTIuOCAzNTAuNyA2MyAzNjYuMSA2MyAzODUuNkM2MyAzODcuNCA2Mi45IDM4OS4yIDYyLjYgMzkwLjlaTTIwLjMgMzc4SDQzLjlDNDIuOSAzNzEuMiAzOS4yIDM2Ny4zIDMyIDM2Ny4zQzI1LjggMzY3LjMgMjEuNiAzNzEuMSAyMC4zIDM3OFoiLz4NCiAgICA8cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMDg1LjcgMCkiIGQ9Ik0wIDM1Mi4xSDE5LjFWMzU5LjNDMjMuOCAzNTMuNiAyOS45IDM1MC43IDM3LjggMzUwLjdDNTIuNCAzNTAuNyA2MC44IDM2MC43IDYwLjggMzc2LjdWNDE4SDQwLjlWMzgxLjVDNDAuOSAzNzMuNiAzNy41IDM2OS4yIDMwLjkgMzY5LjJDMjQuMSAzNjkuMiAxOS45IDM3NC41IDE5LjkgMzgyLjZWNDE4SDBaIi8+DQogICAgPHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTE0OSAwKSIgZD0iTTkuMSAzMzMuOUgyOC44VjM1Mi4xSDQzLjZWMzY5LjFIMjguOFYzOTIuNkMyOC44IDM5OC44IDMxIDQwMSAzNiA0MDFDMzguMSA0MDEgNDAgNDAwLjUgNDIuMSAzOTkuNkw0NS40IDQxNS4zQzQxLjMgNDE3LjcgMzYuOCA0MTkuMSAzMS4yIDQxOS4xQzE2LjUgNDE5LjEgOS4xIDQxMiA5LjEgMzk2LjVWMzY5LjFIMFYzNTIuMUg5LjFaIi8+DQogICAgPHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTE5Ny4zIDApIiBkPSJNMS42IDM1Mi4xSDIxLjZWNDE4SDEuNlpNMjMuMiAzMzMuMUExMS42IDExLjYgMCAxIDEgMCAzMzMuMUExMS42IDExLjYgMCAxIDEgMjMuMiAzMzMuMVoiLz4NCiAgICA8cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMjI1IDApIiBkPSJNOS4xIDMzMy45SDI4LjhWMzUyLjFINDMuNlYzNjkuMUgyOC44VjM5Mi42QzI4LjggMzk4LjggMzEgNDAxIDM2IDQwMUMzOC4xIDQwMSA0MCA0MDAuNSA0Mi4xIDM5OS42TDQ1LjQgNDE1LjNDNDEuMyA0MTcuNyAzNi44IDQxOS4xIDMxLjIgNDE5LjFDMTYuNSA0MTkuMSA5LjEgNDEyIDkuMSAzOTYuNVYzNjkuMUgwVjM1Mi4xSDkuMVoiLz4NCiAgICA8cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMjcyLjIgMCkiIGQ9Ik0wIDM1Mi4xSDIxLjVMMzUuOCAzOTEuMkw0OS4xIDM1Mi4xSDcwLjZMNDQuMSA0MjAuNUMzNy41IDQzNy43IDMxLjMgNDQ0LjYgMTcuOCA0NDQuNkMxMi4zIDQ0NC42IDguMyA0NDMuNCAzLjggNDQxLjJMOC41IDQyNS4xQzExLjMgNDI2LjIgMTMuNiA0MjYuNyAxNi4zIDQyNi43QzIwIDQyNi43IDIyLjcgNDI0LjcgMjUuNCA0MTcuMVoiLz4NCiAgICA8cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMzgzLjUgMCkiIGQ9Ik02NS45IDMzOC40TDU1LjcgMzU0LjRDNDguMyAzNDguOCA0MS42IDM0Ni40IDM0LjcgMzQ2LjRDMjcuNyAzNDYuNCAyMy43IDM0OS42IDIzLjcgMzU0LjFDMjMuNyAzNTkuMiAyNy44IDM2MS4zIDQxLjUgMzY0LjdDNTkuNCAzNjkuMSA2Ny4zIDM3Ni45IDY3LjMgMzkxLjNDNjcuMyA0MDguNiA1NC42IDQxOS41IDM0IDQxOS41QzIxLjEgNDE5LjUgOC45IDQxNS4yIDAgNDA2LjZMMTAuOSAzOTEuNEMxOC42IDM5Ny44IDI2LjEgNDAwLjkgMzQuNyA0MDAuOUM0Mi41IDQwMC45IDQ2LjIgMzk4IDQ2LjIgMzkzLjFDNDYuMiAzODguMiA0Mi4zIDM4NiAyOC4zIDM4Mi43QzExLjcgMzc4LjMgMy4xIDM3MS43IDMuMSAzNTUuNkMzLjEgMzM5LjcgMTUuOCAzMjcuNyAzNC45IDMyNy43QzQ2LjkgMzI3LjcgNTcuMSAzMzEuNSA2NS45IDMzOC40WiIvPg0KICAgIDxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE0NTYgMCkiIGQ9Ik02Mi42IDM5MC45SDIwLjNDMjEuNyAzOTguNiAyNy4zIDQwMi41IDM1IDQwMi41QzQxLjEgNDAyLjUgNDUuNCA0MDAuNSA0OSAzOTYuN0w2MC42IDQwNi45QzU0LjYgNDE0LjggNDYuMyA0MTkuNSAzMy44IDQxOS41QzEzLjcgNDE5LjUgLjIgNDA1LjMgLjIgMzg1Qy4yIDM2NS41IDEzLjIgMzUwLjcgMzIuMSAzNTAuN0M1Mi44IDM1MC43IDYzIDM2Ni4xIDYzIDM4NS42QzYzIDM4Ny40IDYyLjkgMzg5LjIgNjIuNiAzOTAuOVpNMjAuMyAzNzhINDMuOUM0Mi45IDM3MS4yIDM5LjIgMzY3LjMgMzIgMzY3LjNDMjUuOCAzNjcuMyAyMS42IDM3MS4xIDIwLjMgMzc4WiIvPg0KICAgIDxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE1MjQgMCkiIGQ9Ik01OS4yIDM2Mi45TDQ2LjkgMzc1LjZDNDMuMiAzNzAuOSAzOC45IDM2OC45IDMzLjcgMzY4LjlDMjUuMyAzNjguOSAyMCAzNzUuNyAyMCAzODUuMkMyMCAzOTQuOCAyNS4zIDQwMS4yIDMzLjcgNDAxLjJDMzkuMSA0MDEuMiA0My40IDM5OS4xIDQ3LjEgMzk0LjZMNTkuNiA0MDYuOUM1My4zIDQxNS4zIDQ0LjkgNDE5LjUgMzMuNyA0MTkuNUMxNC4zIDQxOS41IC4yIDQwNS40IC4yIDM4NS4yQy4yIDM2NS4xIDE0LjMgMzUwLjcgMzMuNyAzNTAuN0M0NC45IDM1MC43IDUzLjcgMzU1LjEgNTkuMiAzNjIuOVoiLz4NCiAgICA8cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNTg3IDApIiBkPSJNLjMgMzUyLjFIMjAuM1YzODguNUMyMC4zIDM5Ni4yIDIzLjggNDAxLjEgMzAuMyA0MDEuMUMzNy4yIDQwMS4xIDQxLjYgMzk1LjYgNDEuNiAzODcuNVYzNTIuMUg2MS43VjQxOEg0Mi41VjQxMC44QzM3LjkgNDE2LjMgMzEuOCA0MTkuNSAyMy42IDQxOS41QzguOCA0MTkuNSAuMyA0MDkuNiAuMyAzOTMuNVoiLz4NCiAgICA8cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNjU4IDApIiBkPSJNLjQgMzUyLjFIMTkuOVYzNjAuNUMyNC40IDM1My44IDMwLjYgMzUwLjcgMzkuNyAzNTAuN0g0My4yTDQwLjggMzcwLjJDMzkgMzcwIDM3LjQgMzY5LjkgMzYuMiAzNjkuOUMyNS45IDM2OS45IDIwLjYgMzc1LjkgMjAuNiAzODcuN1Y0MThILjRaIi8+DQogICAgPHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTcwNC44IDApIiBkPSJNMS42IDM1Mi4xSDIxLjZWNDE4SDEuNlpNMjMuMiAzMzMuMUExMS42IDExLjYgMCAxIDEgMCAzMzMuMUExMS42IDExLjYgMCAxIDEgMjMuMiAzMzMuMVoiLz4NCiAgICA8cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNzMzLjMgMCkiIGQ9Ik05LjEgMzMzLjlIMjguOFYzNTIuMUg0My42VjM2OS4xSDI4LjhWMzkyLjZDMjguOCAzOTguOCAzMSA0MDEgMzYgNDAxQzM4LjEgNDAxIDQwIDQwMC41IDQyLjEgMzk5LjZMNDUuNCA0MTUuM0M0MS4zIDQxNy43IDM2LjggNDE5LjEgMzEuMiA0MTkuMUMxNi41IDQxOS4xIDkuMSA0MTIgOS4xIDM5Ni41VjM2OS4xSDBWMzUyLjFIOS4xWiIvPg0KICAgIDxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE3ODAuNSAwKSIgZD0iTTAgMzUyLjFIMjEuNUwzNS44IDM5MS4yTDQ5LjEgMzUyLjFINzAuNkw0NC4xIDQyMC41QzM3LjUgNDM3LjcgMzEuMyA0NDQuNiAxNy44IDQ0NC42QzEyLjMgNDQ0LjYgOC4zIDQ0My40IDMuOCA0NDEuMkw4LjUgNDI1LjFDMTEuMyA0MjYuMiAxMy42IDQyNi43IDE2LjMgNDI2LjdDMjAgNDI2LjcgMjIuNyA0MjQuNyAyNS40IDQxNy4xWiIvPg0KICA8L2c+DQogIDxnIGZpbGw9IiM5M0M4RkYiPg0KICAgIDxwYXRoIGQ9Ik04NzEgMzc1LjVIOTA3LjRWMzkzSDg3MVpNMTM0Mi4yIDM3NS41SDEzNzkuN1YzOTNIMTM0Mi4yWiIvPg0KICAgIDxjaXJjbGUgY3g9IjE4NTYiIGN5PSI0MDcuMSIgcj0iMTIuMyIvPg0KICAgIDxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE4NzIuNSAwKSIgZD0iTTU5LjIgMzYyLjlMNDYuOSAzNzUuNkM0My4yIDM3MC45IDM4LjkgMzY4LjkgMzMuNyAzNjguOUMyNS4zIDM2OC45IDIwIDM3NS43IDIwIDM4NS4yQzIwIDM5NC44IDI1LjMgNDAxLjIgMzMuNyA0MDEuMkMzOS4xIDQwMS4yIDQzLjQgMzk5LjEgNDcuMSAzOTQuNkw1OS42IDQwNi45QzUzLjMgNDE1LjMgNDQuOSA0MTkuNSAzMy43IDQxOS41QzE0LjMgNDE5LjUgLjIgNDA1LjQgLjIgMzg1LjJDLjIgMzY1LjEgMTQuMyAzNTAuNyAzMy43IDM1MC43QzQ0LjkgMzUwLjcgNTMuNyAzNTUuMSA1OS4yIDM2Mi45WiIvPg0KICAgIDxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE5MzMgMCkiIGQ9Ik0uNSAzODVDLjUgMzY1LjIgMTUuMSAzNTAuNyAzNC44IDM1MC43QzU0LjcgMzUwLjcgNjkuMSAzNjUuMiA2OS4xIDM4NUM2OS4xIDQwNSA1NC43IDQxOS41IDM0LjggNDE5LjVDMTUuMSA0MTkuNSAuNSA0MDUgLjUgMzg1Wk0yMC41IDM4NUMyMC41IDM5NC41IDI2LjIgNDAxLjEgMzQuOCA0MDEuMUM0My4yIDQwMS4xIDQ5LjEgMzk0LjUgNDkuMSAzODVDNDkuMSAzNzUuNSA0My4yIDM2OSAzNC44IDM2OUMyNi4yIDM2OSAyMC41IDM3NS41IDIwLjUgMzg1WiIvPg0KICAgIDxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIwMDcuOCAwKSIgZD0iTS4yIDM1Mi4xSDE5LjNWMzU4LjlDMjQuMiAzNTMuNSAyOS42IDM1MC43IDM3LjIgMzUwLjdDNDUuNCAzNTAuNyA1Mi4yIDM1NC4zIDU2LjEgMzYxLjFDNjIuNCAzNTQuMyA2OS4yIDM1MC43IDc3LjggMzUwLjdDOTMuNSAzNTAuNyAxMDIgMzYwLjYgMTAyIDM3Ni42VjQxOEg4Mi4yVjM4MkM4Mi4yIDM3My45IDc4LjYgMzY5LjEgNzIuMSAzNjkuMUM2NS42IDM2OS4xIDYxLjYgMzc0LjcgNjEuNiAzODIuOFY0MThINDEuNFYzODJDNDEuNCAzNzMuOSAzOCAzNjkuMSAzMS40IDM2OS4xQzI0LjYgMzY5LjEgMjAgMzc0LjYgMjAgMzgyLjhWNDE4SC4yWiIvPg0KICA8L2c+DQo8L3N2Zz4NCg==" alt="Machine-Identity-Security.com"></a>
+ <a class="brand" href="mis-home.html" aria-label="Machine-Identity-Security.com home"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMTcyIiBoZWlnaHQ9IjMyNiIgdmlld0JveD0iMCAyMTQgMjE3MiAzMjYiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iTWFjaGluZS1JZGVudGl0eS1TZWN1cml0eS5jb20iIGZpbGwtcnVsZT0iZXZlbm9kZCI+DQogIDx0aXRsZT5NYWNoaW5lLUlkZW50aXR5LVNlY3VyaXR5LmNvbTwvdGl0bGU+DQogIDxnIGZpbGw9IiNGRkZGRkYiPg0KICAgIDxwYXRoIGQ9Ik04Ny42IDI1NS45TDIxOS41IDMzMi43TDE2Mi40IDM2OC40TDE0NC4yIDM1Ny44VjQ2NS40TDg3LjYgNDk3LjlaIi8+DQogICAgPHBhdGggZD0iTTI4MS42IDM2N0wzNTEuNSAzMjUuOFY1MDFMMjgxLjYgNDY1LjRaIi8+DQogIDwvZz4NCiAgPGcgZmlsbD0iIzkzQzhGRiI+DQogICAgPHBhdGggZD0iTTE2MS40IDM2Ny45TDM1MS41IDI1M1YzMjcuNEwyMjIuNyA0MDMuM1oiLz4NCiAgICA8cGF0aCBkPSJNMTUzLjIgMzc0LjJMMjE0LjIgNDA4LjZWNDY1LjZMMTUzLjIgNTAxLjNaIi8+DQogIDwvZz4NCiAgPGcgZmlsbD0iI0ZGRkZGRiI+DQogICAgPHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDAzLjEgMCkiIGQ9Ik0wIDQxOFYzMzBIMjJMNDYuNiAzNzUuMkw3MS40IDMzMEg5M1Y0MThINzIuOVYzNjUuOEw1MS45IDQwM0g0MS4xTDIwLjMgMzY1LjhWNDE4WiIvPg0KICAgIDxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDUwMy45IDApIiBkPSJNMi42IDM2MC45QzEwLjcgMzU0LjUgMjAuMyAzNTAuNyAzMC4yIDM1MC43QzQ4LjcgMzUwLjcgNTcuOSAzNjAuNSA1Ny45IDM3Ny41VjQxOEgzOS43VjQxMi4yQzM1IDQxNy4xIDI5LjEgNDE5LjYgMjEuNSA0MTkuNkM4LjUgNDE5LjYgMCA0MTEuMSAwIDM5OC44QzAgMzg1LjMgMTAuMSAzNzcuMiAyNS44IDM3Ny4ySDM4LjRDMzggMzcwLjQgMzQuMSAzNjcuMSAyNy4xIDM2Ny4xQzIwLjkgMzY3LjEgMTUuMyAzNjkuNCAxMC43IDM3My41Wk0zOC41IDM5MEgyOC4xQzIyLjUgMzkwIDE5LjIgMzkyLjIgMTkuMiAzOTYuN0MxOS4yIDQwMC44IDIyLjUgNDAzLjQgMjcuMiA0MDMuNEMzMy42IDQwMy40IDM4LjUgMzk5LjIgMzguNSAzOTMuMloiLz4NCiAgICA8cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1NjggMCkiIGQ9Ik01OS4yIDM2Mi45TDQ2LjkgMzc1LjZDNDMuMiAzNzAuOSAzOC45IDM2OC45IDMzLjcgMzY4LjlDMjUuMyAzNjguOSAyMCAzNzUuNyAyMCAzODUuMkMyMCAzOTQuOCAyNS4zIDQwMS4yIDMzLjcgNDAxLjJDMzkuMSA0MDEuMiA0My40IDM5OS4xIDQ3LjEgMzk0LjZMNTkuNiA0MDYuOUM1My4zIDQxNS4zIDQ0LjkgNDE5LjUgMzMuNyA0MTkuNUMxNC4zIDQxOS41IC4yIDQwNS40IC4yIDM4NS4yQy4yIDM2NS4xIDE0LjMgMzUwLjcgMzMuNyAzNTAuN0M0NC45IDM1MC43IDUzLjcgMzU1LjEgNTkuMiAzNjIuOVoiLz4NCiAgICA8cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg2MzIgMCkiIGQ9Ik0wIDMyNkgyMC4xVjM1OC4xQzI1IDM1My4zIDMwLjUgMzUwLjcgMzguNCAzNTAuN0M1Mi42IDM1MC43IDYxLjMgMzYwLjYgNjEuMyAzNzYuOFY0MThINDEuNFYzODEuN0M0MS40IDM3My40IDM3LjkgMzY5LjIgMzEuMiAzNjkuMkMyNC40IDM2OS4yIDIwLjEgMzc0LjUgMjAuMSAzODIuN1Y0MThIMFoiLz4NCiAgICA8cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg3MDEuMSAwKSIgZD0iTTEuNiAzNTIuMUgyMS42VjQxOEgxLjZaTTIzLjIgMzMzLjFBMTEuNiAxMS42IDAgMSAxIDAgMzMzLjFBMTEuNiAxMS42IDAgMSAxIDIzLjIgMzMzLjFaIi8+DQogICAgPHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNzMyLjggMCkiIGQ9Ik0wIDM1Mi4xSDE5LjFWMzU5LjNDMjMuOCAzNTMuNiAyOS45IDM1MC43IDM3LjggMzUwLjdDNTIuNCAzNTAuNyA2MC44IDM2MC43IDYwLjggMzc2LjdWNDE4SDQwLjlWMzgxLjVDNDAuOSAzNzMuNiAzNy41IDM2OS4yIDMwLjkgMzY5LjJDMjQuMSAzNjkuMiAxOS45IDM3NC41IDE5LjkgMzgyLjZWNDE4SDBaIi8+DQogICAgPHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoODAwLjggMCkiIGQ9Ik02Mi42IDM5MC45SDIwLjNDMjEuNyAzOTguNiAyNy4zIDQwMi41IDM1IDQwMi41QzQxLjEgNDAyLjUgNDUuNCA0MDAuNSA0OSAzOTYuN0w2MC42IDQwNi45QzU0LjYgNDE0LjggNDYuMyA0MTkuNSAzMy44IDQxOS41QzEzLjcgNDE5LjUgLjIgNDA1LjMgLjIgMzg1Qy4yIDM2NS41IDEzLjIgMzUwLjcgMzIuMSAzNTAuN0M1Mi44IDM1MC43IDYzIDM2Ni4xIDYzIDM4NS42QzYzIDM4Ny40IDYyLjkgMzg5LjIgNjIuNiAzOTAuOVpNMjAuMyAzNzhINDMuOUM0Mi45IDM3MS4yIDM5LjIgMzY3LjMgMzIgMzY3LjNDMjUuOCAzNjcuMyAyMS42IDM3MS4xIDIwLjMgMzc4WiIvPg0KICAgIDxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDkxNiAwKSIgZD0iTTAgMzMwSDIwLjhWNDE4SDBaIi8+DQogICAgPHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoOTQ0LjEgMCkiIGQ9Ik00Ni42IDMyNkg2Ni42VjQxOEg0Ny44VjQxMC45QzQyLjggNDE2LjcgMzcuMSA0MTkuNSAyOS4yIDQxOS41QzEyLjQgNDE5LjUgLjMgNDA1LjkgLjMgMzg1LjFDLjMgMzY0LjMgMTIuNyAzNTAuNyAyOSAzNTAuN0MzNi44IDM1MC43IDQyLjEgMzUzLjMgNDYuNiAzNTguMVpNNDcuMiAzODUuMUM0Ny4yIDM3NS42IDQxLjYgMzY4LjkgMzMuNiAzNjguOUMyNS42IDM2OC45IDIwLjIgMzc1LjYgMjAuMiAzODUuMUMyMC4yIDM5NC41IDI1LjYgNDAxLjEgMzMuNiA0MDEuMUM0MS42IDQwMS4xIDQ3LjIgMzk0LjUgNDcuMiAzODUuMVoiLz4NCiAgICA8cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMDE3IDApIiBkPSJNNjIuNiAzOTAuOUgyMC4zQzIxLjcgMzk4LjYgMjcuMyA0MDIuNSAzNSA0MDIuNUM0MS4xIDQwMi41IDQ1LjQgNDAwLjUgNDkgMzk2LjdMNjAuNiA0MDYuOUM1NC42IDQxNC44IDQ2LjMgNDE5LjUgMzMuOCA0MTkuNUMxMy43IDQxOS41IC4yIDQwNS4zIC4yIDM4NUMuMiAzNjUuNSAxMy4yIDM1MC43IDMyLjEgMzUwLjdDNTIuOCAzNTAuNyA2MyAzNjYuMSA2MyAzODUuNkM2MyAzODcuNCA2Mi45IDM4OS4yIDYyLjYgMzkwLjlaTTIwLjMgMzc4SDQzLjlDNDIuOSAzNzEuMiAzOS4yIDM2Ny4zIDMyIDM2Ny4zQzI1LjggMzY3LjMgMjEuNiAzNzEuMSAyMC4zIDM3OFoiLz4NCiAgICA8cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMDg1LjcgMCkiIGQ9Ik0wIDM1Mi4xSDE5LjFWMzU5LjNDMjMuOCAzNTMuNiAyOS45IDM1MC43IDM3LjggMzUwLjdDNTIuNCAzNTAuNyA2MC44IDM2MC43IDYwLjggMzc2LjdWNDE4SDQwLjlWMzgxLjVDNDAuOSAzNzMuNiAzNy41IDM2OS4yIDMwLjkgMzY5LjJDMjQuMSAzNjkuMiAxOS45IDM3NC41IDE5LjkgMzgyLjZWNDE4SDBaIi8+DQogICAgPHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTE0OSAwKSIgZD0iTTkuMSAzMzMuOUgyOC44VjM1Mi4xSDQzLjZWMzY5LjFIMjguOFYzOTIuNkMyOC44IDM5OC44IDMxIDQwMSAzNiA0MDFDMzguMSA0MDEgNDAgNDAwLjUgNDIuMSAzOTkuNkw0NS40IDQxNS4zQzQxLjMgNDE3LjcgMzYuOCA0MTkuMSAzMS4yIDQxOS4xQzE2LjUgNDE5LjEgOS4xIDQxMiA5LjEgMzk2LjVWMzY5LjFIMFYzNTIuMUg5LjFaIi8+DQogICAgPHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTE5Ny4zIDApIiBkPSJNMS42IDM1Mi4xSDIxLjZWNDE4SDEuNlpNMjMuMiAzMzMuMUExMS42IDExLjYgMCAxIDEgMCAzMzMuMUExMS42IDExLjYgMCAxIDEgMjMuMiAzMzMuMVoiLz4NCiAgICA8cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMjI1IDApIiBkPSJNOS4xIDMzMy45SDI4LjhWMzUyLjFINDMuNlYzNjkuMUgyOC44VjM5Mi42QzI4LjggMzk4LjggMzEgNDAxIDM2IDQwMUMzOC4xIDQwMSA0MCA0MDAuNSA0Mi4xIDM5OS42TDQ1LjQgNDE1LjNDNDEuMyA0MTcuNyAzNi44IDQxOS4xIDMxLjIgNDE5LjFDMTYuNSA0MTkuMSA5LjEgNDEyIDkuMSAzOTYuNVYzNjkuMUgwVjM1Mi4xSDkuMVoiLz4NCiAgICA8cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMjcyLjIgMCkiIGQ9Ik0wIDM1Mi4xSDIxLjVMMzUuOCAzOTEuMkw0OS4xIDM1Mi4xSDcwLjZMNDQuMSA0MjAuNUMzNy41IDQzNy43IDMxLjMgNDQ0LjYgMTcuOCA0NDQuNkMxMi4zIDQ0NC42IDguMyA0NDMuNCAzLjggNDQxLjJMOC41IDQyNS4xQzExLjMgNDI2LjIgMTMuNiA0MjYuNyAxNi4zIDQyNi43QzIwIDQyNi43IDIyLjcgNDI0LjcgMjUuNCA0MTcuMVoiLz4NCiAgICA8cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMzgzLjUgMCkiIGQ9Ik02NS45IDMzOC40TDU1LjcgMzU0LjRDNDguMyAzNDguOCA0MS42IDM0Ni40IDM0LjcgMzQ2LjRDMjcuNyAzNDYuNCAyMy43IDM0OS42IDIzLjcgMzU0LjFDMjMuNyAzNTkuMiAyNy44IDM2MS4zIDQxLjUgMzY0LjdDNTkuNCAzNjkuMSA2Ny4zIDM3Ni45IDY3LjMgMzkxLjNDNjcuMyA0MDguNiA1NC42IDQxOS41IDM0IDQxOS41QzIxLjEgNDE5LjUgOC45IDQxNS4yIDAgNDA2LjZMMTAuOSAzOTEuNEMxOC42IDM5Ny44IDI2LjEgNDAwLjkgMzQuNyA0MDAuOUM0Mi41IDQwMC45IDQ2LjIgMzk4IDQ2LjIgMzkzLjFDNDYuMiAzODguMiA0Mi4zIDM4NiAyOC4zIDM4Mi43QzExLjcgMzc4LjMgMy4xIDM3MS43IDMuMSAzNTUuNkMzLjEgMzM5LjcgMTUuOCAzMjcuNyAzNC45IDMyNy43QzQ2LjkgMzI3LjcgNTcuMSAzMzEuNSA2NS45IDMzOC40WiIvPg0KICAgIDxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE0NTYgMCkiIGQ9Ik02Mi42IDM5MC45SDIwLjNDMjEuNyAzOTguNiAyNy4zIDQwMi41IDM1IDQwMi41QzQxLjEgNDAyLjUgNDUuNCA0MDAuNSA0OSAzOTYuN0w2MC42IDQwNi45QzU0LjYgNDE0LjggNDYuMyA0MTkuNSAzMy44IDQxOS41QzEzLjcgNDE5LjUgLjIgNDA1LjMgLjIgMzg1Qy4yIDM2NS41IDEzLjIgMzUwLjcgMzIuMSAzNTAuN0M1Mi44IDM1MC43IDYzIDM2Ni4xIDYzIDM4NS42QzYzIDM4Ny40IDYyLjkgMzg5LjIgNjIuNiAzOTAuOVpNMjAuMyAzNzhINDMuOUM0Mi45IDM3MS4yIDM5LjIgMzY3LjMgMzIgMzY3LjNDMjUuOCAzNjcuMyAyMS42IDM3MS4xIDIwLjMgMzc4WiIvPg0KICAgIDxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE1MjQgMCkiIGQ9Ik01OS4yIDM2Mi45TDQ2LjkgMzc1LjZDNDMuMiAzNzAuOSAzOC45IDM2OC45IDMzLjcgMzY4LjlDMjUuMyAzNjguOSAyMCAzNzUuNyAyMCAzODUuMkMyMCAzOTQuOCAyNS4zIDQwMS4yIDMzLjcgNDAxLjJDMzkuMSA0MDEuMiA0My40IDM5OS4xIDQ3LjEgMzk0LjZMNTkuNiA0MDYuOUM1My4zIDQxNS4zIDQ0LjkgNDE5LjUgMzMuNyA0MTkuNUMxNC4zIDQxOS41IC4yIDQwNS40IC4yIDM4NS4yQy4yIDM2NS4xIDE0LjMgMzUwLjcgMzMuNyAzNTAuN0M0NC45IDM1MC43IDUzLjcgMzU1LjEgNTkuMiAzNjIuOVoiLz4NCiAgICA8cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNTg3IDApIiBkPSJNLjMgMzUyLjFIMjAuM1YzODguNUMyMC4zIDM5Ni4yIDIzLjggNDAxLjEgMzAuMyA0MDEuMUMzNy4yIDQwMS4xIDQxLjYgMzk1LjYgNDEuNiAzODcuNVYzNTIuMUg2MS43VjQxOEg0Mi41VjQxMC44QzM3LjkgNDE2LjMgMzEuOCA0MTkuNSAyMy42IDQxOS41QzguOCA0MTkuNSAuMyA0MDkuNiAuMyAzOTMuNVoiLz4NCiAgICA8cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNjU4IDApIiBkPSJNLjQgMzUyLjFIMTkuOVYzNjAuNUMyNC40IDM1My44IDMwLjYgMzUwLjcgMzkuNyAzNTAuN0g0My4yTDQwLjggMzcwLjJDMzkgMzcwIDM3LjQgMzY5LjkgMzYuMiAzNjkuOUMyNS45IDM2OS45IDIwLjYgMzc1LjkgMjAuNiAzODcuN1Y0MThILjRaIi8+DQogICAgPHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTcwNC44IDApIiBkPSJNMS42IDM1Mi4xSDIxLjZWNDE4SDEuNlpNMjMuMiAzMzMuMUExMS42IDExLjYgMCAxIDEgMCAzMzMuMUExMS42IDExLjYgMCAxIDEgMjMuMiAzMzMuMVoiLz4NCiAgICA8cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNzMzLjMgMCkiIGQ9Ik05LjEgMzMzLjlIMjguOFYzNTIuMUg0My42VjM2OS4xSDI4LjhWMzkyLjZDMjguOCAzOTguOCAzMSA0MDEgMzYgNDAxQzM4LjEgNDAxIDQwIDQwMC41IDQyLjEgMzk5LjZMNDUuNCA0MTUuM0M0MS4zIDQxNy43IDM2LjggNDE5LjEgMzEuMiA0MTkuMUMxNi41IDQxOS4xIDkuMSA0MTIgOS4xIDM5Ni41VjM2OS4xSDBWMzUyLjFIOS4xWiIvPg0KICAgIDxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE3ODAuNSAwKSIgZD0iTTAgMzUyLjFIMjEuNUwzNS44IDM5MS4yTDQ5LjEgMzUyLjFINzAuNkw0NC4xIDQyMC41QzM3LjUgNDM3LjcgMzEuMyA0NDQuNiAxNy44IDQ0NC42QzEyLjMgNDQ0LjYgOC4zIDQ0My40IDMuOCA0NDEuMkw4LjUgNDI1LjFDMTEuMyA0MjYuMiAxMy42IDQyNi43IDE2LjMgNDI2LjdDMjAgNDI2LjcgMjIuNyA0MjQuNyAyNS40IDQxNy4xWiIvPg0KICA8L2c+DQogIDxnIGZpbGw9IiM5M0M4RkYiPg0KICAgIDxwYXRoIGQ9Ik04NzEgMzc1LjVIOTA3LjRWMzkzSDg3MVpNMTM0Mi4yIDM3NS41SDEzNzkuN1YzOTNIMTM0Mi4yWiIvPg0KICAgIDxjaXJjbGUgY3g9IjE4NTYiIGN5PSI0MDcuMSIgcj0iMTIuMyIvPg0KICAgIDxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE4NzIuNSAwKSIgZD0iTTU5LjIgMzYyLjlMNDYuOSAzNzUuNkM0My4yIDM3MC45IDM4LjkgMzY4LjkgMzMuNyAzNjguOUMyNS4zIDM2OC45IDIwIDM3NS43IDIwIDM4NS4yQzIwIDM5NC44IDI1LjMgNDAxLjIgMzMuNyA0MDEuMkMzOS4xIDQwMS4yIDQzLjQgMzk5LjEgNDcuMSAzOTQuNkw1OS42IDQwNi45QzUzLjMgNDE1LjMgNDQuOSA0MTkuNSAzMy43IDQxOS41QzE0LjMgNDE5LjUgLjIgNDA1LjQgLjIgMzg1LjJDLjIgMzY1LjEgMTQuMyAzNTAuNyAzMy43IDM1MC43QzQ0LjkgMzUwLjcgNTMuNyAzNTUuMSA1OS4yIDM2Mi45WiIvPg0KICAgIDxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE5MzMgMCkiIGQ9Ik0uNSAzODVDLjUgMzY1LjIgMTUuMSAzNTAuNyAzNC44IDM1MC43QzU0LjcgMzUwLjcgNjkuMSAzNjUuMiA2OS4xIDM4NUM2OS4xIDQwNSA1NC43IDQxOS41IDM0LjggNDE5LjVDMTUuMSA0MTkuNSAuNSA0MDUgLjUgMzg1Wk0yMC41IDM4NUMyMC41IDM5NC41IDI2LjIgNDAxLjEgMzQuOCA0MDEuMUM0My4yIDQwMS4xIDQ5LjEgMzk0LjUgNDkuMSAzODVDNDkuMSAzNzUuNSA0My4yIDM2OSAzNC44IDM2OUMyNi4yIDM2OSAyMC41IDM3NS41IDIwLjUgMzg1WiIvPg0KICAgIDxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIwMDcuOCAwKSIgZD0iTS4yIDM1Mi4xSDE5LjNWMzU4LjlDMjQuMiAzNTMuNSAyOS42IDM1MC43IDM3LjIgMzUwLjdDNDUuNCAzNTAuNyA1Mi4yIDM1NC4zIDU2LjEgMzYxLjFDNjIuNCAzNTQuMyA2OS4yIDM1MC43IDc3LjggMzUwLjdDOTMuNSAzNTAuNyAxMDIgMzYwLjYgMTAyIDM3Ni42VjQxOEg4Mi4yVjM4MkM4Mi4yIDM3My45IDc4LjYgMzY5LjEgNzIuMSAzNjkuMUM2NS42IDM2OS4xIDYxLjYgMzc0LjcgNjEuNiAzODIuOFY0MThINDEuNFYzODJDNDEuNCAzNzMuOSAzOCAzNjkuMSAzMS40IDM2OS4xQzI0LjYgMzY5LjEgMjAgMzc0LjYgMjAgMzgyLjhWNDE4SC4yWiIvPg0KICA8L2c+DQo8L3N2Zz4NCg==" alt="Machine-Identity-Security.com"></a>
  <nav aria-label="Footer">
   <a href="mis-roadmap.html">Roadmap</a><a href="mis-services.html">Services</a>
   <a href="mis-engineering.html">Engineering</a>
   <a href="mis-contact.html">Contact</a>
   <a href="mis-contact.html#privacy">How we handle inquiries</a>
  </nav>
-</div></footer>
-<script>'use strict'
+</div></footer><script>'use strict'
 const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)]
 const menu=$('.menu'), nav=$('#menu')
 function toggleMenu(on){
@@ -936,176 +538,27 @@ document.addEventListener('click',e=>{
 document.addEventListener('focusin',e=>{
  if(!menu.contains(e.target) && !nav.contains(e.target))toggleMenu(false)
 })
-const D={"gates":["Identity","Trust","Authority","Outcome"],"gateHeadings":[["Which identity should the program use?","Who may obtain credentials for that identity?","What may the program do, and who can change its permissions?","How will we verify that the task finished correctly?"],["Which program sent the request, and which identity did it use?","Who qualified for credentials, and who received them?","What did the rules permit, and who could change them?","What did the receiving service do, and did the task finish?"]],"phases":["Set the scope","Discover","Prepare","Examine","Reconcile","Hand over","Follow up"],"verbs":[["Agree on the program, the data it needs, the limits on access and the result the business expects.","Find out how the program obtains access today and which other programs depend on the same settings.","Set up the identity and permissions. Retrieve the saved settings from the service and compare them with the plan.","Use approved test data to verify that required work succeeds and prohibited actions are blocked for the intended reason.","Find the cause of each unexpected result. Correct the problem and check that the approved work still succeeds.","Give the people maintaining the program the saved settings and test results. Name who will finish each open task.","Repeat the relevant checks after changes. Confirm that monitoring would reveal a return of the problem."],["Identify the business requirement, the programs and records it covers, and the dates the team will examine.","Identify who produced each record, what it covers and which parts of the review period are missing.","Decide which records could confirm or contradict each requirement before drawing conclusions.","Compare the approved requirement with the settings in force and the actions recorded during the review period.","State what the evidence confirms, what conflicts with the requirement and which questions remain open.","Give each person responsible for a correction the finding, supporting records and a way to verify the correction.","Check corrections and new evidence against the original requirement. Keep the earlier finding with the dated update."]],"works":["Configuration","Audit"],"decisions":[[{"title":"Identify the program that needs access","explain":"Name each running copy, where it will run and which machine identity it should use for the approved task.","why":"Two copies of the same program can have different jobs. A copy used for testing may have no business reason to use the identity that handles live customer data.","term":"Machine identity","question":"Which running copies need access, and where will they run?"},{"title":"Decide which programs may obtain credentials","explain":"A credential is proof of identity. Specify which programs may receive that proof for each machine identity and under what conditions.","why":"If the issuing service only checks the computer, every program on that computer may qualify. Specify how the service should distinguish the approved program from the others.","term":"Credential","question":"What must a program prove to obtain credentials for this identity?"},{"title":"Specify what the program may do with the data","explain":"List the records the program needs, the actions it may perform and the changes it must never make.","why":"A program may need to update one field in a record. Permission to replace the entire record could also let the program change information the business requires it to preserve.","term":"Permission","question":"Which actions and records does the approved task require?"},{"title":"Define what counts as completing the task","explain":"Agree on what must reach the recipient, where it must arrive and which event must occur by the deadline.","why":"The receiving service may accept a request before it finishes the work. If the business requires delivery, the destination must be able to confirm what arrived and when.","term":"Outcome","question":"Which result must reach which destination, and by when?"},{"title":"Determine where the program obtains credentials","explain":"Check which source the running program uses first and whether saved credentials could cause it to use a different identity.","why":"A computer can supply credentials for the approved identity while the program selects credentials saved during testing. Changing the computer’s settings alone may leave the program using the test identity.","term":"Credential source","question":"Which source does the program use when several credentials are available?"},{"title":"Identify programs that share access to credentials","explain":"List the programs on each shared computer. Check which ones can obtain credentials for the machine identity.","why":"A program can be set to use its own identity and still qualify for credentials that represent another identity. Check which requests the identity service would accept from each program.","term":"Host","question":"Can another program on the same computer obtain credentials for this identity?"},{"title":"Find every way the program could reach protected data","explain":"Check permissions on the data and the account that contains it. Identify services the program can ask to move or copy data.","why":"A program denied direct access to a file might be allowed to ask a transfer service to move it. Check who controls which files that service may move and where it may put them.","term":"Inherited access","question":"Can a broader permission or another service extend the program’s access?"},{"title":"Locate records of the request and its result","explain":"Identify which records show the request, the service’s response and what the program did with the returned information.","why":"A service can record that it sent data even if the program stopped before saving the result. Locate the record produced at the last step the business requires.","term":"Activity record","question":"Where will each system record its part of the work?"},{"title":"Set each copy of the program to use its approved identity","explain":"Check the saved settings and specify what the program should do if the approved credentials are unavailable.","why":"If the program automatically tries another credential source, it may continue working with broader permissions. Check whether the program stops or switches identities when the first source fails.","term":"Credential selection","question":"What will the program do if its approved credentials are unavailable?"},{"title":"Limit which programs can obtain credentials","explain":"Configure the service that issues credentials to check which program is asking and where it runs.","why":"A single identity provider can vouch for many programs. A valid statement from that provider can describe a test program as well as the program approved for live work.","term":"Trust rule","question":"How will the issuing service distinguish an approved program from an excluded one?"},{"title":"Grant only the access the approved task requires","explain":"Apply the permissions to the intended data. Read back the saved settings and check for broader access.","why":"A successful installation can add the intended permission while leaving older permissions in place. Reading the settings back from the service reveals which permissions still apply.","term":"Configuration readback","question":"Do the saved permissions match the approved limits on access?"},{"title":"Connect the approval to the final result","explain":"Arrange for the approval, the program’s request and the destination’s record to identify the same transaction.","why":"Two transactions can share the same amount and recipient. Preserve a unique reference to the approved transaction so the person checking the result can tell which transaction went through.","term":"Traceability","question":"How will the destination’s record identify the approved transaction?"},{"title":"Verify which identity the running program used","explain":"Match the request identifier returned to the program during a test with the receiving service’s record. Check the identity the service recorded.","why":"If the service returns a request identifier, the program can record it with the name of the running copy. The same identifier in the service’s activity record connects that copy to the identity the service recognized.","term":"Request identifier","question":"Which identity did the service recognize on the test request?"},{"title":"Test which programs can obtain new credentials","explain":"Check that the issuing service gives the approved program credentials and refuses an excluded program under the intended trust rule.","why":"Refusing to issue a new credential may leave a previously issued credential usable. Check new requests at the issuing service and earlier credentials at the service that protects the data.","term":"Issuing service","question":"Does the issuing service distinguish between the two programs tested?"},{"title":"Test what the machine identity can actually do","explain":"Use approved test data. Verify that required actions succeed and the service refuses prohibited actions because the identity lacks permission.","why":"A timeout can leave the program without an answer. The service may never have checked the permission. A refusal that identifies the missing permission explains why the test failed. A separate successful test shows the program can still do its required work.","term":"Authorization","question":"Did the permission rules allow the required work and block the forbidden actions?"},{"title":"Verify what reached the intended destination","explain":"Compare the saved or delivered information with the approval. Check when the destination recorded completion.","why":"A program may receive a success message when a service accepts work for later processing. If the requirement is delivery, the destination’s record must confirm the correct information arrived on time.","term":"Receipt","question":"Did the approved information reach the correct destination on time?"},{"title":"Correct the program’s choice of identity","explain":"If the service recorded the wrong identity, check how each running copy chose its credentials. Correct the selection and retest.","why":"Changing permissions on the intended identity will have no effect if the program continues to use a different one. The receiving service’s next activity record helps confirm the correction.","term":"Credential selection","question":"Why did the program use a different identity?"},{"title":"Close unintended ways to obtain credentials","explain":"Correct overly broad trust rules and restrict who can replace software that qualifies for the identity.","why":"If the issuing service trusts a program’s location, replacement software at that location may qualify for the same credentials. Check who can change the software as well as who can change the trust rule.","term":"Trust rule","question":"Could someone replace the software and keep its access?"},{"title":"Remove excess access without interrupting approved work","explain":"Identify every program sharing the identity. Separate their permissions when the programs need access to different data.","why":"Changing one shared identity affects every program that uses it. Where the programs have different duties, separate identities can preserve the required access for one while removing it from another.","term":"Least privilege","question":"Which other programs would lose access if the permission were removed?"},{"title":"Correct the step that produced the wrong result","explain":"Locate where the information changed, stopped or arrived late. Repeat the full task and verify the result at the destination.","why":"A program can request the correct data and still save the wrong result. If the program made the error after receiving the data, changing identity permissions alone will leave the error in place.","term":"Verification","question":"At which step did the actual result first differ from the approved result?"},{"title":"Assign responsibility for maintaining the machine identity","explain":"Name who will renew credentials, verify that the program uses them and withdraw access when the work ends.","why":"Adding a replacement credential does not switch the running program to it. The person maintaining the program needs to confirm a fresh request used the replacement before retiring the earlier credential.","term":"Rotation","question":"Who will verify that every running copy uses a replacement credential?"},{"title":"Assign responsibility for changing the trust rules","explain":"Name who approves new programs, who changes the issuing service’s rules and who removes temporary exceptions.","why":"A temporary exception can continue admitting software after its approved work ends. Record an end date and assign someone to verify that the issuing service stops accepting requests under the exception.","term":"Trust rule","question":"Who approves a change in eligibility, and who removes an expired exception?"},{"title":"Define who may change the program’s permissions","explain":"Document who approves each change, who applies it and who checks what the service saved.","why":"Authority to assign permissions can let someone grant themselves access to protected data. Include the power to change permissions when deciding which responsibilities to separate.","term":"Administrative access","question":"Who can grant additional access, and who checks those changes?"},{"title":"Assign responsibility for failed or late work","explain":"Specify who checks the destination’s records, who receives an alert and who investigates a missing result.","why":"A program that stops before saving its result may also fail to send its own warning. Arrange for someone to check independently whether the expected result arrived.","term":"Activity record","question":"Who investigates if the expected result or the alert never arrives?"},{"title":"Verify that the program can no longer access protected data","explain":"Confirm the program cannot get new credentials. Check separately whether the receiving service still accepts credentials issued earlier.","why":"A program with a valid credential may still reach the data after the issuing service stops providing new credentials. Check for other identities the program can use to reach the same data.","term":"Revocation","question":"Can the receiving service still accept earlier credentials after access is withdrawn?"},{"title":"Recheck which programs can obtain credentials after a change","explain":"Repeat the credential checks for the approved program and for other software that now shares its computer.","why":"Moving a program can change which identities are available to it. Check both that the moved program still works and that other programs on the same computer cannot obtain credentials reserved for it.","term":"Host","question":"Which programs qualify for credentials after the change?"},{"title":"Retest access after the correction and the next installation","explain":"Confirm the program can still perform its approved task and the service continues to refuse prohibited actions for the intended reason.","why":"A new installation may restore an old setting. Repeat the test under the conditions that originally exposed the problem and include a check for required work that the change might interrupt.","term":"Regression test","question":"Did the next installation preserve both required access and restrictions?"},{"title":"Confirm that a repeat problem would be detected","explain":"Use a controlled test to check whether the service records the event and the intended person receives the warning.","why":"A service can record an unexpected action even when the warning never reaches the person responsible for investigating it. Verify both the activity record and receipt of the warning.","term":"Receipt","question":"Would someone learn about a repeat of the problem in time to act?"}],[{"title":"Identify the programs covered by the approval","explain":"Match each approved machine identity to the program, location and dates the business specified.","why":"A program name can appear on several computers. A record from a test computer cannot establish which identity the live program used during the review period.","term":"Environment","question":"Which copies and identities did the business include in the review?"},{"title":"Establish who was allowed to obtain credentials","explain":"Find the dated approval that names each machine identity, the programs allowed to use it and the conditions they had to meet.","why":"An approval may name the computer where the software runs. If it leaves the eligible programs unspecified, ask the person who approved access to clarify that limit.","term":"Trust","question":"Which programs did the business authorize to receive credentials?"},{"title":"Clarify exactly what the business prohibited","explain":"Check whether the approval forbids granting a permission, performing the action, or both.","why":"A rule can grant permission to delete data while a second rule blocks deletion. A ban on granting that permission is already broken, even if no deletion succeeds.","term":"Access grant","question":"Does the requirement forbid a permission, an action or both?"},{"title":"Identify the record that would prove completion","explain":"Ask which system can confirm the required result, the intended recipient and the time the work finished.","why":"A record that a program sent a request can answer a question about submission. A requirement to save or deliver information needs evidence from the system that saved or received it.","term":"Receipt","question":"Which event would prove the business task finished on time?"},{"title":"Find records that identify the program behind each request","explain":"Collect the program’s record of the request and the identity recorded by the service that received it.","why":"The receiving service can show which identity it recognized. If several programs share that identity, look for a request identifier recorded by both the running program and the receiving service.","term":"Request identifier","question":"Which records can connect a request to a particular running copy?"},{"title":"Identify which programs qualified for credentials","explain":"Collect the identity assignments and trust rules that applied to each program during the review period.","why":"A list of programs that received credentials leaves out programs that qualified but never asked. The settings that controlled eligibility answer that separate question.","term":"Trust rule","question":"Which rules determined who could obtain credentials during the review?"},{"title":"Collect every rule that could affect the requested action","explain":"Include permissions on the identity and the resource, broader permissions, restrictions and changes made during the review period.","why":"A permission on a whole storage account can still apply when a narrower permission is removed. Missing a broader rule can change the conclusion about which records the program could reach.","term":"Effective access","question":"Which rules and restrictions applied to the operation under review?"},{"title":"Check what the activity records actually cover","explain":"Identify missing dates, actions, locations and identities. Check whether anyone filtered the records before supplying them.","why":"If someone selects records for just one identity, every result will show that identity. The selection leaves open whether the same program also used another identity.","term":"Evidence gap","question":"Which events or dates might be absent from the supplied records?"},{"title":"Plan how to identify the program that sent a request","explain":"Choose the records that will link a running copy to the identity the receiving service recognized.","why":"A setting shows which identity the program was supposed to use. To establish which identity it actually used, decide how to match both systems’ records for the same request.","term":"Receiving service","question":"How will the reviewer distinguish the configured identity from the identity actually used?"},{"title":"Plan checks for approved and excluded programs","explain":"Specify how the review will establish why the issuing service accepted one credential request and refused another.","why":"A refusal can happen because the requesting program supplied incomplete information. To credit a trust rule with blocking the request, look for evidence that the issuing service applied that rule.","term":"Issuing service","question":"Which records would explain an acceptance or refusal?"},{"title":"Plan separate checks for permissions and recorded actions","explain":"Choose records that show what each rule grants, what all rules together permit and what the program actually did.","why":"A policy can establish that a permission was granted. A conclusion about possible access needs the other applicable rules. A conclusion about use needs activity records for the period.","term":"Effective access","question":"Which checks will distinguish permission, possible access and recorded activity?"},{"title":"Plan how to verify the completed work","explain":"Choose the records that connect the approval to the result and identify which recorded time determines whether the deadline was met.","why":"The program may receive confirmation after the destination saves the result. Decide in advance which event matters and how to recognize that event in the destination’s records.","term":"Event time","question":"How will the reviewer match the result and its completion time to the approval?"},{"title":"Match a recorded request to the program that sent it","explain":"Match the request identifier in the program’s record with the identifier in the receiving service’s record. Check which identity the service recognized.","why":"Two programs can use one identity in the same second. A matching time and identity alone can leave both programs as possible callers. Check that the identifier refers to the same service and operation.","term":"Request identifier","question":"Which running program sent this particular request?"},{"title":"Verify why the issuing service granted or refused credentials","explain":"Compare each recorded decision with the trust rules and the information the program supplied at the time of the request.","why":"A record that the issuing service provided credentials establishes one event. Evidence that the program later used those credentials must come from records of the subsequent request.","term":"Trust rule","question":"Which program requested credentials, and why did the issuing service grant or refuse them?"},{"title":"Determine which actions the rules allowed at the time","explain":"Check permissions and restrictions together. Identify who could change them and look separately for records of actual use.","why":"If the business forbids granting a permission, the grant itself violates that requirement. A second rule may still block the action. To establish that the program performed the action, look for a matching request and a successful result.","term":"Effective access","question":"Could the machine identity do more than the business approved?"},{"title":"Compare the completed result with the approval","explain":"Verify what the destination received, whether the information was correct and when the required work finished.","why":"A service can return the requested data even if the program stops before comparing or saving it. Check for evidence of the last required action before reporting completion.","term":"Outcome","question":"Does the destination’s record confirm every required part of the outcome?"},{"title":"Identify requests whose sender remains unknown","explain":"Separate requests matched to a running program from requests that show only a shared machine identity.","why":"A shared identity can account for every request while leaving some senders unknown. Report how many requests remain unmatched and what additional program records could identify them.","term":"Worker","question":"Which requests still have more than one possible sender?"},{"title":"Check whether replacement software could qualify for credentials","explain":"Compare the approved program version with installation records and the rules the issuing service applied.","why":"An ability to replace approved software may create an opportunity to use its identity. To establish that this happened, look for the replacement, its credential request and the issuing service’s response.","term":"Trust","question":"Could the installed software obtain credentials without approval?"},{"title":"Separate permission from use in the audit finding","explain":"Identify prohibited permissions, determine what the combined rules allowed and state which actions the service actually recorded.","why":"If a policy is missing from the evidence, its restrictions may change what the program could do. Keep a confirmed violation of the rule against granting permission in the report, even when the evidence cannot establish actual use.","term":"Finding","question":"Which conclusions about access can the evidence support independently?"},{"title":"Explain what the records prove about completion","explain":"Distinguish the time the destination saved the result from the time the program received confirmation. Identify any missing step.","why":"Two records with different times can both be accurate. For a deadline on saving a result, the destination’s save time answers the question. If only confirmation is recorded, explain what remains uncertain.","term":"Event time","question":"Do the recorded times describe the same event or different steps?"},{"title":"Report which programs used the machine identity","explain":"Give the person responsible for each program the matched requests and specify which records are still needed to identify other callers.","why":"When programs share an identity, a summary naming one program as the caller can send the investigation to the wrong team. Preserve the same limits on attribution in technical and management reports.","term":"Evidence gap","question":"Who can provide the missing records for requests under a shared identity?"},{"title":"Report which programs could obtain credentials without approval","explain":"Identify the rule that admitted each program, who can correct it and what evidence would confirm the correction.","why":"Eligibility and issuance answer different questions. Report whether the program qualified, whether it actually requested credentials and whether the issuing service provided them.","term":"Issuing service","question":"Who can correct a rule that admits an unapproved program?"},{"title":"Explain who can remove or restore excess permissions","explain":"Identify the permission, the affected data and everyone able to change the rule. Assign the correction and its verification.","why":"Removing a permission may leave someone able to grant it again. Give the person approving the correction both the current access finding and the remaining authority to change it.","term":"Administrative access","question":"Who could restore a permission after someone removes it?"},{"title":"Report which results the records cannot confirm","explain":"Identify the affected dates and missing records. Name who will obtain the evidence and who will review it.","why":"Missing delivery records can leave completion uncertain even when the service confirms a successful request. Give the person responsible for follow-up the specific question that the missing record would answer.","term":"Evidence gap","question":"Which missing records could change the finding, and who can supply them?"},{"title":"Establish when earlier credentials stopped working","explain":"Compare the withdrawal time with the time each credential expired, was revoked or was refused by the service protecting the data.","why":"A refusal to issue a new credential establishes one limit. Without evidence about earlier credentials, the audit cannot establish that all access ended at the same time.","term":"Revocation","question":"When did the service stop accepting previously issued credentials?"},{"title":"Determine whether a change admitted additional programs","explain":"Compare the dated trust rules before and after the change. Identify which additional programs qualified and which actually received credentials.","why":"A current rule can show who qualifies today. Earlier versions and dated decisions from the issuing service help establish whether there was a period when an unapproved program qualified.","term":"Trust rule","question":"Did a change allow additional software to obtain credentials, even temporarily?"},{"title":"Verify what the reported correction actually changed","explain":"Compare dated permissions and results before and after the correction. Check whether the system changed or the earlier evidence was wrong.","why":"If a reviewer originally received settings from the wrong environment, the correct records can change the finding without any change to live access. Preserve the earlier conclusion and explain why the assessment changed.","term":"Configuration readback","question":"Did the company change the live permissions or correct the evidence supplied for review?"},{"title":"Update the finding when new evidence arrives","explain":"Repeat the affected check, date the revised conclusion and identify any earlier period that still lacks reliable records.","why":"Today’s successful check can confirm that recording works again. It cannot recover an earlier period of missing activity. Keep the original finding and describe which question the new evidence resolves.","term":"Finding","question":"What does the new evidence resolve, and which earlier questions remain open?"}]],"risks":[["Impersonating a program","An attacker who controls a test copy could use the production identity to reach real customer data if both copies qualify for the same access."],["Unapproved use of an identity","An attacker who controls an unapproved program could obtain a valid credential and make requests under the approved machine identity."],["Unauthorized changes","An attacker controlling a program allowed to rewrite a whole file could alter payment details when the program only needs to update a processing status."],["Redirected delivery","An attacker who changes the destination could divert a delivery while the sending program still reports that the request succeeded."],["Use of forgotten credentials","An attacker who gains control of a program could use forgotten credentials from an earlier installation to reach data outside the program’s current assignment."],["Access through a shared host","An attacker who compromises another program on the same computer could request credentials for a machine identity available to both programs."],["Indirect access to data","An attacker could use a compromised program to direct a second service to move protected data into a location the program can read."],["Concealed data access","An attacker using a different identity could read protected data without appearing in a report filtered to the expected identity."],["Misuse of a test identity","An attacker could use a test identity left in the live program’s settings to change records the approved identity can only read."],["Untrusted credential request","An attacker controlling an unapproved software project could obtain live credentials if the rule accepts every project from a trusted service."],["Abuse of a broader grant","An attacker using the program’s identity could delete or replace protected data if a broad permission remains in place after a narrower one is added."],["Misuse of a prior approval","An attacker could substitute a different transaction for an approved one if the receiving system checks only the amount and recipient."],["Impersonation","An attacker using a stolen credential could make a request under the expected identity and leave the legitimate program looking responsible."],["Credential misuse","An attacker who compromises excluded software could obtain valid credentials if the issuing service accepts the whole computer or project."],["Unauthorized deletion","An attacker who controls a program with unnecessary delete permission could erase protected records if no other rule blocks the request."],["Altered result","An attacker could change the destination or amount after approval while the service records a technically successful submission."],["Misuse of a shared identity","An attacker using a shared identity could hide unauthorized requests among legitimate activity from other programs."],["Replacement of trusted code","An attacker able to replace trusted software could run altered code with the original program’s credentials."],["Misuse of excess access","An attacker could use an unnecessary permission on a shared identity to read confidential records through a program that never needed them."],["Concealed changes","An attacker could change records during an unrecorded period while the available delivery reports still show successful operations."],["Use of an abandoned identity","An attacker could use an identity left active after a program is removed if another program can still obtain its credentials."],["Unauthorized trust change","An attacker who can change a trust rule could make an unauthorized program eligible for a valid credential."],["Self-granted permissions","An attacker controlling a program with permission to assign access could give that program authority to read or change protected data."],["Suppression of records","An attacker able to disable activity recording could conceal later changes to protected data."],["Reuse of old credentials","An attacker holding a copied credential could continue to use it after the program loses permission to obtain a new one."],["Misuse of outdated trust","An attacker controlling a newly added project could obtain credentials under an old rule that trusts every project from the same source."],["Restored privileges","An attacker could regain access if a later installation restores an older permission or a broader grant remains in force."],["Repeated unauthorized use","An attacker could repeat an unauthorized operation without detection if the repaired monitoring covers only the expected program or identity."]]};
-const variant=()=>document.documentElement.dataset.view
-const choiceNames=['Grid','Steps','Orbit']
-const badges=[
- 'M3 5h18v14H3zM8 9a1.8 1.8 0 1 0 .01 0M5.5 16q2.5-4 5 0M14 10h4m-4 4h3',
- 'M12 2 3.5 5v5.4Q4 18 12 22q8-4 8.5-11.6V5ZM8.5 12l2.2 2.2 4.9-5.1',
- 'M13 13a5.7 5.7 0 1 0-2-2L2.5 19.5V22H7v-3h3v-3h2zM17.3 6.5h.2',
- 'M20.5 11.5V13a9 9 0 1 1-8-10M7 12l4 4L22 4',
- 'M4 12h16m-6-6 6 6-6 6',
- 'M3 4h14v11H9l-5 4v-4H3zM20 8h1v11h-3v3l-4-3h-4',
- 'M5 2h11l3 3v17H5zM9 8h6m-6 4h6m-6 4h4',
- 'M12 2 3.5 5v5.4Q4 18 12 22q8-4 8.5-11.6V5ZM12 7v6m0 3v.1'
-]
-const stamp=a=>`<svg class="stamp" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="${badges[a]}"/></svg>`
-const two=n=>String(n+1).padStart(2,'0')
-const trialSwitcher=()=>`<div class="stylePick" role="group" aria-label="Compare roadmap designs"><span>Design</span>${choiceNames.map((title,n)=>`<button type="button" aria-pressed="${variant()==='abc'[n]}" data-variant="${'abc'[n]}"><b>${'ABC'[n]}</b> ${title}</button>`).join('')}</div>`
-function designLinks(){
- document.querySelectorAll('a[href^="mis-"]').forEach(a=>{
-  let url=new URL(a.getAttribute('href'),location.href)
-  url.searchParams.set('view',variant())
-  a.setAttribute('href',url.pathname.split('/').pop()+url.search+url.hash)
- })
-}
-function drawMap(d,mode,j,risk=false,trail=-1){
- const g=j%4,p=Math.floor(j/4),v=variant()
- const gate=a=>d.gates[a],phase=b=>d.phases[b], task=x=>risk?d.table[x][0][0]:d.decisions[mode][x].title
- const cellname=x=>`Phase ${Math.floor(x/4)+1}, ${phase(Math.floor(x/4))}. Gate ${x%4+1}, ${gate(x%4)}. ${task(x)}`
- const lit=x=>trail>=0&&d.threats[trail][2][Math.floor(x/4)]===x%4
- const ctrl=(id,active,label)=>`type="button" data-map="${id}" aria-pressed="${active}" aria-label="${label.replaceAll('"','&quot;')}"`
- const ph=(b,style='')=>`<button class="ph ${style}" ${ctrl('p'+b,p===b,'Phase '+(b+1)+' · '+phase(b))}><span>${two(b)}</span><b>${phase(b)}</b></button>`
- const gateRow=(a,detail=false)=>{
-  const x=4*p+a
-  return `<button class="gbtn tone-${a}" ${ctrl('g'+a,g===a,detail?cellname(x):'Gate '+(a+1)+' · '+gate(a))}><span class="gicon">${stamp(a)}</span><span class="gname"><small>Gate ${a+1}</small><b>${gate(a)}</b>${detail?'<span class="task">'+task(x)+'</span>':''}</span>${detail?stamp(4):''}</button>`
- }
- let plot=''
- if(v==='a'){
-  plot=`<div class="net"><div class="netkey">Seven<br>phases</div>${d.gates.map((_,a)=>gateRow(a)).join('')}`
-  for(let b=0;b<7;b++){
-   plot+=ph(b)
-   for(let a=0;a<4;a++){
-    const x=b*4+a
-    plot+=`<button class="joint tone-${a} ${p===b?'rowon':''} ${g===a?'colon':''} ${lit(x)?'trailon':''}" ${ctrl('x'+x,j===x,cellname(x))} title="${task(x)}"><span class="dot">${lit(x)?b+1:''}</span></button>`
-   }
-  }
-  plot+='</div>'
- }else if(v==='b'){
-  plot=`<div class="steps"><div class="stepper"><h4>Seven phases</h4>${d.phases.map((_,b)=>ph(b)).join('')}</div><div class="gateList"><h4>Four gates <span>· Phase ${p+1}</span></h4>${d.gates.map((_,a)=>gateRow(a,true)).join('')}</div></div>`
- }else{
-  const tau=Math.PI*2/7,xy=(a,r)=>[Math.round((200+r*Math.sin(a))*100)/100,Math.round((200-r*Math.cos(a))*100)/100]
-  let rings='<svg class="rings" viewBox="0 0 400 400" aria-hidden="true" focusable="false"><g fill="none">'
-  for(let b=0;b<7;b++){
-   const theta=b*tau
-   for(let a=0;a<4;a++){
-    const x=b*4+a,r=75+26*a,m=theta-tau*.5+.036,n=theta+tau*.5-.036
-    rings+=`<path class="arc tone-${a} ${p===b?'sweep':''} ${g===a?'ringon':''} ${j===x?'hot':''} ${lit(x)?'trailon':''}" data-arc="${x}" d="M${xy(m,r)} A${r} ${r} 0 0 1 ${xy(n,r)}"><title>${cellname(x)}</title></path>`
-   }
-   const [a,y]=xy(theta,183)
-   rings+=`<path class="spoke" d="M${xy(theta,166)} L${a} ${y}"/>`
-  }
-  rings+='</g></svg>'
-  plot=`<div class="orbit"><div class="wheel">${rings}<div class="hub tone-${g}">${stamp(g)}<b>${gate(g)}</b><small>Gate ${g+1}</small></div>${d.phases.map((_,b)=>{
-   const [x,y]=xy(b*tau,183)
-   return `<button class="marker m${b}" style="left:${x/4}%;top:${y/4}%" ${ctrl('p'+b,p===b,'Phase '+(b+1)+' · '+phase(b))}><span>${b+1}</span><b>${phase(b)}</b></button>`
-  }).join('')}</div></div><div class="ringlegend">${d.gates.map((_,a)=>gateRow(a)).join('')}</div>`
- }
- return `<div class="diagram ${risk?'dangeron':''}" role="group" aria-label="Seven phases and four gates">${plot}</div>`
-}
-function mapKey(e){
- const el=e.target.closest('button[data-map^=x]')
- if(!el)return
- const n=+el.dataset.map.slice(1)
- const offset={ArrowLeft:n%4?-1:0,ArrowRight:n%4!==3?1:0,ArrowUp:n>3?-4:0,ArrowDown:n<24?4:0}[e.key]
- if(offset!==undefined){
-  e.preventDefault();el.closest('.net').querySelector('[data-map="x'+(n+offset)+'"]').focus()
- }
-}
-document.addEventListener('keydown',mapKey)
-function changed(id,x){
- const n=+id.slice(1)
- return id[0]==='p'?n*4+x%4:id[0]==='g'?4*Math.floor(x/4)+n:n
-}
-function trialAction(e){
- const hit=e.target.closest('[data-map],[data-arc],[data-variant]')
- if(!hit)return
- if(hit.dataset.variant){
-  let url=new URL(location.href);url.searchParams.set('view',hit.dataset.variant)
-  history.replaceState(null,'',url)
-  document.documentElement.dataset.view=hit.dataset.variant
- }
- const id=hit.dataset.map||('arc'in hit.dataset?'x'+hit.dataset.arc:null)
- const key=id?'[data-map="'+id+'"]':'[data-variant="'+hit.dataset.variant+'"]'
- const box=hit.closest('.surface, .styleBar, #teaching, .study')
- pickMap(id,hit)
- designLinks()
- if(box?.isConnected&&e.detail===0)box.querySelector(key)?.focus({preventScroll:true})
-}
-document.addEventListener('click',trialAction)
-function pointers(){
- document.querySelectorAll('.net').forEach(net=>{
-  net.onpointerover=net.onfocusin=e=>{
-   const btn=e.target.closest('.joint')
-   if(!btn)return
-   const n=+btn.dataset.map.slice(1)
-   net.querySelectorAll('.joint').forEach(el=>{
-    const m=+el.dataset.map.slice(1)
-    el.classList.toggle('nearby',m%4===n%4||Math.floor(m/4)===Math.floor(n/4))
-   })
-  }
-  net.onpointerleave=net.onfocusout=()=>net.querySelectorAll('.nearby').forEach(el=>el.classList.remove('nearby'))
- })
-}
-function instruction(){
- return variant()==='a'?'Select a point where a phase and a gate meet.':variant()==='b'?'Choose a phase, then select one of its four gates.':'Choose a phase and a gate. The rings run from Identity at the center to Outcome on the outside.'
-}
-function gateCaption(d,j){
- return 'Phase '+(Math.floor(j/4)+1)+' · '+d.phases[Math.floor(j/4)]+'<span class="break">/</span>Gate '+(j%4+1)+' · '+d.gates[j%4]
-}
 
-let selected=14,mode=0
-const hash=location.hash.match(/^#(configuration|audit)-p([1-7])g([1-4])(?:-|$)/)
-if(hash){selected=(hash[2]-1)*4+(hash[3]-1);mode=Number(hash[1]==='audit')}
-document.querySelectorAll('[data-gate]').forEach(el=>{
- el.addEventListener('click',e=>{
-  if(e.ctrlKey||e.shiftKey||e.altKey||e.metaKey)return
-  selected=12+Number(el.dataset.gate)
-  redraw()
- })
-})
-document.querySelectorAll('[data-phase]').forEach(el=>{
- el.addEventListener('click',e=>{
-  if(e.ctrlKey||e.shiftKey||e.altKey||e.metaKey)return
-  selected=4*Number(el.dataset.phase)+selected%4
-  redraw()
- })
-})
-function redraw(){
- const p=Math.floor(selected/4),g=selected%4
- const item=D.decisions[mode][selected], [title,risk]=D.risks[selected]
- const question=selected===0&&!mode?'Which applications or AI agents may use this machine identity?':item.question
- const instructionText=selected===0&&!mode?'Identify each authorized application or agent, where it runs and which identity it should use for the approved task.':item.explain
- const attackText=selected===0?'An attacker could impersonate trusted software if another program can use the same identity without approval.':risk
- const link=`mis-roadmap.html?view=${variant()}#${D.works[mode].toLowerCase()}-p${p+1}g${g+1}-`
- $('.styleBar').innerHTML='<span>Roadmap preview</span>'+trialSwitcher().replace('Compare roadmap designs','Choose a roadmap layout').replace('<span>Design</span>','<span>View</span>')
- const modes=D.works.map((name,n)=>`<button data-work="${n}" aria-pressed="${mode===n}">${name}</button>`).join('')
- $('#lessonMap').innerHTML=`<div class="mapPad"><div class="previewHead"><h3>Seven Phases and Four Gates</h3><div class="modePick" role="group" aria-label="Select the type of work">${modes}</div></div><p class="mapHint">${instruction()}</p>${drawMap(D,mode,selected)}</div>`
- $('#decision').innerHTML=`<div class="evidence"><div class="where">Phase ${p+1} · ${D.phases[p]} <span>/</span> Gate ${g+1} · ${D.gates[g]}</div><h3>${question}</h3><p><strong>${D.works[mode]}</strong> · ${instructionText}</p></div><div class="harm"><a href="${link}risk-0-0-0-0-${g}" class="attackTag">${stamp(7)} Potential attack <span aria-hidden="true">↗</span></a><h4>${title}</h4><p>${attackText}</p></div>`
- $('#openCheck').href=link+'decision-0-0-0-0-'+g
- pointers();designLinks()
- document.dispatchEvent(new Event('decisionchange'))
+const view=document.documentElement.dataset.view
+function localReviewLink(link){
+ const url=new URL(link.getAttribute('href'),location.href)
+ url.searchParams.set('view',view)
+ url.searchParams.set('v','6')
+ link.setAttribute('href',url.pathname.split('/').pop()+url.search+url.hash)
 }
-function pickMap(id,el){
- if(id)selected=changed(id,selected)
- redraw()
- if(id&&matchMedia('(max-width:970px)').matches&&document.activeElement===document.body){
-  const box=$('#answerPanel').getBoundingClientRect()
-  if(box.top>innerHeight-200)window.scrollBy({top:box.top-innerHeight+225,behavior:'instant'})
+all('a[href^="mis-"]').forEach(localReviewLink)
+function revealDetail(){
+ const el=document.getElementById(location.hash.slice(1))
+ if(el&&el.matches('details')){
+   el.open=true
+   requestAnimationFrame(()=>el.scrollIntoView({block:'start'}))
  }
 }
-document.addEventListener('click',e=>{
- const b=e.target.closest('[data-work]')
- if(!b)return
- if(b.dataset.work!==undefined){
-  mode=+b.dataset.work;redraw();$('#lessonMap [data-work="'+mode+'"]').focus({preventScroll:true})
- }
-})
-redraw()
-if(hash)$('#learn .study').scrollIntoView()
-if(location.hash==='#materials')location.replace('mis-services.html?view='+variant()+'#materials')
+window.addEventListener('hashchange',revealDetail)
+revealDetail()
 
-;(()=>{
+;const D={"phases":["Set the scope","Discover","Prepare","Examine","Reconcile","Hand over","Follow up"],"gates":["Identity","Trust","Authority","Outcome"]};
+(()=>{
  const root=document.getElementById('mis-opening-design');
  const plot=root.querySelector('.misplot');
  const {phases,gates}=D;
@@ -1153,12 +606,12 @@ if(location.hash==='#materials')location.replace('mis-services.html?view='+varia
    btn.appendChild(document.createElement('i'))
   }
   plot.appendChild(btn);buttons.push({btn,p,g});
-  btn.addEventListener('click',()=>select(p<0?currentP:p,g<0?currentG:g,true));
+  btn.addEventListener('click',()=>select(p<0?currentP:p,g<0?currentG:g));
  };
  gates.forEach((name,g)=>make(-1,g,'mistop'));
  phases.forEach((name,p)=>{make(p,-1,'misrow');gates.forEach((title,g)=>make(p,g,'mispoint'))});
  let currentP=3,currentG=2;
- function select(p,g,updateDetail){
+ function select(p,g){
   currentP=p;currentG=g;
   for(const button of buttons){
    button.btn.setAttribute('aria-pressed',String((button.p<0||button.p===p)&&(button.g<0||button.g===g)));
@@ -1170,15 +623,13 @@ if(location.hash==='#materials')location.replace('mis-services.html?view='+varia
   root.querySelector('[data-picked-gate]').textContent='Gate '+(g+1)+' · '+gates[g];
   root.querySelector('.misquestion').textContent=row[0];
   root.querySelectorAll('.misanswers p').forEach((node,i)=>node.textContent=row[i+1]);
-  if(updateDetail){
-   selected=4*p+g;
-   redraw();
+  for(const [key,mode,tab] of [['configure','configuration','decision'],['auditCheck','audit','decision'],['riskCheck','configuration','risk']]){
+   const link=root.querySelector('#'+key);
+   link.hash=mode+'-p'+(p+1)+'g'+(g+1)+'-'+tab+'-0-0-0-0-'+g;
+   link.setAttribute('aria-label',link.firstChild.textContent.trim()+' · '+phases[p]+' · '+gates[g]);
   }
  }
- select(Math.floor(selected/4),selected%4,false);
- document.addEventListener('decisionchange',()=>{
-  if(currentP*4+currentG!==selected)select(Math.floor(selected/4),selected%4,false)
- });
+ select(3,2);
  plot.addEventListener('keydown',event=>{
   const {key,target}=event;
   if(!target.matches('button')||!['ArrowRight','ArrowLeft','ArrowUp','ArrowDown'].includes(key))return;
@@ -1190,5 +641,19 @@ if(location.hash==='#materials')location.replace('mis-services.html?view='+varia
  });
 })();
 
-</script>
-</body></html>
+// Keep links from earlier editions useful after moving the longer sections.
+function relocate(){
+ const k=location.hash.slice(1)
+ const moved={phases:'roadmap?guide=phases',gates:'roadmap?guide=gates',phaseTitle:'roadmap?guide=phases',gateTitle:'roadmap?guide=gates',method:'roadmap',learn:'roadmap',materials:'services#materials',objTitle:'engineering#objectives',engTitle:'engineering#evidence',serviceTitle:'services',decision:'roadmap'}
+ const legacy=/^(configuration|audit)-p[1-7]g[1-4](-|$)/.test(k)
+ if(!legacy&&!Object.hasOwn(moved,k))return
+ const destination=legacy?'roadmap#'+k:moved[k]
+ const target=new URL('mis-'+destination.replace(/^([a-z]+)/,'$1.html'),location.href)
+ target.searchParams.set('view',view)
+ target.searchParams.set('v','6')
+ location.replace(target.href)
+}
+window.addEventListener('hashchange',relocate)
+relocate()
+
+</script></body></html>
