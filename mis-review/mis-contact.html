@@ -219,7 +219,10 @@ body#contact-page{min-height:100vh;min-height:100svh;display:flex;flex-direction
 .invitation .claim{max-width:27em;font-size:clamp(18px,1.49vw,23px);line-height:1.51;font-weight:465;letter-spacing:-.017em;color:#d3e3f7;margin-top:18px}
 .contact .art{position:relative;align-self:center;width:106%;justify-self:center;container-type:inline-size}
 .art .stack{width:100%;height:auto;overflow:visible;pointer-events:none}
-#inquiry{margin-top:clamp(22px,2.8vh,34px);max-width:min(95%,585px)}
+#test-note{font-size:15px;line-height:1.52;margin-top:16px;color:#d4e6ff;max-width:95%;border-left:2px solid #4dc9c7;padding-left:12px}
+#test-note strong{font-weight:600;color:#a0ede2}
+#test-note a{color:#cfebff;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+#inquiry{margin-top:18px;max-width:min(95%,585px)}
 #inquiry .catch{display:none}
 .fields{display:grid;grid-template-columns:minmax(0, .91fr) minmax(0, 1.09fr);gap:16px 18px}
 .fields label{min-width:0;font-size:15px;line-height:1.33;color:#e4efff;font-weight:550;letter-spacing:-.01em}
@@ -385,7 +388,8 @@ body#contact-page{min-height:100vh;min-height:100svh;display:flex;flex-direction
    <p class="eyebrow heading"><i aria-hidden="true"></i>Presentations &amp; implementation</p>
    <h1 id="contact-title">Contact us</h1>
    <p class="claim">Let’s discuss a presentation for your team or how to put the Seven Phases and Four Gates System to work in your organization.</p>
-   <form id="inquiry" action="https://formsend.co/functions/handleSubmission?to=steven@intelligent-architecture.com" method="post" aria-labelledby="contact-title">
+   <p id="test-note"><strong>We’re testing this form.</strong> For inquiries, please email<br><a href="mailto:steven@intelligent-architecture.com">steven@intelligent-architecture.com</a>.</p>
+   <form aria-describedby="test-note" id="inquiry" action="https://formsend.co/functions/handleSubmission?to=steven@intelligent-architecture.com" method="post" aria-labelledby="contact-title">
     <input type="hidden" name="_subject" value="Machine Identity Security website inquiry">
     <input type="hidden" name="_url" value="https://counterweaveaudit.com/mis-review/mis-contact.html">
     <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" class="catch" aria-label="Leave this field empty">
@@ -519,7 +523,7 @@ inquiry.addEventListener('submit',async event=>{
   const reply=await result.json()
   if(!result.ok||reply.success!==true)throw Error('Delivery unconfirmed')
   inquiry.reset()
-  outcome.textContent='Thank you. Your message has been submitted.'
+  outcome.textContent='FormSend accepted your message. We haven’t confirmed email delivery yet.'
  }catch{
   outcome.classList.add('error')
   outcome.replaceChildren('We couldn’t confirm that your message was sent. You can try again or email us at ',document.querySelector('#privacy a').cloneNode(true),'.')
