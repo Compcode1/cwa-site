@@ -1457,7 +1457,7 @@ footer nav{flex-wrap:wrap;font-size:14px;gap:6px 24px}
 <section id="trace" aria-label="Attack review" hidden></section>
 <div class="work"><section id="matrix" aria-label="Interactive roadmap"></section>
 <aside id="overview" aria-label="Selected question"></aside><div id="shade" hidden></div><aside id="focus" tabindex="-1" aria-label="Decision details"></aside></div>
-<details id="directory"><summary>Compare all 28 decisions</summary><div id="inventory"></div></details><div class="moreTools"><div><a href="mis-home.html">Machine-Identity-Security.com</a></div><div><button class="mobileprint" data-do="print">Print</button><button data-do="glossary">Glossary</button><button class="mobile-help" data-do="support">Implementation</button><a href="mis-services.html#discovery">Company discovery</a><a href="mis-contact.html">Contact</a><a href="mis-contact.html#privacy">How we handle inquiries</a></div></div>
+<details id="directory"><summary>Compare all 28 decisions</summary><div id="inventory"></div></details><div class="moreTools"><div><a href="mis-home.html">Machine-Identity-Security.com</a></div><div><button class="mobileprint" data-do="print">Print</button><button data-do="glossary">Glossary</button><button class="mobile-help" data-do="support">Implementation</button><a href="mis-services.html#discovery">Company discovery</a><a href="mis-contact.html">Contact</a></div></div>
 </main>
 <footer><div class="wrap">
  <div class="credit"><a class="brand" href="mis-home.html" aria-label="Machine-Identity-Security.com home"><svg xmlns="http://www.w3.org/2000/svg" width="2172" height="326" viewBox="0 214 2172 326" role="img" aria-label="Machine-Identity-Security.com" fill-rule="evenodd">
@@ -1508,7 +1508,6 @@ footer nav{flex-wrap:wrap;font-size:14px;gap:6px 24px}
   <a href="mis-home.html">Home</a><a href="mis-services.html">Services</a>
   <a href="mis-engineering.html">Engineering</a>
   <a href="mis-contact.html">Contact</a>
-  <a href="mis-contact.html#privacy">How we handle inquiries</a>
  </nav>
 </div></footer><template id="reference-phases"><div class="reference">
 
@@ -1567,7 +1566,7 @@ const trialSwitcher=()=>`<div class="stylePick" role="group" aria-label="Choose 
 function designLinks(){
  document.querySelectorAll('a[href^="mis-"]').forEach(a=>{
   let url=new URL(a.getAttribute('href'),location.href)
-  url.searchParams.set('view',variant());url.searchParams.set('v','18.1')
+  url.searchParams.set('view',variant());url.searchParams.set('v','21.1')
   a.setAttribute('href',url.pathname.split('/').pop()+url.search+url.hash)
  })
 }

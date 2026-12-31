@@ -566,7 +566,6 @@ footer nav{flex-wrap:wrap;font-size:14px;gap:6px 24px}
   <a href="mis-roadmap.html">Roadmap</a><a href="mis-services.html">Services</a>
   <a href="mis-engineering.html">Engineering</a>
   <a href="mis-contact.html">Contact</a>
-  <a href="mis-contact.html#privacy">How we handle inquiries</a>
  </nav>
 </div></footer><script>'use strict'
 const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)]
@@ -590,7 +589,7 @@ const view=document.documentElement.dataset.view
 function localReviewLink(link){
  const url=new URL(link.getAttribute('href'),location.href)
  url.searchParams.set('view',view)
- url.searchParams.set('v','18.1')
+ url.searchParams.set('v','21.1')
  link.setAttribute('href',url.pathname.split('/').pop()+url.search+url.hash)
 }
 all('a[href^="mis-"]').forEach(localReviewLink)

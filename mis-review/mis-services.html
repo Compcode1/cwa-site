@@ -490,7 +490,6 @@ article+article{margin-top:clamp(23px,2.1vw,35px);padding-top:clamp(23px,2.1vw,3
   <a href="mis-home.html">Home</a><a href="mis-roadmap.html">Roadmap</a>
   <a href="mis-engineering.html">Engineering</a>
   <a href="mis-contact.html">Contact</a>
-  <a href="mis-contact.html#privacy">How we handle inquiries</a>
  </nav>
 </div></footer><script>'use strict'
 const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)]
@@ -514,7 +513,7 @@ const view=document.documentElement.dataset.view
 function localReviewLink(link){
  const url=new URL(link.getAttribute('href'),location.href)
  url.searchParams.set('view',view)
- url.searchParams.set('v','18.1')
+ url.searchParams.set('v','21.1')
  link.setAttribute('href',url.pathname.split('/').pop()+url.search+url.hash)
 }
 all('a[href^="mis-"]').forEach(localReviewLink)
