@@ -139,8 +139,9 @@ nav{font-size:15px;line-height:1.3;gap:clamp(18px,2.45vw,38px);font-weight:590;l
 nav a,nav button,.menu{position:relative;display:inline-flex;gap:12px;align-items:center;min-height:44px;justify-content:center}
 header nav a:hover,header nav a[aria-current]{color:var(--red)}
 nav a[aria-current]:after{content:"";position:absolute;inset:auto 0 3px;height:2px;background:currentColor}
-header nav button{background:var(--ink);color:white;padding:0 19px;border-radius:9px}
-header nav button:hover{background:var(--red)}
+header nav a.contact-link{background:var(--ink);color:white;padding:0 19px;border-radius:9px}
+header nav a.contact-link:hover,header nav a.contact-link[aria-current]{background:var(--red);color:white}
+header nav a.contact-link[aria-current]:after{display:none}
 nav .ic{width:16px}
 .menu{display:none;font-size:15px;font-weight:640}
 main>section{padding-block:var(--pad)}
@@ -421,7 +422,7 @@ dialog::backdrop{background:#081324b8}
    <a href="mis-roadmap.html">Roadmap</a>
    <a href="mis-services.html" aria-current="page">Services</a>
    <a href="mis-engineering.html">Engineering</a>
-   <button type="button" data-contact aria-haspopup="dialog">Contact <svg class="ic ic-go" width="22" height="22" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></button>
+   <a href="mis-contact.html" class="contact-link">Contact <svg class="ic ic-go" width="22" height="22" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
   </nav>
  </div>
 </header>
@@ -435,7 +436,7 @@ dialog::backdrop{background:#081324b8}
     <p>We work with your business, engineering and security teams to put those answers into the forms and instructions your employees already use. Then we check whether a colleague can follow them without our help.</p>
     <div class="actions">
      <a href="#materials" class="btn red">What your company keeps <svg class="ic ic-down" width="22" height="22" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
-     <a href="#scope" class="btn outline">Discuss your needs <svg class="ic ic-down" width="22" height="22" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
+     <a href="mis-contact.html" class="btn outline">Discuss your needs <svg class="ic ic-arrow" width="22" height="22" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
     </div>
    </div>
    <nav class="sequence" aria-labelledby="sequence-title">
@@ -550,7 +551,7 @@ dialog::backdrop{background:#081324b8}
     </div>
    </div>
    <div class="actions">
-    <button type="button" data-contact aria-haspopup="dialog" class="btn red">Discuss your needs <svg class="ic ic-go" width="22" height="22" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></button>
+    <a href="mis-contact.html" class="btn red">Discuss your needs <svg class="ic ic-arrow" width="22" height="22" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
     <a class="btn outline" href="mis-roadmap.html">Try the roadmap <svg class="ic ic-arrow" width="22" height="22" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
    </div>
   </div>
@@ -561,45 +562,28 @@ dialog::backdrop{background:#081324b8}
  <nav aria-label="Footer">
   <a href="mis-roadmap.html">Roadmap</a><a href="mis-services.html">Services</a>
   <a href="mis-engineering.html">Engineering</a>
-  <button type="button" data-contact aria-haspopup="dialog">Contact</button>
-  <button type="button" data-privacy aria-haspopup="dialog">How we handle inquiries</button>
+  <a href="mis-contact.html">Contact</a>
+  <a href="mis-contact.html#privacy">How we handle inquiries</a>
  </nav>
 </div></footer>
-<dialog aria-labelledby="dialog-title" aria-describedby="notice">
- <button type="button" autofocus aria-label="Close"><svg class="ic ic-close" width="22" height="22" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
- <h2 id="dialog-title">Contact</h2>
- <p id="notice">This preview does not accept inquiries. You can explore the roadmap and read about the service without providing your name or any company information.</p>
-</dialog>
 <script>'use strict'
 const decisions=[["Which running copies need access, and where will they run?","What must a program prove to obtain credentials for this identity?","Which actions and records does the approved task require?","Which result must reach which destination, and by when?","Which source does the program use when several credentials are available?","Can another program on the same computer obtain credentials for this identity?","Can a broader permission or another service extend the program’s access?","Where will each system record its part of the work?","What will the program do if its approved credentials are unavailable?","How will the issuing service distinguish an approved program from an excluded one?","Do the saved permissions match the approved limits on access?","How will the destination’s record identify the approved transaction?","Which identity did the service recognize on the test request?","Does the issuing service distinguish between the two programs tested?","Did the permission rules allow the required work and block the forbidden actions?","Did the approved information reach the correct destination on time?","Why did the program use a different identity?","Could someone replace the software and keep its access?","Which other programs would lose access if the permission were removed?","At which step did the actual result first differ from the approved result?","Who will verify that every running copy uses a replacement credential?","Who approves a change in eligibility, and who removes an expired exception?","Who can grant additional access, and who checks those changes?","Who investigates if the expected result or the alert never arrives?","Can the receiving service still accept earlier credentials after access is withdrawn?","Which programs qualify for credentials after the change?","Did the next installation preserve both required access and restrictions?","Would someone learn about a repeat of the problem in time to act?"],["Which copies and identities did the business include in the review?","Which programs did the business authorize to receive credentials?","Does the requirement forbid a permission, an action or both?","Which event would prove the business task finished on time?","Which records can connect a request to a particular running copy?","Which rules determined who could obtain credentials during the review?","Which rules and restrictions applied to the operation under review?","Which events or dates might be absent from the supplied records?","How will the reviewer distinguish the configured identity from the identity actually used?","Which records would explain an acceptance or refusal?","Which checks will distinguish permission, possible access and recorded activity?","How will the reviewer match the result and its completion time to the approval?","Which running program sent this particular request?","Which program requested credentials, and why did the issuing service grant or refuse them?","Could the machine identity do more than the business approved?","Does the destination’s record confirm every required part of the outcome?","Which requests still have more than one possible sender?","Could the installed software obtain credentials without approval?","Which conclusions about access can the evidence support independently?","Do the recorded times describe the same event or different steps?","Who can provide the missing records for requests under a shared identity?","Who can correct a rule that admits an unapproved program?","Who could restore a permission after someone removes it?","Which missing records could change the finding, and who can supply them?","When did the service stop accepting previously issued credentials?","Did a change allow additional software to obtain credentials, even temporarily?","Did the company change the live permissions or correct the evidence supplied for review?","What does the new evidence resolve, and which earlier questions remain open?"]]
 const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)]
-const menu=$('.menu'), nav=$('#menu'), modal=$('dialog')
+const menu=$('.menu'), nav=$('#menu')
 function toggleMenu(on){
  menu.setAttribute('aria-expanded',String(on))
  nav.classList.toggle('shown',on)
 }
 menu.onclick=()=>toggleMenu(!nav.classList.contains('shown'))
 document.addEventListener('keydown',e=>{
- if(e.key==='Escape' && !modal.open && nav.classList.contains('shown')){toggleMenu(false);menu.focus()}
+ if(e.key==='Escape' && nav.classList.contains('shown')){toggleMenu(false);menu.focus()}
 })
 document.addEventListener('click',e=>{
  if(!menu.contains(e.target) && !nav.contains(e.target) || e.target.closest('#menu a'))toggleMenu(false)
 })
 document.addEventListener('focusin',e=>{
- if(!modal.open && !menu.contains(e.target) && !nav.contains(e.target))toggleMenu(false)
+ if(!menu.contains(e.target) && !nav.contains(e.target))toggleMenu(false)
 })
-for(const trigger of all('[data-contact],[data-privacy]')){
- trigger.onclick=()=>{
-  $('#dialog-title').textContent=trigger.textContent.trim()
-  modal.showModal()
-  modal.onclose=()=>trigger.focus()
- }
-}
-$('dialog button').onclick=()=>modal.close()
-modal.onclick=e=>{
- const r=modal.getBoundingClientRect()
- if(e.target===modal && (e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom))modal.close()
-}
 
 const items=all('#documents details'), show=$('#show-materials')
 function syncDocuments(){
